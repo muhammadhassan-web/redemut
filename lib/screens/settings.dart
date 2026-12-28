@@ -2,6 +2,7 @@ import 'package:flutter/material.dart' hide Page;
 import 'package:flutter/services.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../gemini.dart';
+import '../legal.dart';
 import '../speech.dart';
 import '../store.dart';
 import '../ui.dart';
@@ -146,9 +147,11 @@ class _SettingsState extends State<SettingsScreen> {
       heading('Privacy & about'),
       Glass(
         child: Column(children: [
-          ListTile(title: const Text('Privacy policy'), onTap: () => open('https://github.com/muhammadhassan-web/sprachfunke-privacy')),
+          ListTile(title: const Text('Privacy Policy'), onTap: () => openPrivacy(context)),
+          ListTile(title: const Text('Terms and Conditions'), onTap: () => openTerms(context)),
+          ListTile(title: const Text('Report AI content'), onTap: () => report(context, 'Describe the problem:\n')),
           ListTile(
-              title: const Text('Legal & third-party notices'),
+              title: const Text('Third-party notices'),
               onTap: () => showLicensePage(context: context, applicationName: 'RedeMut')),
           ListTile(
               title: const Text('Delete all my data'),

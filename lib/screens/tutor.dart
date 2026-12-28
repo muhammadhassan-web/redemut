@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'package:flutter/material.dart' hide Page;
-import 'package:flutter/services.dart';
 import '../gemini.dart';
+import '../legal.dart';
 import '../live.dart';
 import '../store.dart';
 import '../ui.dart';
@@ -212,10 +212,7 @@ class _TutorState extends State<TutorScreen> {
                     if (s.english && l.en.isNotEmpty) dim(l.en, size: 12),
                     if (!l.user)
                       InkWell(
-                          onTap: () {
-                            Clipboard.setData(ClipboardData(text: l.text));
-                            toast(context, 'Message copied so you can report it.');
-                          },
+                          onTap: () => report(context, 'Reported tutor message:\n${l.text}'),
                           child: const Icon(Icons.flag_outlined, size: 14, color: Colors.white38)),
                   ]),
                 ),

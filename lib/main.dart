@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Page;
+import 'legal.dart';
 import 'screens/learn.dart';
 import 'screens/practice.dart';
 import 'screens/settings.dart';
@@ -10,7 +11,9 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Store.i.load();
   runApp(MaterialApp(
-      title: 'RedeMut', debugShowCheckedModeBanner: false, theme: appTheme(), home: const Shell()));
+      title: 'RedeMut', debugShowCheckedModeBanner: false, theme: appTheme(), home: ListenableBuilder(
+          listenable: Store.i,
+          builder: (_, __) => Store.i.p.getBool('accepted_terms') == true ? const Shell() : const WelcomeScreen())));
 }
 
 class Shell extends StatefulWidget {
