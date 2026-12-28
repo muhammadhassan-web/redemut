@@ -21,6 +21,8 @@ jobs:
           cp ci/AndroidManifest.xml android/app/src/main/AndroidManifest.xml
           mkdir -p ~/.android && cp ci/debug.keystore ~/.android/debug.keystore
       - run: flutter pub get
+      - name: Raise compileSdk of the audio plugin
+        run: sed -i -E 's/(compileSdk(Version)?[ =]+)[0-9]+/\136/' ~/.pub-cache/hosted/pub.dev/flutter_pcm_sound-*/android/build.gradle*
       - run: flutter build apk --release --target-platform android-arm64 --build-number=${{ github.run_number }}
       - name: Publish APK
         env: { GH_TOKEN: "${{ github.token }}" }
