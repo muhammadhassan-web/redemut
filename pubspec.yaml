@@ -15,7 +15,6 @@ dependencies:
   speech_to_text: any
   shared_preferences: any
   flutter_secure_storage: any
-  permission_handler: any
   url_launcher: any
 flutter:
   uses-material-design: true
