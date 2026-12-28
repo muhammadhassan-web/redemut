@@ -1,0 +1,23 @@
+name: sprachfunke
+description: RedeMut - German learning with a live voice tutor
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.6.0
+dependencies:
+  flutter:
+    sdk: flutter
+  http: any
+  web_socket_channel: any
+  record: any
+  flutter_pcm_sound: ^3.3.1
+  flutter_tts: any
+  speech_to_text: any
+  shared_preferences: any
+  flutter_secure_storage: any
+  permission_handler: any
+  url_launcher: any
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/lessons/

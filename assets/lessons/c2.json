@@ -1,0 +1,800 @@
+{
+  "code": "C2",
+  "title": "C2 – Annähernd muttersprachliche Kompetenz",
+  "cefr": "Mastery",
+  "summary": "Understand with ease virtually everything heard or read; summarise information from different spoken and written sources, reconstructing arguments coherently; express yourself spontaneously, very fluently and precisely, differentiating finer shades of meaning even in complex situations.",
+  "canDo": [
+    "Reconstruct and evaluate complex arguments from multiple sources",
+    "Write in any register with stylistic control and idiomatic precision",
+    "Grasp connotation, tone, humour and cultural allusion reliably",
+    "Mediate, paraphrase and reformulate without loss of nuance"
+  ],
+  "lessons": [
+    {
+      "id": "c2_01",
+      "title": "Stilebenen und Sprachbewusstheit",
+      "goal": "Move deliberately between stylistic registers and judge their effect.",
+      "grammar": "Register markers across the scale (vulgär – salopp – umgangssprachlich – standardsprachlich – gehoben – dichterisch). Archaisierung and its irony. Syntaktische Verdichtung vs. Parataxe als Stilmittel. Wortstellung zur Fokussierung (Rhema/Thema).",
+      "vocab": [
+        {
+          "de": "die Stilebene / die Sprachvarietät / das Idiolekt",
+          "en": "stylistic level / language variety / idiolect"
+        },
+        {
+          "de": "gehoben / gespreizt / geziert",
+          "en": "elevated / stilted / affected"
+        },
+        {
+          "de": "salopp / derb / flapsig",
+          "en": "casual / coarse / flippant"
+        },
+        {
+          "de": "die Wortwahl treffen / den Ton treffen",
+          "en": "to hit the right word / to strike the right tone"
+        },
+        {
+          "de": "sprachliches Understatement / Pathos / Bathos",
+          "en": "linguistic understatement / pathos / bathos"
+        },
+        {
+          "de": "eine Formulierung wirkt bemüht / gestelzt",
+          "en": "a phrasing seems laboured / stilted"
+        },
+        {
+          "de": "die Nuance / die Konnotation / die Schattierung",
+          "en": "nuance / connotation / shade"
+        },
+        {
+          "de": "sich einer Sache verweigern (gehoben)",
+          "en": "to refuse oneself to something (elevated)"
+        },
+        {
+          "de": "kraft / vermittels / seitens (Kanzleistil)",
+          "en": "by virtue of / by means of / on the part of (bureaucratic style)"
+        },
+        {
+          "de": "Der Text changiert bewusst zwischen Ironie und Ernst.",
+          "en": "The text deliberately shifts between irony and seriousness."
+        },
+        {
+          "de": "Die gehobene Wortwahl steht in Spannung zum banalen Inhalt.",
+          "en": "The elevated diction is in tension with the banal content."
+        },
+        {
+          "de": "Hier wäre eine schlichtere Formulierung wirkungsvoller.",
+          "en": "A plainer phrasing would be more effective here."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Was als Bescheidenheit auftritt, ist in Wahrheit rhetorisches Kalkül.",
+          "en": "What presents itself as modesty is in truth rhetorical calculation."
+        },
+        {
+          "de": "Der Wechsel ins Präsens holt das Vergangene unvermittelt in die Gegenwart.",
+          "en": "The switch to the present tense abruptly pulls the past into the present."
+        },
+        {
+          "de": "Die Häufung von Nebensätzen erzeugt einen atemlosen, drängenden Rhythmus.",
+          "en": "The accumulation of subordinate clauses creates a breathless, urgent rhythm."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "'seitens der Behörde' belongs to which register?",
+          "options": [
+            "umgangssprachlich",
+            "Kanzlei-/Amtssprache",
+            "dichterisch"
+          ],
+          "answer": 1,
+          "explain": "'seitens' is characteristic of bureaucratic/official style."
+        },
+        {
+          "q": "Elevated ('gehoben') synonym of 'anfangen':",
+          "options": [
+            "loslegen",
+            "in Angriff nehmen",
+            "beginnen"
+          ],
+          "answer": 1,
+          "explain": "'etw. in Angriff nehmen' is more formal/elevated; 'loslegen' is casual."
+        },
+        {
+          "q": "'gestelzt' describes language that is ...",
+          "options": [
+            "clear and plain",
+            "unnaturally formal and stiff",
+            "emotional"
+          ],
+          "answer": 1,
+          "explain": "gestelzt = stilted."
+        }
+      ]
+    },
+    {
+      "id": "c2_02",
+      "title": "Rhetorische Figuren und Wirkungsanalyse",
+      "goal": "Identify rhetorical devices and explain their persuasive function.",
+      "grammar": "Figuren: Anapher, Klimax, Antithese, Chiasmus, Trikolon, rhetorische Frage, Praeteritio, Ellipse, Hyperbaton. Analysewortschatz: 'suggeriert', 'appelliert an', 'inszeniert', 'stellt gegenüber', 'verschleiert'.",
+      "vocab": [
+        {
+          "de": "die Anapher / das Trikolon / die Klimax",
+          "en": "anaphora / tricolon / climax"
+        },
+        {
+          "de": "die Antithese / der Chiasmus / das Oxymoron",
+          "en": "antithesis / chiasmus / oxymoron"
+        },
+        {
+          "de": "die rhetorische Frage / die Praeteritio",
+          "en": "rhetorical question / paralipsis"
+        },
+        {
+          "de": "an das Gewissen / an die Vernunft appellieren",
+          "en": "to appeal to conscience / to reason"
+        },
+        {
+          "de": "eine Dringlichkeit inszenieren",
+          "en": "to stage a sense of urgency"
+        },
+        {
+          "de": "Zustimmung vorwegnehmen / Widerspruch entkräften",
+          "en": "to pre-empt agreement / to disarm objection"
+        },
+        {
+          "de": "verschleiern / beschönigen / dramatisieren",
+          "en": "to obscure / to whitewash / to dramatise"
+        },
+        {
+          "de": "ein Feindbild aufbauen",
+          "en": "to construct an enemy image"
+        },
+        {
+          "de": "die Suggestivkraft / die Überzeugungskraft",
+          "en": "suggestive power / persuasive force"
+        },
+        {
+          "de": "Die Dreierfigur verleiht der Aussage rhythmische Wucht.",
+          "en": "The tricolon lends the statement rhythmic force."
+        },
+        {
+          "de": "Die rhetorische Frage lässt dem Publikum scheinbar die Wahl.",
+          "en": "The rhetorical question seemingly leaves the audience the choice."
+        },
+        {
+          "de": "Mit \"ich will gar nicht davon sprechen, dass ...\" spricht der Redner es gerade an.",
+          "en": "With 'I don't even want to mention that ...' the speaker mentions it precisely."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Die Antithese von \"gestern\" und \"heute\" strukturiert die gesamte Rede.",
+          "en": "The antithesis of 'yesterday' and 'today' structures the entire speech."
+        },
+        {
+          "de": "Der Appell an die Gemeinschaft überdeckt das Fehlen konkreter Vorschläge.",
+          "en": "The appeal to community masks the absence of concrete proposals."
+        },
+        {
+          "de": "Die scheinbare Selbstkritik dient allein der Glaubwürdigkeit des Sprechers.",
+          "en": "The apparent self-criticism serves solely the speaker's credibility."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "'Wir wollen Frieden. Wir wollen Sicherheit. Wir wollen Zukunft.' — this is an ...",
+          "options": [
+            "Ellipse",
+            "Anapher",
+            "Oxymoron"
+          ],
+          "answer": 1,
+          "explain": "Repetition of 'Wir wollen' at the start of successive clauses = anaphora."
+        },
+        {
+          "q": "Praeteritio is when a speaker ...",
+          "options": [
+            "repeats the ending",
+            "mentions something by saying they won't mention it",
+            "asks a real question"
+          ],
+          "answer": 1,
+          "explain": "Drawing attention to something by ostensibly passing over it."
+        },
+        {
+          "q": "'ein Feindbild aufbauen' serves to ...",
+          "options": [
+            "clarify facts",
+            "unite an audience against a common target",
+            "concede a point"
+          ],
+          "answer": 1,
+          "explain": "A persuasion strategy creating in-group cohesion."
+        }
+      ]
+    },
+    {
+      "id": "c2_03",
+      "title": "Sprachmittlung und Paraphrase",
+      "goal": "Mediate content between registers/languages without loss of nuance.",
+      "grammar": "Paraphrasetechniken: Nominal↔verbal, Aktiv↔Passiv, Hypotaxe↔Parataxe, Konzession umformen. Verdichtung vs. Explikation. Beibehaltung von Sprechereinstellung (Modalität, Ironie) bei Umformulierung.",
+      "vocab": [
+        {
+          "de": "die Sprachmittlung / sinngemäß wiedergeben",
+          "en": "mediation / to render the sense of"
+        },
+        {
+          "de": "den Kern herausarbeiten / auf das Wesentliche reduzieren",
+          "en": "to distil the core / to reduce to the essentials"
+        },
+        {
+          "de": "adressatengerecht aufbereiten",
+          "en": "to prepare (content) appropriately for the audience"
+        },
+        {
+          "de": "die Sprechereinstellung bewahren",
+          "en": "to preserve the speaker's stance"
+        },
+        {
+          "de": "umschreiben / anders formulieren / in eigene Worte fassen",
+          "en": "to paraphrase / to rephrase / to put into one's own words"
+        },
+        {
+          "de": "kulturelle Bezüge erklären / einordnen",
+          "en": "to explain / to contextualise cultural references"
+        },
+        {
+          "de": "die Verkürzung / die Verzerrung vermeiden",
+          "en": "to avoid oversimplification / distortion"
+        },
+        {
+          "de": "das Register anpassen / abmildern / verschärfen",
+          "en": "to adjust / soften / sharpen the register"
+        },
+        {
+          "de": "implizites explizit machen",
+          "en": "to make the implicit explicit"
+        },
+        {
+          "de": "Für ein Fachpublikum würde ich das so zusammenfassen: ...",
+          "en": "For a specialist audience I would summarise it like this: ..."
+        },
+        {
+          "de": "Wörtlich heißt es ..., gemeint ist aber ...",
+          "en": "Literally it says ..., but what is meant is ..."
+        },
+        {
+          "de": "Ohne den ironischen Unterton geht die Aussage verloren.",
+          "en": "Without the ironic undertone the statement is lost."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Sinngemäß sagt der Autor: Der Markt reguliert sich eben nicht von selbst.",
+          "en": "In essence the author says: the market does not, in fact, regulate itself."
+        },
+        {
+          "de": "Für Laien lässt sich der Fachbegriff als \"schrittweise Anpassung\" umschreiben.",
+          "en": "For laypeople the technical term can be paraphrased as 'gradual adjustment'."
+        },
+        {
+          "de": "Man müsste ergänzen, dass diese Redewendung im Deutschen abwertend klingt.",
+          "en": "One would have to add that this idiom sounds pejorative in German."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Good mediation preserves above all the ...",
+          "options": [
+            "exact word order",
+            "sense, stance and register of the original",
+            "length"
+          ],
+          "answer": 1,
+          "explain": "Fidelity to meaning and attitude, not form."
+        },
+        {
+          "q": "Paraphrase 'Die Umsetzung erfolgt schrittweise.' more verbally:",
+          "options": [
+            "Die schrittweise Umsetzung.",
+            "Man setzt es Schritt für Schritt um.",
+            "Umsetzung: schrittweise."
+          ],
+          "answer": 1,
+          "explain": "Nominal → verbal reformulation."
+        },
+        {
+          "q": "'implizites explizit machen' is needed when the source ...",
+          "options": [
+            "states everything openly",
+            "relies on shared background the new audience lacks",
+            "is too long"
+          ],
+          "answer": 1,
+          "explain": "You spell out what the original left unsaid."
+        }
+      ]
+    },
+    {
+      "id": "c2_04",
+      "title": "Fachdiskurs und Wissenschaftskommunikation",
+      "goal": "Engage critically with specialised argumentation and its communication.",
+      "grammar": "Hochgradige Nominalisierung und ihre Auflösung zur Verständlichkeit. Konditionalgefüge höherer Ordnung ('sofern', 'es sei denn, dass', 'gesetzt den Fall'). Modalitätsabstufung ('nachweislich – vermutlich – denkbar – ausgeschlossen').",
+      "vocab": [
+        {
+          "de": "die Evidenz / die Kausalität / die Korrelation",
+          "en": "evidence / causality / correlation"
+        },
+        {
+          "de": "der Erklärungsansatz / das Erklärungsmodell",
+          "en": "explanatory approach / model"
+        },
+        {
+          "de": "einen Vorbehalt anbringen / eine Prämisse offenlegen",
+          "en": "to add a caveat / to disclose a premise"
+        },
+        {
+          "de": "nachweislich / plausibel / spekulativ / hinfällig",
+          "en": "demonstrably / plausible / speculative / obsolete"
+        },
+        {
+          "de": "verkürzt darstellen / dem Gegenstand nicht gerecht werden",
+          "en": "to present in an oversimplified way / to not do justice to the subject"
+        },
+        {
+          "de": "die Übersetzung von Forschung in Politik",
+          "en": "the translation of research into policy"
+        },
+        {
+          "de": "Unsicherheit kommunizieren, ohne Beliebigkeit zu suggerieren",
+          "en": "to communicate uncertainty without suggesting arbitrariness"
+        },
+        {
+          "de": "es sei denn, dass / gesetzt den Fall, dass",
+          "en": "unless / supposing that"
+        },
+        {
+          "de": "die Reichweite einer Aussage begrenzen",
+          "en": "to limit the scope of a claim"
+        },
+        {
+          "de": "Die Studie zeigt eine Korrelation, keinen Wirkmechanismus.",
+          "en": "The study shows a correlation, not a causal mechanism."
+        },
+        {
+          "de": "Der Befund ist robust, seine Übertragbarkeit jedoch fraglich.",
+          "en": "The finding is robust, but its transferability is questionable."
+        },
+        {
+          "de": "Populärwissenschaft neigt dazu, Vorbehalte wegzukürzen.",
+          "en": "Popular science tends to edit out the caveats."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Sofern die Annahmen zutreffen, folgt daraus zwingend die Schlussfolgerung.",
+          "en": "Provided the assumptions hold, the conclusion follows necessarily."
+        },
+        {
+          "de": "Was in der Studie steht und was die Schlagzeile daraus macht, klafft weit auseinander.",
+          "en": "What the study says and what the headline makes of it are far apart."
+        },
+        {
+          "de": "Man sollte den Konjunktiv der Forschung nicht in den Indikativ der Politik übersetzen.",
+          "en": "One should not translate the subjunctive of research into the indicative of politics."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "'Die Studie zeigt eine Korrelation' allows you to conclude ...",
+          "options": [
+            "A causes B",
+            "A and B vary together; cause is not established",
+            "B causes A"
+          ],
+          "answer": 1,
+          "explain": "Correlation ≠ causation."
+        },
+        {
+          "q": "'es sei denn, dass' introduces ...",
+          "options": [
+            "a reason",
+            "an exception/condition under which the statement fails",
+            "a consequence"
+          ],
+          "answer": 1,
+          "explain": "'unless' — the one case that would overturn the claim."
+        },
+        {
+          "q": "'dem Gegenstand nicht gerecht werden' means an account ...",
+          "options": [
+            "is fair and complete",
+            "oversimplifies / fails to capture the subject",
+            "is too detailed"
+          ],
+          "answer": 1,
+          "explain": "It does not do the subject justice."
+        }
+      ]
+    },
+    {
+      "id": "c2_05",
+      "title": "Literarische Texte: Erzählperspektive und Ambiguität",
+      "goal": "Analyse narrative perspective, unreliability and open meaning.",
+      "grammar": "Erlebte Rede (free indirect discourse) und ihre Erkennungsmerkmale. Tempuswechsel als Signal. Fokalisierung (Null-, interne, externe). Leerstellen und ihre Funktion. Modalpartikeln in der Figurenrede.",
+      "vocab": [
+        {
+          "de": "die Erzählinstanz / der Ich-Erzähler / die auktoriale Erzählweise",
+          "en": "narrative instance / first-person narrator / authorial narration"
+        },
+        {
+          "de": "die erlebte Rede / der innere Monolog",
+          "en": "free indirect discourse / interior monologue"
+        },
+        {
+          "de": "die Unzuverlässigkeit des Erzählers",
+          "en": "the unreliability of the narrator"
+        },
+        {
+          "de": "die Leerstelle / die Andeutung / die Mehrdeutigkeit",
+          "en": "gap / hint / ambiguity"
+        },
+        {
+          "de": "die Perspektive brechen / die Distanz verringern",
+          "en": "to fracture the perspective / to reduce the distance"
+        },
+        {
+          "de": "die Figurenzeichnung / die Charakterisierung indirekt",
+          "en": "characterisation / indirect characterisation"
+        },
+        {
+          "de": "vieldeutig / offen / verrätselt",
+          "en": "polysemous / open / enigmatic"
+        },
+        {
+          "de": "die Deutung stützen auf / gegen den Strich lesen",
+          "en": "to base an interpretation on / to read against the grain"
+        },
+        {
+          "de": "das Unausgesprochene / das Verschwiegene",
+          "en": "the unspoken / the withheld"
+        },
+        {
+          "de": "Der Text verweigert eine eindeutige moralische Zuordnung.",
+          "en": "The text refuses an unambiguous moral assignment."
+        },
+        {
+          "de": "Ob die Erinnerung stimmt, lässt der Roman bewusst offen.",
+          "en": "Whether the memory is accurate, the novel deliberately leaves open."
+        },
+        {
+          "de": "Die Ironie liegt in der Diskrepanz zwischen Erzählerurteil und Handlung.",
+          "en": "The irony lies in the discrepancy between the narrator's judgement and the action."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "In der erlebten Rede verschmelzen Erzählerstimme und Figurenbewusstsein.",
+          "en": "In free indirect discourse the narrator's voice and the character's consciousness merge."
+        },
+        {
+          "de": "Die Leerstelle zwingt den Leser, selbst eine Kausalität herzustellen.",
+          "en": "The gap forces the reader to construct a causality themselves."
+        },
+        {
+          "de": "Der plötzliche Tempuswechsel signalisiert einen Bruch in der Wahrnehmung.",
+          "en": "The sudden change of tense signals a rupture in perception."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Free indirect discourse ('erlebte Rede') typically uses ...",
+          "options": [
+            "1st person present",
+            "3rd person + past tense but a character's viewpoint and idiom",
+            "direct quotation marks"
+          ],
+          "answer": 1,
+          "explain": "It blends narratorial 3rd/past with the figure's perspective and voice."
+        },
+        {
+          "q": "An 'unreliable narrator' is one whose account ...",
+          "options": [
+            "is always false",
+            "the reader has reason to distrust or correct",
+            "is highly detailed"
+          ],
+          "answer": 1,
+          "explain": "The text invites the reader to see past the narrator."
+        },
+        {
+          "q": "A 'Leerstelle' in a text is ...",
+          "options": [
+            "a printing error",
+            "a deliberate gap the reader must fill",
+            "the title page"
+          ],
+          "answer": 1,
+          "explain": "Iser's term for interpretive gaps."
+        }
+      ]
+    },
+    {
+      "id": "c2_06",
+      "title": "Redaktion, Präzision und der letzte Schliff",
+      "goal": "Edit your own advanced writing for concision, precision and rhythm.",
+      "grammar": "Streichen von Füllwörtern und Nominalisierungsketten. Passiv gezielt statt reflexhaft. Vermeidung von Behördendeutsch. Satzlängenvariation als Rhythmusmittel. Präzisierung vager Ausdrücke ('Dinge', 'Bereich', 'im Rahmen von').",
+      "vocab": [
+        {
+          "de": "der Feinschliff / die Überarbeitung / die Straffung",
+          "en": "final polish / revision / tightening"
+        },
+        {
+          "de": "das Füllwort / die Worthülse / die Phrase",
+          "en": "filler word / empty phrase / cliché"
+        },
+        {
+          "de": "redundant / schwammig / aufgebläht",
+          "en": "redundant / vague / bloated"
+        },
+        {
+          "de": "auf den Punkt bringen / verdichten / entschlacken",
+          "en": "to get to the point / to condense / to declutter"
+        },
+        {
+          "de": "die Nominalklammer auflösen",
+          "en": "to break up a nominal-phrase pile-up"
+        },
+        {
+          "de": "eine Aussage schärfen / konkretisieren / belegen",
+          "en": "to sharpen / to make concrete / to substantiate a statement"
+        },
+        {
+          "de": "der Rhythmus / die Kadenz / die Betonung",
+          "en": "rhythm / cadence / emphasis"
+        },
+        {
+          "de": "das Behördendeutsch / das Nominalgestrüpp",
+          "en": "bureaucratese / thicket of nominalisations"
+        },
+        {
+          "de": "\"im Rahmen von\" durch ein Verb ersetzen",
+          "en": "replace 'within the framework of' with a verb"
+        },
+        {
+          "de": "Kürzen heißt nicht verarmen, sondern fokussieren.",
+          "en": "Cutting does not mean impoverishing, but focusing."
+        },
+        {
+          "de": "Nach jedem \"sehr\" die Frage: Stimmt das Adjektiv überhaupt?",
+          "en": "After every 'very', ask: is the adjective even right?"
+        },
+        {
+          "de": "Ein kurzer Satz nach drei langen wirkt wie ein Paukenschlag.",
+          "en": "A short sentence after three long ones lands like a drumbeat."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "\"Es besteht die Möglichkeit, dass\" wird zu \"vielleicht\" oder \"kann\".",
+          "en": "'There exists the possibility that' becomes 'perhaps' or 'can'."
+        },
+        {
+          "de": "\"Zur Durchführung einer Prüfung\" heißt schlicht: \"um zu prüfen\".",
+          "en": "'For the carrying out of an examination' simply means 'in order to check'."
+        },
+        {
+          "de": "Streiche jedes Wort, dessen Fehlen niemand bemerken würde.",
+          "en": "Delete every word whose absence no one would notice."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Tighten: 'Es ist wichtig, dass darauf hingewiesen wird, dass ...'",
+          "options": [
+            "Wichtig ist der Hinweis, dass ...",
+            "Es sei darauf hingewiesen, dass es wichtig ist ...",
+            "Man muss unbedingt sagen, dass ..."
+          ],
+          "answer": 0,
+          "explain": "Removes the double 'dass' scaffold and the empty frame."
+        },
+        {
+          "q": "'im Rahmen von Verhandlungen' is best replaced by ...",
+          "options": [
+            "rahmenweise",
+            "bei / während der Verhandlungen",
+            "im Rahmen der Verhandlungssache"
+          ],
+          "answer": 1,
+          "explain": "A simple preposition does the job."
+        },
+        {
+          "q": "Sentence-length variation mainly serves ...",
+          "options": [
+            "word count",
+            "rhythm and emphasis",
+            "grammar correctness"
+          ],
+          "answer": 1,
+          "explain": "Contrast in length controls pace and stress."
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "title": "C2 Prüfung – Exam-style practice",
+    "note": "Original practice questions in a typical C2 exam format (Lesen, Hören, Schreiben, Sprechen). Pass mark 60%.",
+    "passPercent": 60,
+    "sections": [
+      {
+        "name": "Lesen",
+        "instruction": "Lesen Sie die Texte und wählen Sie die Antwort, die dem Text am genauesten entspricht.",
+        "items": [
+          {
+            "kind": "mc",
+            "passage": "Aus einem Essay: 'Der Ruf nach \"gesundem Menschenverstand\" in komplexen Fragen ist meist ein Ruf nach dem Ende der Debatte. Er unterstellt, die Antwort liege offen zutage und nur Ideologie oder Eigennutz versperrten den Blick. Damit wird der eigene Standpunkt zur Natur erklärt – und jeder Widerspruch zur Verirrung.'",
+            "prompt": "Welche Funktion schreibt der Autor dem Appell an den \"gesunden Menschenverstand\" zu?",
+            "options": [
+              "Er eröffnet eine sachliche Debatte.",
+              "Er immunisiert die eigene Position gegen Widerspruch, indem er sie naturalisiert.",
+              "Er ist ein neutraler Verweis auf Erfahrungswissen."
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "mc",
+            "passage": "Feuilleton: 'Nichts altert so schnell wie die Zukunft von gestern. Die Visionen vergangener Jahrzehnte – Städte unter Kuppeln, Nahrung aus der Pille – erscheinen uns heute nicht falsch, sondern kurios. Sie verraten weniger über das Kommende als über die Ängste und Sehnsüchte ihrer Gegenwart.'",
+            "prompt": "Was besagt der Text über alte Zukunftsvisionen?",
+            "options": [
+              "Sie waren technisch fast korrekt.",
+              "Sie sind vor allem Ausdruck der jeweiligen Gegenwart.",
+              "Sie sollten ernster genommen werden."
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "mc",
+            "passage": "Kommentar: 'Man wirft der Wissenschaft vor, sie habe sich in der Pandemie oft korrigiert. Das ist, als tadelte man einen Kompass dafür, dass er sich dreht, wenn man die Richtung wechselt. Revision ist kein Betriebsunfall des Erkennens, sondern sein Normalfall.'",
+            "prompt": "Wie bewertet der Autor die wissenschaftlichen Korrekturen?",
+            "options": [
+              "als Zeichen von Unzuverlässigkeit",
+              "als normalen, sogar konstitutiven Teil des Erkenntnisprozesses",
+              "als politisch motiviert"
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "mc",
+            "passage": "Aus einer Rezension: 'Die Biografie ist umfassend recherchiert und über weite Strecken kenntnisreich. Und doch bleibt ihr Gegenstand seltsam blass: Je mehr Fakten die Autorin häuft, desto weniger tritt hervor, was diesen Menschen umtrieb. Vollständigkeit ist hier zum Feind der Erkenntnis geworden.'",
+            "prompt": "Worin sieht der Rezensent den zentralen Mangel?",
+            "options": [
+              "in Recherchefehlern",
+              "darin, dass die Faktenfülle das Verständnis der Person eher verdeckt",
+              "in einem zu geringen Umfang"
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "mc",
+            "passage": "Glosse: 'Die Behörde hat eine Arbeitsgruppe eingesetzt, die prüfen soll, ob die Einsetzung einer Arbeitsgruppe zweckmäßig war. Man muss der Verwaltung lassen: In der Kunst, Bewegung von Fortschritt zu unterscheiden, ist sie unschlagbar.'",
+            "prompt": "Welches Mittel prägt den Ton der Glosse?",
+            "options": [
+              "sachliche Information",
+              "ironische Zuspitzung",
+              "emotionaler Appell"
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "mc",
+            "passage": "Theorietext: 'Wer Sprache für ein bloßes Werkzeug hält, das Gedanken transportiert, unterschätzt, wie sehr die verfügbaren Ausdrücke bestimmen, welche Gedanken sich überhaupt fassen lassen. Das Werkzeug formt die Hand, die es führt.'",
+            "prompt": "Welche These vertritt der Text?",
+            "options": [
+              "Sprache ist ein neutrales Transportmittel für fertige Gedanken.",
+              "Die verfügbaren sprachlichen Mittel prägen mit, was gedacht werden kann.",
+              "Gedanken sind wichtiger als ihre Formulierung."
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "name": "Hören",
+        "instruction": "Tippen Sie auf ▶, hören Sie den Vortragsausschnitt (zweimal möglich) und wählen Sie die richtige Antwort.",
+        "items": [
+          {
+            "kind": "listen",
+            "audioText": "Die Historikerin: Erinnerungskultur wird oft als Pflicht gegenüber der Vergangenheit beschrieben. Ich halte das für eine Verkürzung. Was und wie eine Gesellschaft erinnert, ist immer eine Aussage über ihre Gegenwart – darüber, wer dazugehört, welche Opfer zählen, welche Kontinuitäten man sehen will und welche nicht. Gedenken ist Gegenwartspolitik mit den Mitteln der Vergangenheit.",
+            "prompt": "Welche These vertritt die Historikerin?",
+            "options": [
+              "Erinnerungskultur ist eine reine Pflicht gegenüber den Toten.",
+              "Erinnern ist stets auch eine Aussage über die Gegenwart einer Gesellschaft.",
+              "Man sollte weniger gedenken."
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "listen",
+            "audioText": "Der Ökonom: Der Begriff \"Sparen\" trägt im Deutschen einen moralischen Klang – sparsam sein gilt als Tugend. Auf der Ebene einer einzelnen Familie stimmt das auch. Aber wenn alle gleichzeitig sparen und niemand ausgibt, brechen Nachfrage und Einkommen ein. Was individuell klug ist, kann kollektiv schädlich sein. Diese Verwechslung von Haushalts- und Volkswirtschaft zieht sich durch viele Debatten.",
+            "prompt": "Worauf weist der Ökonom hin?",
+            "options": [
+              "Sparen ist immer gut.",
+              "Individuell rationales Sparen kann gesamtwirtschaftlich schaden.",
+              "Der Staat sollte niemals sparen."
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "listen",
+            "audioText": "Die Neurowissenschaftlerin: Populäre Darstellungen sagen gern, wir nutzten nur zehn Prozent unseres Gehirns. Das ist schlicht falsch – bildgebende Verfahren zeigen Aktivität praktisch überall, wenn auch nicht überall gleichzeitig. Der Mythos hält sich, weil er ein Versprechen enthält: Da wäre noch enorm viel Reserve, wenn man sie nur richtig weckte.",
+            "prompt": "Warum hält sich der Zehn-Prozent-Mythos laut der Forscherin?",
+            "options": [
+              "weil er wissenschaftlich bestätigt ist",
+              "weil er ein attraktives Versprechen von ungenutztem Potenzial enthält",
+              "weil ihn die Bildgebung stützt"
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "listen",
+            "audioText": "Der Jurist: In der Debatte um Meinungsfreiheit wird selten unterschieden zwischen dem Recht, etwas zu sagen, und einem Anspruch darauf, überall gehört und nicht widersprochen zu werden. Das erste ist ein Grundrecht gegen den Staat. Das zweite gibt es nicht – und die Verwechslung führt dazu, dass sich Menschen zensiert fühlen, wenn ihnen bloß niemand zuhört.",
+            "prompt": "Welche Unterscheidung hält der Jurist für entscheidend?",
+            "options": [
+              "zwischen mündlicher und schriftlicher Äußerung",
+              "zwischen dem Recht zu sprechen und einem vermeintlichen Anspruch auf Zustimmung und Reichweite",
+              "zwischen privaten und öffentlichen Räumen"
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "listen",
+            "audioText": "Die Stadtforscherin: Wenn ein Viertel \"aufgewertet\" wird, klingt das nach Gewinn für alle. Tatsächlich verschiebt sich meist nur, wer sich das Viertel leisten kann. Die Statistik zeigt dann höhere Durchschnittseinkommen – nicht weil die Bewohner reicher geworden sind, sondern weil andere Bewohner zugezogen und die alten weggezogen sind. Der Durchschnitt steigt, indem man die Armut hinausdefiniert.",
+            "prompt": "Wie erklärt die Forscherin den Anstieg des Durchschnittseinkommens im aufgewerteten Viertel?",
+            "options": [
+              "Die bisherigen Bewohner verdienen mehr.",
+              "Durch Verdrängung: ärmere Bewohner ziehen weg, wohlhabendere ziehen zu.",
+              "Durch staatliche Zuschüsse."
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "name": "Schreiben",
+        "instruction": "Wählen Sie eine Aufgabe und schreiben Sie einen anspruchsvollen, klar gegliederten Text von mindestens 350 Wörtern.",
+        "items": [
+          {
+            "kind": "write",
+            "prompt": "Verfassen Sie einen Essay zu der Frage: 'Braucht eine Demokratie ein gemeinsames Verständnis von Wahrheit – oder genügt ein geteiltes Verfahren, mit Meinungsverschiedenheiten umzugehen?' Entwickeln Sie eine eigene These, prüfen Sie Einwände und schließen Sie mit einem Ausblick.",
+            "minWords": 350,
+            "sample": "Die Sorge um eine \"gemeinsame Wahrheit\" gehört zum festen Repertoire der Demokratiekritik der Gegenwart. Ohne geteilte Fakten, so das Argument, zerfalle die Öffentlichkeit in unvereinbare Wirklichkeiten, und politischer Streit werde unmöglich, weil es an einem gemeinsamen Boden fehle. So verständlich diese Sorge ist, sie überschätzt, wie viel Einigkeit Demokratien je hatten, und unterschätzt, was sie stattdessen zusammenhält.\n\nHistorisch war der Konsens über Tatsachen stets begrenzt und häufig erzwungen: Er beruhte auf wenigen Medien, einer schmalen Sprecherschicht und dem Ausschluss abweichender Perspektiven. Was heute als Zerfall erscheint, ist teilweise die Sichtbarwerdung von Differenzen, die vorher nicht artikuliert werden konnten. Eine Demokratie, die nur funktioniert, solange alle dasselbe für wahr halten, wäre eine sehr voraussetzungsvolle und wenig robuste Ordnung.\n\nEntscheidend ist daher weniger der materielle Konsens über einzelne Wahrheiten als die Bindung an ein gemeinsames Verfahren: an Institutionen, die Behauptungen prüfbar machen, an Gerichte, an eine Presse, die korrigierbar ist, an Wahlen, deren Ergebnis auch der Verlierer anerkennt. Dieses Verfahren erzeugt keine Einigkeit, aber es erzeugt etwas Wichtigeres – die Bereitschaft, den eigenen Irrtum für möglich zu halten und die Entscheidung des anderen vorläufig zu akzeptieren.\n\nGegen diese Sicht lässt sich einwenden, dass ein Verfahren selbst ein Minimum an geteilter Faktentreue voraussetzt: Wer die Existenz unabhängiger Gerichte oder die Korrektheit einer Auszählung grundsätzlich leugnet, verlässt das Verfahren. Das ist richtig, verschiebt das Problem aber nur: Nötig ist nicht Konsens über alle Wahrheiten, sondern über die Legitimität der Instanzen, die im Streitfall entscheiden. Genau diese Legitimität wird derzeit angegriffen – und dort, nicht bei der \"gemeinsamen Wahrheit\" schlechthin, liegt die eigentliche Gefahr.\n\nDemokratien sollten deshalb weniger in die Herstellung von Meinungsgleichheit investieren als in die Glaubwürdigkeit ihrer Prüf- und Entscheidungsinstanzen: in transparente Verfahren, in überprüfbare Korrekturen, in die sichtbare Bereitschaft von Institutionen, eigene Fehler einzuräumen. Eine Gesellschaft, die streiten kann, ohne das gemeinsame Verfahren zu kündigen, braucht keine einheitliche Wahrheit. Sie braucht Institutionen, denen man auch dann noch traut, wenn sie gegen einen entscheiden."
+          },
+          {
+            "kind": "write",
+            "prompt": "Schreiben Sie eine Stellungnahme für eine überregionale Zeitung zu der These: 'Kulturelle Bildung ist Luxus, den sich eine Gesellschaft in Krisenzeiten nicht leisten kann.' Widerlegen oder differenzieren Sie die These argumentativ.",
+            "minWords": 350,
+            "sample": "Wenn Haushalte knapp werden, trifft es zuverlässig zuerst die Kultur: Theater, Musikschulen, Bibliotheken, kulturelle Bildung an Schulen. Die Begründung klingt vernünftig – in der Krise zähle das Notwendige, nicht das Schöne. Diese Gegenüberstellung von \"notwendig\" und \"schön\" ist jedoch schon die halbe Fehlkalkulation.\n\nKulturelle Bildung ist kein Ornament auf einer ansonsten funktionierenden Gesellschaft, sondern eine Infrastruktur für Fähigkeiten, die gerade in Krisen gebraucht werden: die Fähigkeit, Perspektiven zu wechseln, Mehrdeutigkeit auszuhalten, sich sprachlich präzise zu verständigen, Konflikte symbolisch statt gewaltsam auszutragen. Wer je in einem Ensemble gespielt oder ein schwieriges Buch zu Ende gelesen hat, hat etwas geübt, das keine Kennzahl erfasst und das dennoch die Qualität öffentlicher Debatten mitbestimmt.\n\nHinzu kommt eine Verteilungsfrage. Wohlhabende Familien kaufen kulturelle Bildung privat ein – Instrumentalunterricht, Museen im Urlaub, Bücher im Regal. Wird das öffentliche Angebot gestrichen, verschwindet es nur für jene, die keine Alternative haben. Der vermeintliche Sparbeschluss ist dann in Wahrheit eine Entscheidung darüber, wessen Kinder noch Zugang haben. Eine Gesellschaft, die soziale Mobilität ernst meint, kann sich diesen \"Luxus\" am wenigsten in der Krise nehmen lassen.\n\nMan sollte die These dennoch nicht einfach umkehren. Nicht jede Institution ist gleich schützenswert, und der Verweis auf \"Kultur\" darf ineffiziente Strukturen nicht immunisieren. Legitim ist die Frage, welche Angebote wie viele Menschen tatsächlich erreichen und wo Mittel wirksamer eingesetzt wären – etwa zugunsten der kulturellen Bildung an Schulen und in benachteiligten Vierteln statt zugunsten repräsentativer Leuchttürme.\n\nDie ehrliche Formel lautet daher nicht \"Kultur zuerst\", sondern: In der Krise ist zu entscheiden, welche kulturelle Bildung für welche Menschen unverzichtbar ist – und diese ist dann auch zu finanzieren. Wer sie pauschal zum Luxus erklärt, spart nicht an einem Extra, sondern an den Voraussetzungen dafür, dass eine Gesellschaft ihre Krisen verhandeln kann, statt an ihnen zu zerbrechen."
+          }
+        ]
+      },
+      {
+        "name": "Sprechen",
+        "instruction": "Halten Sie einen zusammenhängenden, frei formulierten Vortrag und reagieren Sie anschließend auf Einwände.",
+        "items": [
+          {
+            "kind": "speak",
+            "prompt": "Vortrag (ca. 5 Minuten): 'Sollte die Gesellschaft Fehler stärker als Lernchance und weniger als Versagen behandeln – und wo hat diese \"Fehlerkultur\" ihre Grenzen?' Entwickeln Sie eine differenzierte Position mit Beispielen aus verschiedenen Bereichen.",
+            "hint": "Erwartet: klare Gliederung, abgestufte Modalität, Antizipation von Gegenargumenten, idiomatische Präzision, ein pointierter Schluss."
+          },
+          {
+            "kind": "speak",
+            "prompt": "Ihr Gesprächspartner vertritt die Ansicht, Übersetzungen von Literatur seien grundsätzlich \"Verrat am Original\". Widersprechen Sie differenziert: Gehen Sie auf den wahren Kern des Einwands ein und entwickeln Sie eine Gegenposition zur Rolle von Übersetzung als eigenständiger kultureller Leistung.",
+            "hint": "Den Einwand zunächst in seiner stärksten Form wiedergeben ('steelman'), dann Schritt für Schritt relativieren."
+          }
+        ]
+      }
+    ]
+  }
+}

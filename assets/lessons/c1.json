@@ -1,0 +1,794 @@
+{
+  "code": "C1",
+  "title": "C1 – Fachkundige Sprachverwendung",
+  "cefr": "Effective Operational Proficiency",
+  "summary": "Understand a wide range of demanding, longer texts and recognise implicit meaning; express ideas fluently and spontaneously; use language flexibly and effectively for social, academic and professional purposes.",
+  "canDo": [
+    "Follow and produce academic and professional discourse",
+    "Write well-structured essays and reports with appropriate register",
+    "Understand irony, implication and rhetorical strategy",
+    "Command idiomatic, nominal and formal styles with precision"
+  ],
+  "lessons": [
+    {
+      "id": "c1_01",
+      "title": "Wissenschaftssprache und Objektivierung",
+      "goal": "Write in a distanced, objective academic register.",
+      "grammar": "Impersonal and passive constructions: 'Es wird davon ausgegangen, dass ...', 'Im Folgenden wird gezeigt, ...'. Hedging: 'tendenziell', 'weitgehend', 'in gewisser Hinsicht', 'möglicherweise'. Funktionsverbgefüge: 'zur Anwendung kommen', 'in Frage stellen', 'in Betracht ziehen'.",
+      "vocab": [
+        {
+          "de": "die Hypothese / die Fragestellung / der Befund",
+          "en": "hypothesis / research question / finding"
+        },
+        {
+          "de": "davon ausgehen, dass ...",
+          "en": "to assume that ..."
+        },
+        {
+          "de": "in Frage stellen / in Betracht ziehen / zur Sprache bringen",
+          "en": "to call into question / to consider / to raise (a topic)"
+        },
+        {
+          "de": "sich als ... erweisen",
+          "en": "to prove to be ..."
+        },
+        {
+          "de": "einen Zusammenhang herstellen zwischen",
+          "en": "to establish a connection between"
+        },
+        {
+          "de": "weitgehend / tendenziell / vermeintlich",
+          "en": "largely / tendentially / supposedly"
+        },
+        {
+          "de": "der Vorbehalt / die Einschränkung / die Relativierung",
+          "en": "reservation / restriction / qualification"
+        },
+        {
+          "de": "im Folgenden / im Wesentlichen / letztlich",
+          "en": "in the following / essentially / ultimately"
+        },
+        {
+          "de": "eine Aussage treffen / eine Unterscheidung treffen",
+          "en": "to make a statement / to draw a distinction"
+        },
+        {
+          "de": "Die Datenlage lässt keine eindeutige Schlussfolgerung zu.",
+          "en": "The data does not permit an unambiguous conclusion."
+        },
+        {
+          "de": "Es liegt nahe, anzunehmen, dass ...",
+          "en": "It stands to reason to assume that ..."
+        },
+        {
+          "de": "Dies wirft die Frage auf, inwiefern ...",
+          "en": "This raises the question of to what extent ..."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Im Folgenden wird der Zusammenhang zwischen Schlaf und Konzentration untersucht.",
+          "en": "In the following, the connection between sleep and concentration is examined."
+        },
+        {
+          "de": "Die These erweist sich bei näherer Prüfung als nur teilweise haltbar.",
+          "en": "On closer examination, the thesis proves to be only partially tenable."
+        },
+        {
+          "de": "Diese Interpretation ist allerdings mit einem gewissen Vorbehalt zu versehen.",
+          "en": "This interpretation must, however, be qualified with a certain reservation."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Funktionsverbgefüge for 'bezweifeln':",
+          "options": [
+            "in Frage stellen",
+            "auf die Frage kommen",
+            "eine Frage haben"
+          ],
+          "answer": 0,
+          "explain": "'etw. in Frage stellen' = to call something into question."
+        },
+        {
+          "q": "Which word is a hedge (Abschwächung)?",
+          "options": [
+            "zweifellos",
+            "tendenziell",
+            "eindeutig"
+          ],
+          "answer": 1,
+          "explain": "'tendenziell' weakens the claim."
+        },
+        {
+          "q": "'sich als falsch erweisen' means ...",
+          "options": [
+            "to declare something false",
+            "to turn out to be false",
+            "to avoid an error"
+          ],
+          "answer": 1,
+          "explain": "sich erweisen als = to prove/turn out to be."
+        }
+      ]
+    },
+    {
+      "id": "c1_02",
+      "title": "Implikatur, Ironie und Zwischen-den-Zeilen",
+      "goal": "Detect implied meaning, understatement and irony in texts.",
+      "grammar": "Konjunktiv II for distancing and irony: 'Das wäre ja mal etwas Neues.' Rhetorical questions. Litotes: 'nicht gerade billig', 'nicht ganz unproblematisch'. Concessive irony markers: 'angeblich', 'bekanntlich', 'natürlich' (ironic).",
+      "vocab": [
+        {
+          "de": "die Andeutung / die Anspielung / der Unterton",
+          "en": "hint / allusion / undertone"
+        },
+        {
+          "de": "zwischen den Zeilen lesen",
+          "en": "to read between the lines"
+        },
+        {
+          "de": "die Untertreibung / die Übertreibung",
+          "en": "understatement / exaggeration"
+        },
+        {
+          "de": "beschönigen / relativieren / suggerieren",
+          "en": "to gloss over / to qualify / to suggest/imply"
+        },
+        {
+          "de": "nicht gerade / alles andere als / kaum zu übersehen",
+          "en": "not exactly / anything but / hard to overlook"
+        },
+        {
+          "de": "vordergründig / hintergründig / doppeldeutig",
+          "en": "superficial(ly) / with deeper meaning / ambiguous"
+        },
+        {
+          "de": "eine Spitze gegen jdn.",
+          "en": "a dig / a jab at someone"
+        },
+        {
+          "de": "wohlwollend / abschätzig / spöttisch",
+          "en": "benevolent / disparaging / mocking"
+        },
+        {
+          "de": "so tun, als ob ...",
+          "en": "to pretend that ..."
+        },
+        {
+          "de": "Das ist ja mal wieder typisch.",
+          "en": "That's just typical, isn't it (ironic)."
+        },
+        {
+          "de": "Man kann sich denken, wie das ausging.",
+          "en": "You can imagine how that turned out."
+        },
+        {
+          "de": "Der Text lässt offen, ob das ernst gemeint ist.",
+          "en": "The text leaves open whether that is meant seriously."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Der Kommentar ist alles andere als sachlich – hinter jeder Zeile steckt Spott.",
+          "en": "The commentary is anything but objective – there's mockery behind every line."
+        },
+        {
+          "de": "Mit der Formulierung 'angeblich zum Wohl der Bürger' deutet der Autor Zweifel an.",
+          "en": "With the phrasing 'supposedly for the citizens' good', the author signals doubt."
+        },
+        {
+          "de": "Das ist nicht gerade ein Kompliment.",
+          "en": "That is not exactly a compliment."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "'Das war ja nicht gerade clever.' — the speaker means it was ...",
+          "options": [
+            "quite clever",
+            "rather stupid",
+            "neutral"
+          ],
+          "answer": 1,
+          "explain": "Litotes: 'nicht gerade clever' = decidedly not clever."
+        },
+        {
+          "q": "'angeblich' before a claim usually signals ...",
+          "options": [
+            "full agreement",
+            "the speaker's doubt",
+            "certainty"
+          ],
+          "answer": 1,
+          "explain": "'angeblich' distances the speaker from the claim."
+        },
+        {
+          "q": "'zwischen den Zeilen lesen' means ...",
+          "options": [
+            "to skim quickly",
+            "to infer unstated meaning",
+            "to read aloud"
+          ],
+          "answer": 1,
+          "explain": "Understanding what is implied but not said."
+        }
+      ]
+    },
+    {
+      "id": "c1_03",
+      "title": "Debatte: Freiheit, Sicherheit und der Staat",
+      "goal": "Argue a complex socio-political question with structured reasoning.",
+      "grammar": "Nominalised concessive structures: 'ungeachtet dessen', 'unbeschadet der Tatsache, dass'. 'insofern ... als'. Doppelkonjunktionen: 'weder ... noch', 'sowohl ... als auch', 'entweder ... oder', 'je ... desto'. Extraposition and emphasis (Vorfeld).",
+      "vocab": [
+        {
+          "de": "die Grundrechte / die Verhältnismäßigkeit / der Rechtsstaat",
+          "en": "fundamental rights / proportionality / rule of law"
+        },
+        {
+          "de": "die Überwachung / der Eingriff / die Abwägung",
+          "en": "surveillance / infringement / balancing / trade-off"
+        },
+        {
+          "de": "die Prävention / die Kriminalitätsbekämpfung",
+          "en": "prevention / fighting crime"
+        },
+        {
+          "de": "unter Generalverdacht stellen",
+          "en": "to place under blanket suspicion"
+        },
+        {
+          "de": "die Freiheit einschränken / gewährleisten",
+          "en": "to restrict / to guarantee freedom"
+        },
+        {
+          "de": "ungeachtet dessen / unbeschadet der Tatsache, dass",
+          "en": "notwithstanding that / irrespective of the fact that"
+        },
+        {
+          "de": "einen schmalen Grat betreten",
+          "en": "to tread a fine line"
+        },
+        {
+          "de": "die Tür öffnen für Missbrauch",
+          "en": "to open the door to abuse"
+        },
+        {
+          "de": "einer Sache Grenzen setzen",
+          "en": "to set limits to something"
+        },
+        {
+          "de": "Sicherheit darf nicht zum Vorwand werden.",
+          "en": "Security must not become a pretext."
+        },
+        {
+          "de": "Die Maßnahme steht in keinem Verhältnis zum Nutzen.",
+          "en": "The measure is out of all proportion to its benefit."
+        },
+        {
+          "de": "Insofern greift das Argument zu kurz, als es Nebenwirkungen ausblendet.",
+          "en": "In this respect the argument falls short, in that it ignores side effects."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Wer Freiheit gegen Sicherheit eintauscht, verliert am Ende oft beides.",
+          "en": "Whoever trades freedom for security often loses both in the end."
+        },
+        {
+          "de": "Ungeachtet aller Bedenken wurde das Gesetz mit knapper Mehrheit beschlossen.",
+          "en": "Notwithstanding all concerns, the law was passed by a narrow majority."
+        },
+        {
+          "de": "Es braucht sowohl klare Befugnisse als auch wirksame Kontrolle.",
+          "en": "It requires both clear powers and effective oversight."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "'___ er talentiert ist, fehlt ihm die Disziplin.' (concession, nominal-ish)",
+          "options": [
+            "Sosehr",
+            "Sodass",
+            "Damit"
+          ],
+          "answer": 0,
+          "explain": "'Sosehr (auch) ..., (so) ...' concedes a point."
+        },
+        {
+          "q": "Correct pair: 'Er spricht ___ Deutsch ___ Französisch.' (both)",
+          "options": [
+            "weder ... noch",
+            "sowohl ... als auch",
+            "entweder ... oder"
+          ],
+          "answer": 1,
+          "explain": "sowohl ... als auch = both ... and."
+        },
+        {
+          "q": "'die Verhältnismäßigkeit' in law refers to whether a measure is ...",
+          "options": [
+            "popular",
+            "proportionate to its aim",
+            "cheap"
+          ],
+          "answer": 1,
+          "explain": "Proportionality: means vs. ends."
+        }
+      ]
+    },
+    {
+      "id": "c1_04",
+      "title": "Textzusammenfassung und Referieren",
+      "goal": "Summarise and report a source text accurately in your own words.",
+      "grammar": "Redewiedergabe with Konjunktiv I throughout longer stretches; switching to Konjunktiv II where K I = Indikativ. Reporting verbs with nuance: 'betonen, einräumen, bestreiten, mutmaßen, unterstellen, konzedieren'. Present tense for summarising ('Der Autor argumentiert, ...').",
+      "vocab": [
+        {
+          "de": "der Ausgangstext / die Kernaussage / der rote Faden",
+          "en": "source text / key message / common thread"
+        },
+        {
+          "de": "zusammenfassen / wiedergeben / auf den Punkt bringen",
+          "en": "to summarise / to render / to get to the point"
+        },
+        {
+          "de": "der Autor vertritt die Auffassung, dass ...",
+          "en": "the author holds the view that ..."
+        },
+        {
+          "de": "einräumen / zugestehen / relativieren",
+          "en": "to concede / to admit / to qualify"
+        },
+        {
+          "de": "bestreiten / zurückweisen / in Abrede stellen",
+          "en": "to dispute / to reject / to deny"
+        },
+        {
+          "de": "unterstellen / mutmaßen / andeuten",
+          "en": "to impute / to speculate / to hint"
+        },
+        {
+          "de": "sich beziehen auf / anknüpfen an",
+          "en": "to refer to / to build on"
+        },
+        {
+          "de": "im Kern / dem Text zufolge / laut Verfasser",
+          "en": "in essence / according to the text / according to the author"
+        },
+        {
+          "de": "die Argumentation gliedert sich in drei Teile",
+          "en": "the argument is divided into three parts"
+        },
+        {
+          "de": "Der Verfasser räumt zwar ein, dass ..., hält jedoch daran fest, dass ...",
+          "en": "The author concedes that ..., but maintains that ..."
+        },
+        {
+          "de": "Abschließend gelangt der Text zu dem Schluss, dass ...",
+          "en": "In conclusion, the text arrives at the conclusion that ..."
+        },
+        {
+          "de": "eigene Wertung vs. Wiedergabe trennen",
+          "en": "to separate one's own evaluation from reporting"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Dem Artikel zufolge sei die Reform überfällig, ihre Finanzierung jedoch ungeklärt.",
+          "en": "According to the article, the reform is [said to be] overdue, but its funding is unresolved."
+        },
+        {
+          "de": "Die Autorin betont, man dürfe Ursache und Symptom nicht verwechseln.",
+          "en": "The author stresses that one must not confuse cause and symptom."
+        },
+        {
+          "de": "Zusammenfassend lässt sich sagen, dass der Text vor allem eine Warnung ist.",
+          "en": "In summary, one can say that the text is above all a warning."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Reported: 'Sie sagt, sie ___ keine Zeit.' (K I of 'haben', 3rd sg.)",
+          "options": [
+            "habe",
+            "hätte",
+            "hat"
+          ],
+          "answer": 0,
+          "explain": "Konjunktiv I 3rd sg. of haben = 'habe'."
+        },
+        {
+          "q": "Reported plural: 'Sie sagen, sie ___ keine Zeit.' — K I 'haben' = 'haben' = Indikativ, so use:",
+          "options": [
+            "haben",
+            "hätten",
+            "habten"
+          ],
+          "answer": 1,
+          "explain": "When Konjunktiv I coincides with the indicative, switch to Konjunktiv II ('hätten')."
+        },
+        {
+          "q": "'einräumen' as a reporting verb means the author ...",
+          "options": [
+            "strongly denies",
+            "concedes a point",
+            "changes the subject"
+          ],
+          "answer": 1,
+          "explain": "einräumen = to admit/concede."
+        }
+      ]
+    },
+    {
+      "id": "c1_05",
+      "title": "Idiomatik, Kollokationen und Register",
+      "goal": "Use fixed expressions and collocations appropriately by register.",
+      "grammar": "Kollokationen (starke Verb-Nomen-Verbindungen): 'eine Entscheidung treffen', 'Kritik üben', 'Maßnahmen ergreifen', 'ein Risiko eingehen'. Register scale from colloquial to formal. Phraseologismen and their pragmatic use.",
+      "vocab": [
+        {
+          "de": "das Fettnäpfchen / ins Fettnäpfchen treten",
+          "en": "faux pas / to put one's foot in it"
+        },
+        {
+          "de": "den Faden verlieren / den roten Faden",
+          "en": "to lose one's train of thought / the common thread"
+        },
+        {
+          "de": "auf dem Schlauch stehen",
+          "en": "to be unable to think clearly / not get it"
+        },
+        {
+          "de": "etw. auf die lange Bank schieben",
+          "en": "to keep putting something off"
+        },
+        {
+          "de": "die Katze aus dem Sack lassen",
+          "en": "to let the cat out of the bag"
+        },
+        {
+          "de": "das ist nicht mein Bier",
+          "en": "that's not my problem (colloquial)"
+        },
+        {
+          "de": "sich in Grenzen halten",
+          "en": "to be limited / not that great"
+        },
+        {
+          "de": "eine Rolle spielen / ins Gewicht fallen",
+          "en": "to play a role / to carry weight"
+        },
+        {
+          "de": "Kritik üben an / Rücksicht nehmen auf",
+          "en": "to criticise / to show consideration for"
+        },
+        {
+          "de": "in Kauf nehmen / zur Kenntnis nehmen",
+          "en": "to accept (as a downside) / to take note of"
+        },
+        {
+          "de": "unter vier Augen",
+          "en": "in private, one-on-one"
+        },
+        {
+          "de": "das schlägt dem Fass den Boden aus",
+          "en": "that's the last straw"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Lass uns das lieber unter vier Augen besprechen.",
+          "en": "Let's rather discuss that in private."
+        },
+        {
+          "de": "Die Verluste halten sich in Grenzen.",
+          "en": "The losses are limited / not too bad."
+        },
+        {
+          "de": "Man hat das Problem jahrelang auf die lange Bank geschoben.",
+          "en": "The problem was put off for years."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Correct collocation: '___ Kritik an dem Plan.'",
+          "options": [
+            "machen",
+            "üben",
+            "geben"
+          ],
+          "answer": 1,
+          "explain": "'Kritik üben an' is the fixed collocation."
+        },
+        {
+          "q": "'etw. in Kauf nehmen' means ...",
+          "options": [
+            "to buy something",
+            "to accept a drawback for a goal",
+            "to refuse"
+          ],
+          "answer": 1,
+          "explain": "To put up with a disadvantage."
+        },
+        {
+          "q": "'auf die lange Bank schieben' = ...",
+          "options": [
+            "to sit down",
+            "to procrastinate",
+            "to decide quickly"
+          ],
+          "answer": 1,
+          "explain": "To keep postponing."
+        }
+      ]
+    },
+    {
+      "id": "c1_06",
+      "title": "Erörterung und Essay",
+      "goal": "Plan and write a balanced argumentative essay (Erörterung).",
+      "grammar": "Essay macro-structure: Hinführung – Problematisierung – Pro/Kontra dialektisch – begründete Position – Ausblick. Metacommunication: 'Zunächst ist festzuhalten', 'An dieser Stelle sei angemerkt', 'Es bleibt die Frage'. Präzise Gliederungssignale.",
+      "vocab": [
+        {
+          "de": "die Erörterung / die Problematisierung / die Synthese",
+          "en": "discursive essay / problematisation / synthesis"
+        },
+        {
+          "de": "die Hinführung / der Hauptteil / der Schluss",
+          "en": "lead-in / main body / conclusion"
+        },
+        {
+          "de": "abwägen / gewichten / zu einem Urteil gelangen",
+          "en": "to weigh up / to weight / to reach a judgement"
+        },
+        {
+          "de": "die Gegenposition ernst nehmen / vorwegnehmen",
+          "en": "to take the counter-position seriously / to anticipate"
+        },
+        {
+          "de": "ein Scheinargument / ein Zirkelschluss / eine Verallgemeinerung",
+          "en": "a spurious argument / circular reasoning / a generalisation"
+        },
+        {
+          "de": "es ist festzuhalten, dass ...",
+          "en": "it should be noted that ..."
+        },
+        {
+          "de": "an dieser Stelle sei angemerkt, dass ...",
+          "en": "at this point it should be remarked that ..."
+        },
+        {
+          "de": "vor diesem Hintergrund / unter diesem Gesichtspunkt",
+          "en": "against this background / from this point of view"
+        },
+        {
+          "de": "es bleibt abzuwarten, ob ...",
+          "en": "it remains to be seen whether ..."
+        },
+        {
+          "de": "die Frage lässt sich nicht pauschal beantworten",
+          "en": "the question cannot be answered in a blanket way"
+        },
+        {
+          "de": "letztlich überwiegen die Argumente für ...",
+          "en": "ultimately the arguments in favour of ... prevail"
+        },
+        {
+          "de": "ein differenziertes Bild zeichnen",
+          "en": "to paint a nuanced picture"
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Zunächst ist festzuhalten, dass der Begriff selbst umstritten ist.",
+          "en": "First it should be noted that the term itself is contested."
+        },
+        {
+          "de": "Wägt man beide Seiten ab, so überwiegen die Argumente für eine Regulierung.",
+          "en": "Weighing both sides, the arguments for regulation prevail."
+        },
+        {
+          "de": "Es bleibt abzuwarten, ob die Reform ihre Ziele erreicht.",
+          "en": "It remains to be seen whether the reform achieves its goals."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In a dialectic Erörterung, the counter-arguments should be ...",
+          "options": [
+            "ignored",
+            "presented fairly and then addressed",
+            "only mocked"
+          ],
+          "answer": 1,
+          "explain": "A strong essay engages the other side seriously."
+        },
+        {
+          "q": "'die Frage lässt sich nicht pauschal beantworten' signals ...",
+          "options": [
+            "a simple yes/no",
+            "a differentiated answer follows",
+            "the writer refuses to answer"
+          ],
+          "answer": 1,
+          "explain": "It introduces nuance."
+        },
+        {
+          "q": "'ein Zirkelschluss' is ...",
+          "options": [
+            "a strong proof",
+            "circular reasoning",
+            "a summary"
+          ],
+          "answer": 1,
+          "explain": "The conclusion presupposes what it should prove."
+        }
+      ]
+    }
+  ],
+  "exam": {
+    "title": "C1 Prüfung – Exam-style practice",
+    "note": "Original practice questions in a typical C1 exam format (Lesen, Hören, Schreiben, Sprechen). Pass mark 60%.",
+    "passPercent": 60,
+    "sections": [
+      {
+        "name": "Lesen",
+        "instruction": "Lesen Sie die anspruchsvollen Texte und wählen Sie die richtige Antwort.",
+        "items": [
+          {
+            "kind": "mc",
+            "passage": "Aus einem Feuilleton: 'Man rühmt die Rückkehr des Lagerfeuers der Nation – das gemeinsame Fernseherlebnis. Übersehen wird dabei, dass dieses Lagerfeuer stets auch ein Ausschluss war: Wer nicht dieselbe Sprache, denselben Sender, dieselbe Uhrzeit teilte, saß im Dunkeln. Die vielbeklagte Fragmentierung der Öffentlichkeit ist insofern auch eine Demokratisierung des Zugangs.'",
+            "prompt": "Welche Pointe setzt der Autor gegen die Nostalgie?",
+            "options": [
+              "Das gemeinsame Fernsehen war technisch schlecht.",
+              "Die frühere Einheit beruhte auf Ausschluss; Fragmentierung erweitert den Zugang.",
+              "Fernsehen war früher zu teuer."
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "mc",
+            "passage": "Wissenschaftsjournalismus: 'Reproduzierbarkeit gilt als Goldstandard der Forschung. Doch ein Experiment, das sich beliebig oft wiederholen lässt, untersucht womöglich gerade jene Phänomene, die stabil und damit wenig überraschend sind. Der Fokus auf Wiederholbarkeit könnte also einen konservativen Bias erzeugen.'",
+            "prompt": "Welchen möglichen Nachteil der Reproduzierbarkeit nennt der Text?",
+            "options": [
+              "Sie ist zu teuer.",
+              "Sie könnte Forschung auf stabile, wenig überraschende Phänomene lenken.",
+              "Sie verhindert Peer Review."
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "mc",
+            "passage": "Essay: 'Wer fordert, Politik solle sich \"an den Fakten\" orientieren, unterstellt, die Fakten sprächen für sich. Tatsächlich verlangt jede Faktenlage eine Wertung, bevor daraus eine Handlung folgt. Der Ruf nach Sachlichkeit ist daher selten unpolitisch – häufig verbirgt er eine bereits getroffene Wertentscheidung.'",
+            "prompt": "Was kritisiert der Autor am Ruf nach \"Sachlichkeit\"?",
+            "options": [
+              "Er ist zu kompliziert.",
+              "Er tarnt eine Wertentscheidung als reine Faktentreue.",
+              "Er ignoriert wissenschaftliche Studien."
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "mc",
+            "passage": "Aus einer Kolumne: 'Die Behörde teilt mit, man prüfe den Vorgang \"mit der gebotenen Sorgfalt\" und werde \"zu gegebener Zeit\" informieren. In der Verwaltungssprache heißt das: Es wird dauern, und niemand will sich festlegen.'",
+            "prompt": "Wie deutet der Kolumnist die Behördenformulierung?",
+            "options": [
+              "als Zeichen schneller Bearbeitung",
+              "als höfliche Umschreibung für Verzögerung und Unverbindlichkeit",
+              "als Eingeständnis eines Fehlers"
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "mc",
+            "passage": "Fachtext Ökonomie: 'Ein bedingungsloses Grundeinkommen würde Erwerbsarbeit und Einkommen entkoppeln. Kritiker sehen darin einen Anreizverlust; Befürworter halten dagegen, schon heute sei ein Großteil gesellschaftlich notwendiger Arbeit – Sorge, Pflege, Ehrenamt – unbezahlt. Die Debatte kreist letztlich um die Frage, was als \"Arbeit\" überhaupt zählt.'",
+            "prompt": "Worum kreist die Debatte laut Text im Kern?",
+            "options": [
+              "um die Höhe der Auszahlung",
+              "um die Definition von \"Arbeit\"",
+              "um die Finanzierung durch Steuern"
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "mc",
+            "passage": "Literaturkritik: 'Der Erzähler beteuert auf jeder Seite seine Aufrichtigkeit – und gerade diese Penetranz lässt den Leser misstrauisch werden. Der Roman lebt von der Kluft zwischen dem, was die Figur über sich sagt, und dem, was ihre Handlungen verraten.'",
+            "prompt": "Worauf beruht die Wirkung des Romans?",
+            "options": [
+              "auf einer spannenden Kriminalhandlung",
+              "auf der Diskrepanz zwischen Selbstdarstellung und Handeln der Figur",
+              "auf einer historisch genauen Kulisse"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "name": "Hören",
+        "instruction": "Tippen Sie auf ▶, hören Sie (zweimal möglich) und wählen Sie die richtige Antwort.",
+        "items": [
+          {
+            "kind": "listen",
+            "audioText": "Der Soziologe im Interview: Wenn wir sagen, eine Gesellschaft werde \"gespaltener\", messen wir das meist an Einstellungen in Umfragen. Nur: Die Bereitschaft, extreme Positionen anzukreuzen, ist selbst gestiegen, ohne dass sich das Verhalten im Alltag entsprechend verändert hätte. Die Spaltung findet vielleicht eher im Ausdruck statt als in der Sache.",
+            "prompt": "Was gibt der Soziologe zu bedenken?",
+            "options": [
+              "Die Gesellschaft ist eindeutig tief gespalten.",
+              "Die gemessene Spaltung könnte eher den Ausdruck als das tatsächliche Verhalten betreffen.",
+              "Umfragen sind grundsätzlich wertlos."
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "listen",
+            "audioText": "Die Kuratorin erklärt: Wir haben die Werke bewusst nicht chronologisch gehängt. Eine Zeitachse suggeriert Fortschritt, ein Von-hier-nach-dort. Wir wollten stattdessen Brüche zeigen, Rückgriffe, Sackgassen. Besucher sind zunächst irritiert, aber genau diese Irritation ist Teil der Ausstellung.",
+            "prompt": "Warum ist die Ausstellung nicht chronologisch aufgebaut?",
+            "options": [
+              "aus Platzmangel",
+              "um die Vorstellung von linearem Fortschritt zu vermeiden",
+              "weil die Datierung unbekannt ist"
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "listen",
+            "audioText": "Der Jurist im Podcast: Das Argument \"Wer nichts zu verbergen hat, hat nichts zu befürchten\" verkennt, dass Privatsphäre kein Schutz für Fehlverhalten ist, sondern die Voraussetzung, überhaupt frei zu handeln. Wer sich ständig beobachtet fühlt, verhält sich angepasst – auch dort, wo Anpassung gar nicht nötig wäre.",
+            "prompt": "Wie entkräftet der Jurist das genannte Argument?",
+            "options": [
+              "Er stimmt ihm im Wesentlichen zu.",
+              "Privatsphäre ermögliche freies Handeln, nicht bloß den Schutz von Fehlverhalten.",
+              "Überwachung sei technisch nicht machbar."
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "listen",
+            "audioText": "Die Ökonomin: Man vergleicht Bildungsausgaben gern zwischen Ländern als Prozent des Bruttoinlandsprodukts. Das ist irreführend, wenn die Bevölkerungsstruktur stark abweicht. Ein Land mit vielen jungen Menschen muss mehr ausgeben, um pro Kopf denselben Standard zu halten. Die nackte Prozentzahl sagt also wenig.",
+            "prompt": "Warum ist der übliche Vergleich der Bildungsausgaben laut der Ökonomin problematisch?",
+            "options": [
+              "Die Zahlen sind oft gefälscht.",
+              "Er berücksichtigt Unterschiede in der Altersstruktur nicht.",
+              "Bildung lässt sich nicht in Geld messen."
+            ],
+            "answer": 1
+          },
+          {
+            "kind": "listen",
+            "audioText": "Der Redakteur: Wir bekommen fast täglich die Frage, warum wir eine bestimmte Meldung \"nicht bringen\". Oft lautet die Antwort schlicht: Wir konnten sie nicht ausreichend verifizieren. Nichtberichten ist auch eine Entscheidung – nur eine, die niemand sieht und die deshalb wie Verschweigen wirkt.",
+            "prompt": "Was betont der Redakteur?",
+            "options": [
+              "dass die Redaktion nie etwas zurückhält",
+              "dass die Entscheidung, nicht zu berichten, unsichtbar bleibt und wie Verschweigen wirken kann",
+              "dass Verifikation überbewertet wird"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "name": "Schreiben",
+        "instruction": "Schreiben Sie einen strukturierten Text von mindestens 230 Wörtern.",
+        "items": [
+          {
+            "kind": "write",
+            "prompt": "In einer Fachzeitschrift erscheint die Behauptung: 'Künstliche Intelligenz wird das eigenständige Schreibenlernen überflüssig machen.' Verfassen Sie eine Erörterung: Führen Sie ins Thema ein, stellen Sie Argumente dafür und dagegen dialektisch dar und gelangen Sie zu einer begründeten Position mit Ausblick.",
+            "minWords": 230,
+            "sample": "Die Behauptung, KI mache das eigenständige Schreibenlernen überflüssig, klingt zunächst plausibel: Wenn ein System auf Knopfdruck korrekte, gut strukturierte Texte liefert, scheint das mühsame Üben von Formulierung und Aufbau verzichtbar. Tatsächlich lässt sich argumentieren, dass die Technik Routinen übernimmt, so wie der Taschenrechner das schriftliche Wurzelziehen verdrängt hat, ohne dass die mathematische Bildung zusammengebrochen wäre.\n\nBei näherer Betrachtung trägt der Vergleich jedoch nur begrenzt. Schreiben ist nicht allein Textproduktion, sondern ein Werkzeug des Denkens. Wer einen Gedanken ausformuliert, prüft seine Kohärenz, entdeckt Lücken und ordnet Argumente. Diese kognitive Arbeit lässt sich nicht auslagern, ohne zugleich die Fähigkeit zu verlieren, die Qualität eines fremden – auch eines maschinellen – Textes zu beurteilen. Wer nie selbst gegliedert hat, erkennt eine schlechte Gliederung nicht.\n\nHinzu kommt ein bildungspolitischer Einwand: Der kompetente Umgang mit KI-Texten setzt genau jene Kompetenzen voraus, die angeblich überflüssig werden. Die Kluft zwischen denen, die Ergebnisse kritisch einordnen können, und denen, die sie nur übernehmen, dürfte sich vertiefen.\n\nMeiner Auffassung nach wird sich verschieben, was geübt wird, nicht ob geübt wird. Der Schwerpunkt verlagert sich von der ersten Rohfassung hin zu Konzeption, Prüfung und Überarbeitung. Schulen sollten KI deshalb nicht verbieten, sondern ihren reflektierten Einsatz zum Lerngegenstand machen. Ob das gelingt, hängt weniger von der Technik ab als von der Bereitschaft, Curricula und Prüfungsformen anzupassen."
+          }
+        ]
+      },
+      {
+        "name": "Sprechen",
+        "instruction": "Sprechen Sie zusammenhängend, flüssig und strukturiert.",
+        "items": [
+          {
+            "kind": "speak",
+            "prompt": "Vortrag (ca. 4 Minuten): 'Bedeutet ständige Erreichbarkeit Freiheit oder Zwang?' Führen Sie ins Thema ein, entwickeln Sie eine differenzierte Argumentation und schließen Sie mit einer eigenen, begründeten Position.",
+            "hint": "Gliederung sprachlich markieren: 'Ich beginne mit ...', 'Damit komme ich zum zweiten Punkt ...', 'Ich fasse zusammen ...'. Hedging einbauen."
+          },
+          {
+            "kind": "speak",
+            "prompt": "Diskussion: Verteidigen Sie die These, dass kulturelle Einrichtungen (Theater, Opern) auch dann öffentlich finanziert werden sollten, wenn sie nur eine Minderheit erreichen. Gehen Sie auf Gegenargumente ein.",
+            "hint": "Gegenargumente vorwegnehmen und entkräften: 'Nun könnte man einwenden, dass ... Dem ist entgegenzuhalten, dass ...'"
+          }
+        ]
+      }
+    ]
+  }
+}

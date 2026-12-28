@@ -1,0 +1,3796 @@
+{
+ "code": "A1",
+ "title": "A1 – Anfänger",
+ "cefr": "Breakthrough",
+ "summary": "Absolute beginner. Understand and use everyday expressions, introduce yourself, ask and answer simple personal questions.",
+ "canDo": [
+  "Greet people, introduce myself and ask simple personal questions",
+  "Count, spell, give dates, phone numbers and fill in forms",
+  "Talk about family, home, food, hobbies, work and daily routine",
+  "Shop, order in a café, make appointments, ask for the way",
+  "Describe simple health problems, clothes and the weather",
+  "Write short messages, invitations and emails"
+ ],
+ "lessons": [
+  {
+   "id": "a1_01",
+   "title": "Begrüßung und Vorstellung",
+   "goal": "Greet people and say who you are.",
+   "grammar": "Formal 'Sie' vs informal 'du'. Verb 'sein': ich bin, du bist, er/sie ist, wir sind, ihr seid, sie/Sie sind. Word order: verb in position 2.",
+   "vocab": [
+    {
+     "de": "Hallo",
+     "en": "Hello"
+    },
+    {
+     "de": "Guten Morgen",
+     "en": "Good morning"
+    },
+    {
+     "de": "Guten Tag",
+     "en": "Good day / Hello"
+    },
+    {
+     "de": "Guten Abend",
+     "en": "Good evening"
+    },
+    {
+     "de": "Auf Wiedersehen",
+     "en": "Goodbye (formal)"
+    },
+    {
+     "de": "Tschüss",
+     "en": "Bye (informal)"
+    },
+    {
+     "de": "Ich heiße ...",
+     "en": "My name is ..."
+    },
+    {
+     "de": "Ich bin ...",
+     "en": "I am ..."
+    },
+    {
+     "de": "Wie heißt du?",
+     "en": "What is your name? (informal)"
+    },
+    {
+     "de": "Wie heißen Sie?",
+     "en": "What is your name? (formal)"
+    },
+    {
+     "de": "Freut mich",
+     "en": "Nice to meet you"
+    },
+    {
+     "de": "Wie geht es dir?",
+     "en": "How are you? (informal)"
+    },
+    {
+     "de": "Wie geht es Ihnen?",
+     "en": "How are you? (formal)"
+    },
+    {
+     "de": "Gut, danke.",
+     "en": "Fine, thanks."
+    },
+    {
+     "de": "Es geht.",
+     "en": "So-so."
+    },
+    {
+     "de": "Nicht so gut.",
+     "en": "Not so good."
+    },
+    {
+     "de": "Gute Nacht",
+     "en": "Good night"
+    },
+    {
+     "de": "Bis morgen!",
+     "en": "See you tomorrow!"
+    },
+    {
+     "de": "Herr / Frau",
+     "en": "Mr / Mrs, Ms"
+    },
+    {
+     "de": "Entschuldigung",
+     "en": "Excuse me / sorry"
+    },
+    {
+     "de": "Danke / Bitte",
+     "en": "Thank you / please, you're welcome"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Guten Tag, ich heiße Anna. Wie heißen Sie?",
+     "en": "Hello, my name is Anna. What is your name?"
+    },
+    {
+     "de": "Hallo! Ich bin Tom. Freut mich!",
+     "en": "Hi! I am Tom. Nice to meet you!"
+    },
+    {
+     "de": "Mir geht es gut, danke. Und dir?",
+     "en": "I am well, thank you. And you?"
+    },
+    {
+     "de": "Guten Morgen, Frau Weber! Wie geht es Ihnen?",
+     "en": "Good morning, Ms Weber! How are you?"
+    },
+    {
+     "de": "Danke, gut. Und Ihnen?",
+     "en": "Fine, thanks. And you?"
+    },
+    {
+     "de": "Ich bin Muhammad. Und wer bist du?",
+     "en": "I'm Muhammad. And who are you?"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "You meet your new boss. Which greeting fits best?",
+     "options": [
+      "Hallo, wie geht's?",
+      "Guten Tag, wie heißen Sie?",
+      "Na, alles klar?"
+     ],
+     "answer": 1,
+     "explain": "With a boss you use the formal 'Sie' and a neutral greeting."
+    },
+    {
+     "q": "Complete: 'Ich ___ Sara.'",
+     "options": [
+      "bin",
+      "bist",
+      "ist"
+     ],
+     "answer": 0,
+     "explain": "1st person singular of 'sein' is 'bin'."
+    },
+    {
+     "q": "'Wie heißt du?' is asking for your ...",
+     "options": [
+      "age",
+      "name",
+      "address"
+     ],
+     "answer": 1,
+     "explain": "'heißen' = to be called."
+    },
+    {
+     "q": "A friend asks 'Wie geht's?'. A good answer:",
+     "options": [
+      "Ich heiße Tom.",
+      "Gut, danke. Und dir?",
+      "Ich komme aus Pakistan."
+     ],
+     "answer": 1,
+     "explain": "'Wie geht's?' asks how you are."
+    },
+    {
+     "q": "'wir ___ Studenten'",
+     "options": [
+      "sind",
+      "seid",
+      "ist"
+     ],
+     "answer": 0,
+     "explain": "wir sind, ihr seid, er ist."
+    }
+   ],
+   "speak": [
+    "Wie heißen Sie?",
+    "Wie geht es Ihnen?",
+    "Wer sind Sie? Stellen Sie sich kurz vor.",
+    "Wie sagt man auf Deutsch 'good night'?"
+   ],
+   "roleplay": "You are a new neighbour meeting the learner in the stairwell of a building in Berlin. Greet formally (Sie), ask name and how they are, then say goodbye politely.",
+   "examTag": "A1 exam: Sprechen Teil 1"
+  },
+  {
+   "id": "a1_02",
+   "title": "Herkunft und Sprachen",
+   "goal": "Say where you are from, where you live and which languages you speak.",
+   "grammar": "Regular verb endings (kommen, wohnen, sprechen): ich -e, du -st, er/sie -t, wir -en, ihr -t, sie -en. 'aus' + country: 'Ich komme aus Indien.' 'in' + city: 'Ich wohne in Berlin.'",
+   "vocab": [
+    {
+     "de": "Ich komme aus ...",
+     "en": "I come from ..."
+    },
+    {
+     "de": "Ich wohne in ...",
+     "en": "I live in ..."
+    },
+    {
+     "de": "das Land",
+     "en": "the country"
+    },
+    {
+     "de": "die Stadt",
+     "en": "the city"
+    },
+    {
+     "de": "die Sprache",
+     "en": "the language"
+    },
+    {
+     "de": "Deutschland",
+     "en": "Germany"
+    },
+    {
+     "de": "Österreich",
+     "en": "Austria"
+    },
+    {
+     "de": "die Schweiz",
+     "en": "Switzerland"
+    },
+    {
+     "de": "Ich spreche Englisch und ein bisschen Deutsch.",
+     "en": "I speak English and a little German."
+    },
+    {
+     "de": "Woher kommst du?",
+     "en": "Where are you from?"
+    },
+    {
+     "de": "Wo wohnst du?",
+     "en": "Where do you live?"
+    },
+    {
+     "de": "Welche Sprachen sprichst du?",
+     "en": "Which languages do you speak?"
+    },
+    {
+     "de": "Pakistan",
+     "en": "Pakistan"
+    },
+    {
+     "de": "Urdu",
+     "en": "Urdu"
+    },
+    {
+     "de": "Englisch",
+     "en": "English"
+    },
+    {
+     "de": "die Muttersprache",
+     "en": "mother tongue"
+    },
+    {
+     "de": "ein bisschen",
+     "en": "a little"
+    },
+    {
+     "de": "gut / sehr gut",
+     "en": "well / very well"
+    },
+    {
+     "de": "lernen",
+     "en": "to learn"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Ich komme aus Indien und wohne jetzt in München.",
+     "en": "I come from India and now live in Munich."
+    },
+    {
+     "de": "Meine Muttersprache ist Hindi.",
+     "en": "My mother tongue is Hindi."
+    },
+    {
+     "de": "Ich lerne seit zwei Monaten Deutsch.",
+     "en": "I have been learning German for two months."
+    },
+    {
+     "de": "Ich komme aus Pakistan, aus Islamabad.",
+     "en": "I come from Pakistan, from Islamabad."
+    },
+    {
+     "de": "Ich spreche Urdu, Englisch und ein bisschen Deutsch.",
+     "en": "I speak Urdu, English and a little German."
+    },
+    {
+     "de": "Woher kommen Sie? – Aus der Türkei.",
+     "en": "Where are you from? – From Turkey."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Ich komme ___ Spanien.'",
+     "options": [
+      "in",
+      "aus",
+      "von"
+     ],
+     "answer": 1,
+     "explain": "Origin from a country uses 'aus'."
+    },
+    {
+     "q": "'du (sprechen)' → ?",
+     "options": [
+      "sprichst",
+      "sprechst",
+      "spricht"
+     ],
+     "answer": 0,
+     "explain": "'sprechen' is a stem-changing verb: e → i in du/er/sie forms."
+    },
+    {
+     "q": "'Ich wohne ___ Hamburg.'",
+     "options": [
+      "aus",
+      "in",
+      "nach"
+     ],
+     "answer": 1,
+     "explain": "Location in a city uses 'in'."
+    },
+    {
+     "q": "'Ich ___ in Islamabad.'",
+     "options": [
+      "wohne",
+      "wohnst",
+      "wohnt"
+     ],
+     "answer": 0,
+     "explain": "ich → -e: ich wohne."
+    },
+    {
+     "q": "'Er ___ Englisch.'",
+     "options": [
+      "sprecht",
+      "spricht",
+      "sprechen"
+     ],
+     "answer": 1,
+     "explain": "sprechen is irregular: du sprichst, er spricht."
+    },
+    {
+     "q": "Countries with an article: 'Ich komme aus ___ Schweiz.'",
+     "options": [
+      "die",
+      "der",
+      "dem"
+     ],
+     "answer": 1,
+     "explain": "aus + dative: die Schweiz → aus der Schweiz."
+    }
+   ],
+   "speak": [
+    "Woher kommen Sie?",
+    "Wo wohnen Sie?",
+    "Welche Sprachen sprechen Sie?",
+    "Seit wann lernen Sie Deutsch?"
+   ],
+   "roleplay": "You meet the learner at a German language course on the first day. Ask where they come from, where they live, which languages they speak and why they learn German. Tell them a little about yourself (you are from Hamburg).",
+   "examTag": "A1 exam: Sprechen Teil 1"
+  },
+  {
+   "id": "a1_03",
+   "title": "Zahlen, Buchstabieren, Kontakt",
+   "goal": "Count 0–100, spell your name and give contact details.",
+   "grammar": "Numbers 13–19 = unit + 'zehn'. 21+ = unit + 'und' + ten (einundzwanzig). Tens: zwanzig, dreißig, vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig, (ein)hundert.",
+   "vocab": [
+    {
+     "de": "null, eins, zwei, drei, vier, fünf",
+     "en": "0,1,2,3,4,5"
+    },
+    {
+     "de": "sechs, sieben, acht, neun, zehn",
+     "en": "6,7,8,9,10"
+    },
+    {
+     "de": "elf, zwölf, dreizehn",
+     "en": "11,12,13"
+    },
+    {
+     "de": "zwanzig, einundzwanzig",
+     "en": "20, 21"
+    },
+    {
+     "de": "hundert",
+     "en": "100"
+    },
+    {
+     "de": "die Telefonnummer",
+     "en": "phone number"
+    },
+    {
+     "de": "die E-Mail-Adresse",
+     "en": "email address"
+    },
+    {
+     "de": "die Hausnummer",
+     "en": "house number"
+    },
+    {
+     "de": "die Postleitzahl",
+     "en": "postcode"
+    },
+    {
+     "de": "buchstabieren",
+     "en": "to spell"
+    },
+    {
+     "de": "Wie ist deine Nummer?",
+     "en": "What is your number?"
+    },
+    {
+     "de": "Können Sie das buchstabieren?",
+     "en": "Can you spell that?"
+    },
+    {
+     "de": "dreißig, vierzig, fünfzig",
+     "en": "thirty, forty, fifty"
+    },
+    {
+     "de": "das Alter",
+     "en": "age"
+    },
+    {
+     "de": "Wie alt bist du?",
+     "en": "How old are you?"
+    },
+    {
+     "de": "Ich bin zwanzig Jahre alt.",
+     "en": "I'm twenty years old."
+    },
+    {
+     "de": "der Name / der Vorname",
+     "en": "surname / first name"
+    },
+    {
+     "de": "die Adresse",
+     "en": "address"
+    },
+    {
+     "de": "Wie bitte?",
+     "en": "Pardon?"
+    },
+    {
+     "de": "Noch einmal, bitte.",
+     "en": "Once more, please."
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Meine Nummer ist null eins sieben – drei drei – neun null.",
+     "en": "My number is 017-33-90."
+    },
+    {
+     "de": "Ich wohne in der Bahnhofstraße 14, 10115 Berlin.",
+     "en": "I live at Bahnhofstraße 14, 10115 Berlin."
+    },
+    {
+     "de": "Das schreibt man S-A-R-A.",
+     "en": "You write that S-A-R-A."
+    },
+    {
+     "de": "Wie ist Ihr Name? – Hassan. H-A-S-S-A-N.",
+     "en": "What is your name? – Hassan. H-A-S-S-A-N."
+    },
+    {
+     "de": "Meine Telefonnummer ist null drei eins eins, eins fünf zwei sieben vier drei drei.",
+     "en": "My phone number is 0311 1527433."
+    },
+    {
+     "de": "Wie ist Ihre E-Mail-Adresse?",
+     "en": "What is your email address?"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How do you say 47 in German?",
+     "options": [
+      "vierundsiebzig",
+      "siebenundvierzig",
+      "vierzigsieben"
+     ],
+     "answer": 1,
+     "explain": "Unit first: sieben-und-vierzig."
+    },
+    {
+     "q": "'einundzwanzig' = ?",
+     "options": [
+      "12",
+      "21",
+      "22"
+     ],
+     "answer": 1,
+     "explain": "eins + und + zwanzig = 21."
+    },
+    {
+     "q": "'die Postleitzahl' is the ...",
+     "options": [
+      "postcode",
+      "phone number",
+      "surname"
+     ],
+     "answer": 0,
+     "explain": "PLZ = Postleitzahl."
+    },
+    {
+     "q": "47 =",
+     "options": [
+      "vierundsiebzig",
+      "siebenundvierzig",
+      "vierzigsieben"
+     ],
+     "answer": 1,
+     "explain": "Unit first: sieben-und-vierzig."
+    },
+    {
+     "q": "'ß' is spelled:",
+     "options": [
+      "Doppel-S",
+      "Eszett",
+      "S-Z"
+     ],
+     "answer": 1,
+     "explain": "ß = Eszett (or 'scharfes S')."
+    }
+   ],
+   "speak": [
+    "Buchstabieren Sie bitte Ihren Namen.",
+    "Wie ist Ihre Telefonnummer?",
+    "Wie alt sind Sie?",
+    "Was ist Ihre Hausnummer?"
+   ],
+   "roleplay": "You work at the reception of a language school and are registering the learner. Ask for surname (and how to spell it), first name, age, phone number and email address. Repeat numbers back to check them.",
+   "examTag": "A1 exam: Hören Teil 3 · Sprechen Teil 1 (spell, numbers)"
+  },
+  {
+   "id": "a1_04",
+   "title": "Artikel und Nomen",
+   "goal": "Use der/die/das, ein/eine and plural forms.",
+   "grammar": "Every noun has a gender: der (m), die (f), das (n). Indefinite: ein (m/n), eine (f). Negative: kein/keine. Plurals vary; learn them with the word. All nouns are capitalised.",
+   "vocab": [
+    {
+     "de": "der Tisch, die Tische",
+     "en": "the table(s)"
+    },
+    {
+     "de": "die Lampe, die Lampen",
+     "en": "the lamp(s)"
+    },
+    {
+     "de": "das Buch, die Bücher",
+     "en": "the book(s)"
+    },
+    {
+     "de": "der Stuhl, die Stühle",
+     "en": "the chair(s)"
+    },
+    {
+     "de": "das Fenster, die Fenster",
+     "en": "the window(s)"
+    },
+    {
+     "de": "die Tür, die Türen",
+     "en": "the door(s)"
+    },
+    {
+     "de": "der Computer",
+     "en": "the computer"
+    },
+    {
+     "de": "das Handy",
+     "en": "the mobile phone"
+    },
+    {
+     "de": "ein / eine",
+     "en": "a / an"
+    },
+    {
+     "de": "kein / keine",
+     "en": "no / not a"
+    },
+    {
+     "de": "Was ist das?",
+     "en": "What is that?"
+    },
+    {
+     "de": "Das ist ein/eine ...",
+     "en": "That is a ..."
+    },
+    {
+     "de": "der Kuli",
+     "en": "pen"
+    },
+    {
+     "de": "der Bleistift",
+     "en": "pencil"
+    },
+    {
+     "de": "das Heft",
+     "en": "exercise book"
+    },
+    {
+     "de": "die Tasche",
+     "en": "bag"
+    },
+    {
+     "de": "der Schlüssel",
+     "en": "key"
+    },
+    {
+     "de": "die Brille",
+     "en": "glasses"
+    },
+    {
+     "de": "neu / alt",
+     "en": "new / old"
+    },
+    {
+     "de": "groß / klein",
+     "en": "big / small"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Das ist ein Buch und das ist eine Lampe.",
+     "en": "This is a book and this is a lamp."
+    },
+    {
+     "de": "Das ist kein Stuhl, das ist ein Tisch.",
+     "en": "That is not a chair, that is a table."
+    },
+    {
+     "de": "Die Bücher sind neu.",
+     "en": "The books are new."
+    },
+    {
+     "de": "Wie heißt das auf Deutsch? – Das ist ein Kuli.",
+     "en": "What is that called in German? – That is a pen."
+    },
+    {
+     "de": "Ist das dein Schlüssel? – Nein, das ist nicht mein Schlüssel.",
+     "en": "Is that your key? – No, that's not my key."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which article: '___ Frau'?",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": 1,
+     "explain": "'Frau' is feminine → die."
+    },
+    {
+     "q": "Plural of 'das Buch'?",
+     "options": [
+      "die Buchs",
+      "die Bücher",
+      "die Buchen"
+     ],
+     "answer": 1,
+     "explain": "Umlaut + -er plural: Bücher."
+    },
+    {
+     "q": "'Das ist ___ Kaffee, das ist Tee.' (negation)",
+     "options": [
+      "kein",
+      "keine",
+      "nicht"
+     ],
+     "answer": 0,
+     "explain": "'Kaffee' is masculine → 'kein Kaffee'."
+    },
+    {
+     "q": "'___ Lampe ist neu.'",
+     "options": [
+      "Der",
+      "Die",
+      "Das"
+     ],
+     "answer": 1,
+     "explain": "die Lampe (feminine)."
+    },
+    {
+     "q": "Plural of 'das Buch':",
+     "options": [
+      "die Buchs",
+      "die Bücher",
+      "die Buche"
+     ],
+     "answer": 1,
+     "explain": "das Buch → die Bücher."
+    },
+    {
+     "q": "'Ich habe ___ Auto.' (no car)",
+     "options": [
+      "nicht",
+      "kein",
+      "keine"
+     ],
+     "answer": 1,
+     "explain": "das Auto → kein Auto."
+    }
+   ],
+   "speak": [
+    "Was ist das? Zeigen Sie auf einen Gegenstand und sagen Sie: Das ist ...",
+    "Was haben Sie in Ihrer Tasche?",
+    "Haben Sie ein Auto?"
+   ],
+   "roleplay": "You and the learner are in an empty new office. Ask what is in the room and what is missing (Was gibt es? Gibt es einen Tisch? Nein, es gibt keinen ...). Keep it very simple.",
+   "examTag": "A1 exam: Lesen Teil 1"
+  },
+  {
+   "id": "a1_05",
+   "title": "Familie und Possessivartikel",
+   "goal": "Describe your family and say what belongs to whom.",
+   "grammar": "Possessive: mein/mein/meine (my), dein/dein/deine (your). Use -e ending before feminine and plural nouns: meine Mutter, meine Eltern; mein Vater, mein Kind.",
+   "vocab": [
+    {
+     "de": "die Familie",
+     "en": "the family"
+    },
+    {
+     "de": "die Mutter / der Vater",
+     "en": "mother / father"
+    },
+    {
+     "de": "die Eltern",
+     "en": "parents"
+    },
+    {
+     "de": "die Schwester / der Bruder",
+     "en": "sister / brother"
+    },
+    {
+     "de": "die Tochter / der Sohn",
+     "en": "daughter / son"
+    },
+    {
+     "de": "die Großmutter / der Großvater",
+     "en": "grandmother / grandfather"
+    },
+    {
+     "de": "die Frau / der Mann",
+     "en": "wife/woman / husband/man"
+    },
+    {
+     "de": "das Kind, die Kinder",
+     "en": "child(ren)"
+    },
+    {
+     "de": "ledig / verheiratet",
+     "en": "single / married"
+    },
+    {
+     "de": "Wie viele Geschwister hast du?",
+     "en": "How many siblings do you have?"
+    },
+    {
+     "de": "Hast du Kinder?",
+     "en": "Do you have children?"
+    },
+    {
+     "de": "Das ist meine Familie.",
+     "en": "This is my family."
+    },
+    {
+     "de": "die Geschwister",
+     "en": "siblings"
+    },
+    {
+     "de": "der Onkel / die Tante",
+     "en": "uncle / aunt"
+    },
+    {
+     "de": "der Cousin / die Cousine",
+     "en": "cousin"
+    },
+    {
+     "de": "die Großeltern",
+     "en": "grandparents"
+    },
+    {
+     "de": "geschieden",
+     "en": "divorced"
+    },
+    {
+     "de": "sein / ihr",
+     "en": "his / her"
+    },
+    {
+     "de": "unser",
+     "en": "our"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Ich habe eine Schwester und zwei Brüder.",
+     "en": "I have one sister and two brothers."
+    },
+    {
+     "de": "Meine Eltern wohnen in Indien.",
+     "en": "My parents live in India."
+    },
+    {
+     "de": "Mein Bruder ist zehn Jahre alt.",
+     "en": "My brother is ten years old."
+    },
+    {
+     "de": "Mein Vater heißt Ahmed. Er ist Ingenieur.",
+     "en": "My father is called Ahmed. He is an engineer."
+    },
+    {
+     "de": "Meine Schwester ist vierzehn und geht noch zur Schule.",
+     "en": "My sister is fourteen and still goes to school."
+    },
+    {
+     "de": "Das ist meine Mutter und das ist ihr Bruder.",
+     "en": "That's my mother and that's her brother."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'___ Mutter heißt Maria.'",
+     "options": [
+      "Mein",
+      "Meine",
+      "Meiner"
+     ],
+     "answer": 1,
+     "explain": "'Mutter' is feminine → 'meine'."
+    },
+    {
+     "q": "'die Eltern' is ...",
+     "options": [
+      "singular masculine",
+      "plural only",
+      "feminine singular"
+     ],
+     "answer": 1,
+     "explain": "'Eltern' exists only in the plural."
+    },
+    {
+     "q": "'Hast du Geschwister?' asks about ...",
+     "options": [
+      "parents",
+      "siblings",
+      "children"
+     ],
+     "answer": 1,
+     "explain": "Geschwister = brothers and sisters."
+    },
+    {
+     "q": "'___ Eltern wohnen in Lahore.'",
+     "options": [
+      "Mein",
+      "Meine",
+      "Meinen"
+     ],
+     "answer": 1,
+     "explain": "Plural → meine."
+    },
+    {
+     "q": "Tom has a sister. '___ Schwester heißt Lisa.'",
+     "options": [
+      "Ihre",
+      "Seine",
+      "Sein"
+     ],
+     "answer": 1,
+     "explain": "his = sein; feminine noun → seine."
+    }
+   ],
+   "speak": [
+    "Erzählen Sie von Ihrer Familie.",
+    "Haben Sie Geschwister? Wie alt sind sie?",
+    "Wo wohnen Ihre Eltern?",
+    "Sind Sie verheiratet?"
+   ],
+   "roleplay": "You are a German friend looking at photos of the learner's family on their phone. Ask who each person is, how old they are, where they live and what they do.",
+   "examTag": "A1 exam: Sprechen Teil 2"
+  },
+  {
+   "id": "a1_06",
+   "title": "Im Café und beim Einkaufen",
+   "goal": "Order politely, ask prices and pay.",
+   "grammar": "Polite requests: 'Ich hätte gern ...' / 'Ich möchte ...'. Accusative after these verbs: 'einen Kaffee' (der → einen), 'eine Cola' (die → eine), 'ein Wasser' (das → ein).",
+   "vocab": [
+    {
+     "de": "der Kaffee / der Tee",
+     "en": "coffee / tea"
+    },
+    {
+     "de": "das Wasser / der Saft",
+     "en": "water / juice"
+    },
+    {
+     "de": "das Brot / das Brötchen",
+     "en": "bread / bread roll"
+    },
+    {
+     "de": "der Kuchen / das Stück",
+     "en": "cake / piece"
+    },
+    {
+     "de": "die Rechnung",
+     "en": "the bill"
+    },
+    {
+     "de": "Ich hätte gern ...",
+     "en": "I would like ..."
+    },
+    {
+     "de": "Was kostet das?",
+     "en": "What does that cost?"
+    },
+    {
+     "de": "Zusammen oder getrennt?",
+     "en": "Together or separately?"
+    },
+    {
+     "de": "Das macht 4,50 Euro.",
+     "en": "That comes to 4.50 euros."
+    },
+    {
+     "de": "Stimmt so.",
+     "en": "Keep the change."
+    },
+    {
+     "de": "billig / teuer",
+     "en": "cheap / expensive"
+    },
+    {
+     "de": "Haben Sie ...?",
+     "en": "Do you have ...?"
+    },
+    {
+     "de": "Ich möchte ...",
+     "en": "I would like ..."
+    },
+    {
+     "de": "Was möchten Sie?",
+     "en": "What would you like?"
+    },
+    {
+     "de": "Sonst noch etwas?",
+     "en": "Anything else?"
+    },
+    {
+     "de": "Das ist alles.",
+     "en": "That's all."
+    },
+    {
+     "de": "das Kilo / das Gramm",
+     "en": "kilo / gram"
+    },
+    {
+     "de": "die Flasche",
+     "en": "bottle"
+    },
+    {
+     "de": "bar / mit Karte",
+     "en": "in cash / by card"
+    },
+    {
+     "de": "der Supermarkt",
+     "en": "supermarket"
+    },
+    {
+     "de": "das Angebot",
+     "en": "special offer"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Ich hätte gern einen Kaffee und ein Stück Kuchen, bitte.",
+     "en": "I would like a coffee and a piece of cake, please."
+    },
+    {
+     "de": "Was kostet das Brötchen? – Sechzig Cent.",
+     "en": "What does the roll cost? – Sixty cents."
+    },
+    {
+     "de": "Die Rechnung, bitte. Getrennt.",
+     "en": "The bill, please. Separately."
+    },
+    {
+     "de": "Ich nehme ein Kilo Tomaten und zwei Flaschen Wasser.",
+     "en": "I'll take a kilo of tomatoes and two bottles of water."
+    },
+    {
+     "de": "Kann ich mit Karte bezahlen?",
+     "en": "Can I pay by card?"
+    },
+    {
+     "de": "Sonst noch etwas? – Nein, danke. Das ist alles.",
+     "en": "Anything else? – No, thanks. That's all."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Ich hätte gern ___ Kaffee.' (der Kaffee)",
+     "options": [
+      "ein",
+      "eine",
+      "einen"
+     ],
+     "answer": 2,
+     "explain": "Accusative masculine: der → einen."
+    },
+    {
+     "q": "'Was kostet das?' asks about ...",
+     "options": [
+      "the price",
+      "the name",
+      "the time"
+     ],
+     "answer": 0,
+     "explain": "kosten = to cost."
+    },
+    {
+     "q": "Waiter: 'Zusammen oder getrennt?' You pay separately, so:",
+     "options": [
+      "Zusammen, bitte.",
+      "Getrennt, bitte.",
+      "Stimmt so."
+     ],
+     "answer": 1,
+     "explain": "getrennt = separately."
+    },
+    {
+     "q": "'Ich hätte gern ___ Tee.' (der Tee)",
+     "options": [
+      "ein",
+      "einen",
+      "eine"
+     ],
+     "answer": 1,
+     "explain": "Accusative masculine: einen."
+    },
+    {
+     "q": "The waiter asks 'Zusammen oder getrennt?'. He means:",
+     "options": [
+      "together or separately (paying)?",
+      "inside or outside?",
+      "hot or cold?"
+     ],
+     "answer": 0,
+     "explain": "Do you pay together or separately?"
+    }
+   ],
+   "speak": [
+    "Sie sind im Café. Bestellen Sie ein Getränk und etwas zu essen.",
+    "Fragen Sie nach dem Preis.",
+    "Was kaufen Sie oft im Supermarkt?"
+   ],
+   "roleplay": "You are a waiter in a café in Munich. Take the learner's order (drink and something to eat), answer questions about prices, then bring the bill and ask 'Zusammen oder getrennt?'.",
+   "examTag": "A1 exam: Hören Teil 1 · Sprechen Teil 3"
+  },
+  {
+   "id": "a1_07",
+   "title": "Uhrzeit, Tage und Tagesablauf",
+   "goal": "Tell the time, name days, describe your daily routine.",
+   "grammar": "Separable verbs: aufstehen, einkaufen, fernsehen — the prefix goes to the end: 'Ich stehe um 7 Uhr auf.' Time: 'Es ist Viertel nach acht / halb neun / Viertel vor neun.'",
+   "vocab": [
+    {
+     "de": "Wie spät ist es?",
+     "en": "What time is it?"
+    },
+    {
+     "de": "Es ist acht Uhr.",
+     "en": "It is eight o'clock."
+    },
+    {
+     "de": "halb neun / Viertel nach / Viertel vor",
+     "en": "8:30 / quarter past / quarter to"
+    },
+    {
+     "de": "der Montag ... der Sonntag",
+     "en": "Monday ... Sunday"
+    },
+    {
+     "de": "das Wochenende",
+     "en": "the weekend"
+    },
+    {
+     "de": "aufstehen",
+     "en": "to get up"
+    },
+    {
+     "de": "frühstücken",
+     "en": "to have breakfast"
+    },
+    {
+     "de": "arbeiten / studieren",
+     "en": "to work / to study"
+    },
+    {
+     "de": "nach Hause gehen",
+     "en": "to go home"
+    },
+    {
+     "de": "schlafen gehen",
+     "en": "to go to sleep"
+    },
+    {
+     "de": "am Morgen / am Abend",
+     "en": "in the morning / in the evening"
+    },
+    {
+     "de": "immer / oft / manchmal / nie",
+     "en": "always / often / sometimes / never"
+    },
+    {
+     "de": "Wann ...?",
+     "en": "When ...?"
+    },
+    {
+     "de": "um acht Uhr",
+     "en": "at eight o'clock"
+    },
+    {
+     "de": "von ... bis ...",
+     "en": "from ... to ..."
+    },
+    {
+     "de": "der Vormittag / der Nachmittag",
+     "en": "morning / afternoon"
+    },
+    {
+     "de": "mittags",
+     "en": "at noon"
+    },
+    {
+     "de": "anfangen / aufhören",
+     "en": "to start / to stop"
+    },
+    {
+     "de": "fernsehen",
+     "en": "to watch TV"
+    },
+    {
+     "de": "einkaufen",
+     "en": "to go shopping"
+    },
+    {
+     "de": "duschen",
+     "en": "to shower"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Ich stehe um halb sieben auf und frühstücke um sieben.",
+     "en": "I get up at half past six and have breakfast at seven."
+    },
+    {
+     "de": "Am Wochenende schlafe ich lange.",
+     "en": "On the weekend I sleep in."
+    },
+    {
+     "de": "Heute ist Mittwoch, der zwölfte Juni.",
+     "en": "Today is Wednesday, the twelfth of June."
+    },
+    {
+     "de": "Um wie viel Uhr beginnt der Kurs? – Um neun.",
+     "en": "At what time does the course start? – At nine."
+    },
+    {
+     "de": "Am Montag arbeite ich von acht bis vier.",
+     "en": "On Monday I work from eight to four."
+    },
+    {
+     "de": "Am Abend sehe ich fern oder lese ein Buch.",
+     "en": "In the evening I watch TV or read a book."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Ich (aufstehen) um 6 Uhr.' → correct sentence:",
+     "options": [
+      "Ich aufstehe um 6 Uhr.",
+      "Ich stehe um 6 Uhr auf.",
+      "Ich stehe auf um 6 Uhr."
+     ],
+     "answer": 1,
+     "explain": "Separable prefix 'auf' moves to the end."
+    },
+    {
+     "q": "'halb neun' means ...",
+     "options": [
+      "9:30",
+      "8:30",
+      "8:15"
+     ],
+     "answer": 1,
+     "explain": "'halb neun' = half an hour before nine = 8:30."
+    },
+    {
+     "q": "Which word means 'never'?",
+     "options": [
+      "oft",
+      "immer",
+      "nie"
+     ],
+     "answer": 2,
+     "explain": "nie = never."
+    },
+    {
+     "q": "'Ich ___ um sieben ___.' (aufstehen)",
+     "options": [
+      "stehe ... auf",
+      "aufstehe ... –",
+      "stehe auf ... –"
+     ],
+     "answer": 0,
+     "explain": "Separable: Ich stehe um sieben auf."
+    },
+    {
+     "q": "8:30 =",
+     "options": [
+      "halb acht",
+      "halb neun",
+      "acht halb"
+     ],
+     "answer": 1,
+     "explain": "halb neun = half to nine."
+    },
+    {
+     "q": "'___ Montag' / '___ zehn Uhr'",
+     "options": [
+      "am / um",
+      "um / am",
+      "im / um"
+     ],
+     "answer": 0,
+     "explain": "Days: am. Clock time: um."
+    }
+   ],
+   "speak": [
+    "Wann stehen Sie auf?",
+    "Beschreiben Sie Ihren Tag: Was machen Sie am Morgen, am Mittag und am Abend?",
+    "Was machen Sie am Wochenende?",
+    "Wie spät ist es jetzt?"
+   ],
+   "roleplay": "You are a colleague asking the learner about their daily routine: when they get up, when they work, what they do in the evening and at the weekend. Compare with your own routine.",
+   "examTag": "A1 exam: Hören Teil 1–3 (times)"
+  },
+  {
+   "id": "a1_08",
+   "title": "Wegbeschreibung und Verkehr",
+   "goal": "Ask for and understand simple directions.",
+   "grammar": "Imperative (Sie-form): 'Gehen Sie geradeaus.', 'Nehmen Sie die erste Straße links.' Prepositions with dative for position: 'an der Ampel', 'neben der Bank'.",
+   "vocab": [
+    {
+     "de": "Entschuldigung, wo ist ...?",
+     "en": "Excuse me, where is ...?"
+    },
+    {
+     "de": "links / rechts / geradeaus",
+     "en": "left / right / straight ahead"
+    },
+    {
+     "de": "die Straße / die Kreuzung",
+     "en": "street / crossroads"
+    },
+    {
+     "de": "die Ampel",
+     "en": "traffic light"
+    },
+    {
+     "de": "der Bahnhof / die Haltestelle",
+     "en": "train station / stop"
+    },
+    {
+     "de": "der Bus / die U-Bahn / die Straßenbahn",
+     "en": "bus / underground / tram"
+    },
+    {
+     "de": "abbiegen",
+     "en": "to turn"
+    },
+    {
+     "de": "die Ecke",
+     "en": "the corner"
+    },
+    {
+     "de": "nah / weit",
+     "en": "near / far"
+    },
+    {
+     "de": "Wie komme ich zum Bahnhof?",
+     "en": "How do I get to the station?"
+    },
+    {
+     "de": "Ist es weit von hier?",
+     "en": "Is it far from here?"
+    },
+    {
+     "de": "zu Fuß",
+     "en": "on foot"
+    },
+    {
+     "de": "die Post",
+     "en": "post office"
+    },
+    {
+     "de": "die Bank",
+     "en": "bank"
+    },
+    {
+     "de": "das Krankenhaus",
+     "en": "hospital"
+    },
+    {
+     "de": "der Supermarkt",
+     "en": "supermarket"
+    },
+    {
+     "de": "gegenüber",
+     "en": "opposite"
+    },
+    {
+     "de": "die erste / zweite Straße",
+     "en": "the first / second street"
+    },
+    {
+     "de": "der Plan / der Stadtplan",
+     "en": "map / city map"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Entschuldigung, wie komme ich zur Post?",
+     "en": "Excuse me, how do I get to the post office?"
+    },
+    {
+     "de": "Gehen Sie geradeaus und an der Ampel links.",
+     "en": "Go straight ahead and left at the traffic light."
+    },
+    {
+     "de": "Die Haltestelle ist gleich um die Ecke.",
+     "en": "The stop is just around the corner."
+    },
+    {
+     "de": "Entschuldigung, gibt es hier eine Apotheke?",
+     "en": "Excuse me, is there a pharmacy here?"
+    },
+    {
+     "de": "Nehmen Sie die zweite Straße rechts.",
+     "en": "Take the second street on the right."
+    },
+    {
+     "de": "Fahren Sie mit der U-Bahn bis zum Hauptbahnhof.",
+     "en": "Take the underground to the main station."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Nehmen Sie die erste Straße ___.' (turn left)",
+     "options": [
+      "links",
+      "rechts",
+      "geradeaus"
+     ],
+     "answer": 0,
+     "explain": "links = left."
+    },
+    {
+     "q": "'Wie komme ich zum Bahnhof?' – 'zum' = ?",
+     "options": [
+      "zu + dem",
+      "zu + der",
+      "zu + das"
+     ],
+     "answer": 0,
+     "explain": "zum = zu dem (dative masculine/neuter)."
+    },
+    {
+     "q": "'zu Fuß' means ...",
+     "options": [
+      "by car",
+      "on foot",
+      "by train"
+     ],
+     "answer": 1,
+     "explain": "zu Fuß gehen = to walk."
+    },
+    {
+     "q": "'Gehen Sie ___!' (straight on)",
+     "options": [
+      "links",
+      "geradeaus",
+      "rechts"
+     ],
+     "answer": 1,
+     "explain": "geradeaus = straight on."
+    },
+    {
+     "q": "'Ich fahre ___ dem Bus.'",
+     "options": [
+      "mit",
+      "zu",
+      "auf"
+     ],
+     "answer": 0,
+     "explain": "mit + dative for transport."
+    }
+   ],
+   "speak": [
+    "Wie kommen Sie zur Arbeit oder zum Kurs?",
+    "Fragen Sie nach dem Weg zum Bahnhof.",
+    "Was gibt es in Ihrer Straße?"
+   ],
+   "roleplay": "You are a passer-by in Frankfurt. The learner asks you the way to the station, the post office and a pharmacy. Give short, clear directions using links, rechts, geradeaus, an der Ampel.",
+   "examTag": "A1 exam: Hören Teil 2 (announcements)"
+  },
+  {
+   "id": "a1_09",
+   "title": "Essen und Trinken",
+   "goal": "Talk about food you like, meals and what you eat.",
+   "grammar": "Verb 'mögen': ich mag, du magst, er mag, wir mögen. 'gern' = like doing: Ich esse gern Reis. Comparison: gern – lieber – am liebsten. Accusative after 'essen/trinken/mögen/kaufen': der → den/einen (Ich esse einen Apfel), die → die/eine, das → das/ein. 'kein' for nouns: Ich esse kein Fleisch.",
+   "vocab": [
+    {
+     "de": "das Frühstück",
+     "en": "breakfast"
+    },
+    {
+     "de": "das Mittagessen",
+     "en": "lunch"
+    },
+    {
+     "de": "das Abendessen",
+     "en": "dinner"
+    },
+    {
+     "de": "der Reis",
+     "en": "rice"
+    },
+    {
+     "de": "das Fleisch",
+     "en": "meat"
+    },
+    {
+     "de": "das Hähnchen",
+     "en": "chicken"
+    },
+    {
+     "de": "der Fisch",
+     "en": "fish"
+    },
+    {
+     "de": "das Gemüse",
+     "en": "vegetables"
+    },
+    {
+     "de": "das Obst",
+     "en": "fruit"
+    },
+    {
+     "de": "der Apfel",
+     "en": "apple"
+    },
+    {
+     "de": "die Banane",
+     "en": "banana"
+    },
+    {
+     "de": "die Kartoffel",
+     "en": "potato"
+    },
+    {
+     "de": "das Ei",
+     "en": "egg"
+    },
+    {
+     "de": "der Käse",
+     "en": "cheese"
+    },
+    {
+     "de": "die Milch",
+     "en": "milk"
+    },
+    {
+     "de": "der Zucker",
+     "en": "sugar"
+    },
+    {
+     "de": "lecker",
+     "en": "tasty"
+    },
+    {
+     "de": "scharf / süß / salzig",
+     "en": "spicy / sweet / salty"
+    },
+    {
+     "de": "Ich habe Hunger / Durst.",
+     "en": "I'm hungry / thirsty."
+    },
+    {
+     "de": "Guten Appetit!",
+     "en": "Enjoy your meal!"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Zum Frühstück esse ich Brot mit Ei und trinke Tee.",
+     "en": "For breakfast I eat bread with egg and drink tea."
+    },
+    {
+     "de": "Ich esse gern Reis, aber am liebsten esse ich Biryani.",
+     "en": "I like eating rice, but most of all I like biryani."
+    },
+    {
+     "de": "Ich mag keinen Fisch.",
+     "en": "I don't like fish."
+    },
+    {
+     "de": "Was isst du gern? – Ich esse gern Gemüse.",
+     "en": "What do you like to eat? – I like vegetables."
+    },
+    {
+     "de": "Das schmeckt sehr gut!",
+     "en": "That tastes very good!"
+    },
+    {
+     "de": "Ich trinke lieber Wasser als Cola.",
+     "en": "I prefer water to cola."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Ich ___ Kaffee.' (mögen)",
+     "options": [
+      "mag",
+      "mage",
+      "magst"
+     ],
+     "answer": 0,
+     "explain": "ich mag – no ending!"
+    },
+    {
+     "q": "'Ich esse ___ Apfel.'",
+     "options": [
+      "ein",
+      "einen",
+      "eine"
+     ],
+     "answer": 1,
+     "explain": "der Apfel → einen Apfel (accusative)."
+    },
+    {
+     "q": "'gern – lieber – ___'",
+     "options": [
+      "am liebsten",
+      "mehr gern",
+      "am gernsten"
+     ],
+     "answer": 0,
+     "explain": "gern, lieber, am liebsten."
+    },
+    {
+     "q": "'Ich esse ___ Fleisch.' (no meat)",
+     "options": [
+      "nicht",
+      "keine",
+      "kein"
+     ],
+     "answer": 2,
+     "explain": "das Fleisch → kein Fleisch."
+    },
+    {
+     "q": "'Essen' with du:",
+     "options": [
+      "du esst",
+      "du isst",
+      "du issst"
+     ],
+     "answer": 1,
+     "explain": "essen: du isst, er isst."
+    }
+   ],
+   "speak": [
+    "Was essen Sie zum Frühstück?",
+    "Was ist Ihr Lieblingsessen?",
+    "Was trinken Sie gern?",
+    "Was essen Sie nicht gern?",
+    "Kochen Sie gern?"
+   ],
+   "roleplay": "You are a German friend planning to cook dinner together with the learner. Ask what they like to eat and drink, what they don't eat, and decide together what to buy.",
+   "examTag": "A1 exam: Sprechen Teil 2"
+  },
+  {
+   "id": "a1_10",
+   "title": "Wohnung und Wohnen",
+   "goal": "Describe where you live: rooms, furniture and what your flat is like.",
+   "grammar": "'Es gibt' + accusative: Es gibt einen Balkon / eine Küche / ein Bad. Adjectives after 'sein' have no ending: Die Wohnung ist groß. Questions: Wie groß ist ...? Wie viele Zimmer hat ...? Negation: Die Küche ist nicht groß. / Es gibt keinen Garten.",
+   "vocab": [
+    {
+     "de": "die Wohnung",
+     "en": "flat, apartment"
+    },
+    {
+     "de": "das Haus",
+     "en": "house"
+    },
+    {
+     "de": "das Zimmer",
+     "en": "room"
+    },
+    {
+     "de": "das Wohnzimmer",
+     "en": "living room"
+    },
+    {
+     "de": "das Schlafzimmer",
+     "en": "bedroom"
+    },
+    {
+     "de": "die Küche",
+     "en": "kitchen"
+    },
+    {
+     "de": "das Bad",
+     "en": "bathroom"
+    },
+    {
+     "de": "die Toilette",
+     "en": "toilet"
+    },
+    {
+     "de": "der Balkon",
+     "en": "balcony"
+    },
+    {
+     "de": "der Garten",
+     "en": "garden"
+    },
+    {
+     "de": "das Bett",
+     "en": "bed"
+    },
+    {
+     "de": "der Schrank",
+     "en": "wardrobe, cupboard"
+    },
+    {
+     "de": "das Sofa",
+     "en": "sofa"
+    },
+    {
+     "de": "der Kühlschrank",
+     "en": "fridge"
+    },
+    {
+     "de": "die Waschmaschine",
+     "en": "washing machine"
+    },
+    {
+     "de": "hell / dunkel",
+     "en": "bright / dark"
+    },
+    {
+     "de": "groß / klein",
+     "en": "big / small"
+    },
+    {
+     "de": "ruhig / laut",
+     "en": "quiet / noisy"
+    },
+    {
+     "de": "teuer / billig",
+     "en": "expensive / cheap"
+    },
+    {
+     "de": "die Miete",
+     "en": "rent"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Ich wohne mit meiner Familie in einem Haus.",
+     "en": "I live in a house with my family."
+    },
+    {
+     "de": "Die Wohnung hat drei Zimmer, eine Küche und ein Bad.",
+     "en": "The flat has three rooms, a kitchen and a bathroom."
+    },
+    {
+     "de": "Es gibt einen Balkon, aber keinen Garten.",
+     "en": "There is a balcony but no garden."
+    },
+    {
+     "de": "Mein Zimmer ist klein, aber hell.",
+     "en": "My room is small but bright."
+    },
+    {
+     "de": "Wie hoch ist die Miete? – 650 Euro warm.",
+     "en": "How much is the rent? – 650 euros including heating."
+    },
+    {
+     "de": "Die Wohnung liegt im zweiten Stock.",
+     "en": "The flat is on the second floor."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Es gibt ___ Balkon.'",
+     "options": [
+      "ein",
+      "einen",
+      "eine"
+     ],
+     "answer": 1,
+     "explain": "es gibt + accusative: der Balkon → einen Balkon."
+    },
+    {
+     "q": "'Die Küche ist ___.' (big)",
+     "options": [
+      "großes",
+      "groß",
+      "große"
+     ],
+     "answer": 1,
+     "explain": "After 'sein' no ending: groß."
+    },
+    {
+     "q": "Where do you sleep?",
+     "options": [
+      "im Bad",
+      "in der Küche",
+      "im Schlafzimmer"
+     ],
+     "answer": 2,
+     "explain": "das Schlafzimmer = bedroom."
+    },
+    {
+     "q": "'ruhig' is the opposite of",
+     "options": [
+      "laut",
+      "hell",
+      "teuer"
+     ],
+     "answer": 0,
+     "explain": "ruhig = quiet, laut = loud."
+    }
+   ],
+   "speak": [
+    "Wo wohnen Sie?",
+    "Wie viele Zimmer hat Ihre Wohnung oder Ihr Haus?",
+    "Beschreiben Sie Ihr Zimmer.",
+    "Was gibt es in Ihrer Küche?"
+   ],
+   "roleplay": "You are a landlord in Leipzig showing the learner a flat on the phone. Describe the flat (2 rooms, kitchen, bath, balcony, 550 euros) and answer their questions. Ask about them too.",
+   "examTag": "A1 exam: Lesen Teil 2 (ads)"
+  },
+  {
+   "id": "a1_11",
+   "title": "Freizeit und Hobbys",
+   "goal": "Talk about hobbies, free time and how often you do things.",
+   "grammar": "Irregular present tense (vowel change in du/er): lesen → du liest, er liest; sehen → du siehst; fahren → du fährst; schlafen → du schläfst; treffen → du triffst. Frequency: immer, oft, manchmal, selten, nie. 'gern' for likes: Ich spiele gern Fußball. Question: Was machst du gern?",
+   "vocab": [
+    {
+     "de": "das Hobby",
+     "en": "hobby"
+    },
+    {
+     "de": "die Freizeit",
+     "en": "free time"
+    },
+    {
+     "de": "Sport machen",
+     "en": "to do sport"
+    },
+    {
+     "de": "Fußball / Cricket spielen",
+     "en": "to play football / cricket"
+    },
+    {
+     "de": "schwimmen",
+     "en": "to swim"
+    },
+    {
+     "de": "joggen / laufen",
+     "en": "to jog / run"
+    },
+    {
+     "de": "Rad fahren",
+     "en": "to cycle"
+    },
+    {
+     "de": "lesen",
+     "en": "to read"
+    },
+    {
+     "de": "Musik hören",
+     "en": "to listen to music"
+    },
+    {
+     "de": "tanzen",
+     "en": "to dance"
+    },
+    {
+     "de": "kochen",
+     "en": "to cook"
+    },
+    {
+     "de": "fotografieren",
+     "en": "to take photos"
+    },
+    {
+     "de": "spazieren gehen",
+     "en": "to go for a walk"
+    },
+    {
+     "de": "Freunde treffen",
+     "en": "to meet friends"
+    },
+    {
+     "de": "ins Kino gehen",
+     "en": "to go to the cinema"
+    },
+    {
+     "de": "Computerspiele spielen",
+     "en": "to play computer games"
+    },
+    {
+     "de": "programmieren",
+     "en": "to program"
+    },
+    {
+     "de": "selten",
+     "en": "rarely"
+    },
+    {
+     "de": "Lust haben",
+     "en": "to feel like"
+    },
+    {
+     "de": "Zeit haben",
+     "en": "to have time"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "In meiner Freizeit programmiere ich und spiele Cricket.",
+     "en": "In my free time I program and play cricket."
+    },
+    {
+     "de": "Ich lese gern, aber ich habe nicht viel Zeit.",
+     "en": "I like reading, but I don't have much time."
+    },
+    {
+     "de": "Am Wochenende treffe ich oft Freunde.",
+     "en": "At the weekend I often meet friends."
+    },
+    {
+     "de": "Was machst du in deiner Freizeit?",
+     "en": "What do you do in your free time?"
+    },
+    {
+     "de": "Hast du Lust? Wir gehen heute ins Kino.",
+     "en": "Do you feel like it? We're going to the cinema today."
+    },
+    {
+     "de": "Ich schwimme nie, ich kann nicht schwimmen.",
+     "en": "I never swim, I can't swim."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Er ___ ein Buch.' (lesen)",
+     "options": [
+      "lest",
+      "liest",
+      "lieset"
+     ],
+     "answer": 1,
+     "explain": "lesen: du liest, er liest."
+    },
+    {
+     "q": "'Du ___ nach Berlin.' (fahren)",
+     "options": [
+      "fahrst",
+      "fährst",
+      "fährt"
+     ],
+     "answer": 1,
+     "explain": "fahren: du fährst, er fährt."
+    },
+    {
+     "q": "Which is the most often?",
+     "options": [
+      "manchmal",
+      "oft",
+      "immer"
+     ],
+     "answer": 2,
+     "explain": "immer > oft > manchmal > selten > nie."
+    },
+    {
+     "q": "'Ich ___ gern Fußball.'",
+     "options": [
+      "spiele",
+      "spielen",
+      "spielt"
+     ],
+     "answer": 0,
+     "explain": "ich spiele."
+    }
+   ],
+   "speak": [
+    "Was machen Sie in Ihrer Freizeit?",
+    "Welchen Sport machen Sie?",
+    "Was machen Sie nie?",
+    "Was machen Sie am Wochenende gern?",
+    "Gehen Sie oft ins Kino?"
+   ],
+   "roleplay": "You are a German student who wants to find a hobby partner. Ask the learner about their hobbies and sports, how often they do them, and suggest doing one together this weekend.",
+   "examTag": "A1 exam: Sprechen Teil 2"
+  },
+  {
+   "id": "a1_12",
+   "title": "Termine und Modalverben",
+   "goal": "Make, change and cancel appointments; say what you can, must and want to do.",
+   "grammar": "Modal verbs: können (ich kann), müssen (ich muss), wollen (ich will), möchten (ich möchte), dürfen (ich darf). Same form for ich and er/sie: ich kann / er kann. Sentence bracket: modal verb in position 2, infinitive at the END: Ich muss heute arbeiten. Kannst du morgen kommen? Dates and times: am Montag, um 10 Uhr, im Mai, von 9 bis 11 Uhr.",
+   "vocab": [
+    {
+     "de": "der Termin",
+     "en": "appointment"
+    },
+    {
+     "de": "einen Termin machen",
+     "en": "to make an appointment"
+    },
+    {
+     "de": "absagen",
+     "en": "to cancel"
+    },
+    {
+     "de": "verschieben",
+     "en": "to postpone"
+    },
+    {
+     "de": "können",
+     "en": "can"
+    },
+    {
+     "de": "müssen",
+     "en": "must, have to"
+    },
+    {
+     "de": "wollen",
+     "en": "to want"
+    },
+    {
+     "de": "möchten",
+     "en": "would like"
+    },
+    {
+     "de": "dürfen",
+     "en": "may, be allowed"
+    },
+    {
+     "de": "Zeit haben",
+     "en": "to have time"
+    },
+    {
+     "de": "Leider ...",
+     "en": "Unfortunately ..."
+    },
+    {
+     "de": "Geht es am ...?",
+     "en": "Is ... possible?"
+    },
+    {
+     "de": "Das passt gut.",
+     "en": "That suits well."
+    },
+    {
+     "de": "früher / später",
+     "en": "earlier / later"
+    },
+    {
+     "de": "morgen / übermorgen",
+     "en": "tomorrow / day after tomorrow"
+    },
+    {
+     "de": "heute Nachmittag",
+     "en": "this afternoon"
+    },
+    {
+     "de": "die Sprechstunde",
+     "en": "consultation hours"
+    },
+    {
+     "de": "pünktlich",
+     "en": "on time"
+    },
+    {
+     "de": "die Verspätung",
+     "en": "delay"
+    },
+    {
+     "de": "Bis dann!",
+     "en": "See you then!"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Ich möchte einen Termin beim Arzt machen.",
+     "en": "I'd like to make an appointment with the doctor."
+    },
+    {
+     "de": "Können Sie am Dienstag um zehn Uhr kommen?",
+     "en": "Can you come on Tuesday at ten?"
+    },
+    {
+     "de": "Am Dienstag kann ich leider nicht. Geht es am Mittwoch?",
+     "en": "Unfortunately I can't on Tuesday. Is Wednesday possible?"
+    },
+    {
+     "de": "Ich muss meinen Termin leider absagen.",
+     "en": "Unfortunately I have to cancel my appointment."
+    },
+    {
+     "de": "Wir wollen am Samstag ins Kino gehen. Kommst du mit?",
+     "en": "We want to go to the cinema on Saturday. Are you coming?"
+    },
+    {
+     "de": "Hier darf man nicht rauchen.",
+     "en": "You're not allowed to smoke here."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Ich ___ heute arbeiten.' (must)",
+     "options": [
+      "muss",
+      "musse",
+      "müsse"
+     ],
+     "answer": 0,
+     "explain": "ich muss (no ending)."
+    },
+    {
+     "q": "Where does the infinitive go? 'Ich kann ___.'",
+     "options": [
+      "at the end: Ich kann morgen kommen.",
+      "after 'kann': Ich kann kommen morgen.",
+      "first: Kommen ich kann morgen."
+     ],
+     "answer": 0,
+     "explain": "Modal in position 2, infinitive at the end."
+    },
+    {
+     "q": "'___ du schwimmen?' (can)",
+     "options": [
+      "Kann",
+      "Kannst",
+      "Könnst"
+     ],
+     "answer": 1,
+     "explain": "du kannst."
+    },
+    {
+     "q": "To cancel = ",
+     "options": [
+      "absagen",
+      "anfangen",
+      "ankommen"
+     ],
+     "answer": 0,
+     "explain": "einen Termin absagen."
+    },
+    {
+     "q": "'Hier ___ man nicht parken.' (not allowed)",
+     "options": [
+      "darf",
+      "muss",
+      "will"
+     ],
+     "answer": 0,
+     "explain": "nicht dürfen = not allowed."
+    }
+   ],
+   "speak": [
+    "Was müssen Sie heute noch machen?",
+    "Was können Sie gut?",
+    "Rufen Sie beim Arzt an und machen Sie einen Termin.",
+    "Was wollen Sie in Deutschland machen?",
+    "Sagen Sie einen Termin ab und schlagen Sie einen neuen Termin vor."
+   ],
+   "roleplay": "You are the receptionist at a doctor's practice (Praxis Dr. Klein). The learner calls to make an appointment. Offer two times; the first does not suit them. Agree on a time, ask for their name and phone number.",
+   "examTag": "A1 exam: Hören Teil 3 · Schreiben Teil 2"
+  },
+  {
+   "id": "a1_13",
+   "title": "Körper und Gesundheit",
+   "goal": "Name body parts, say what hurts and understand simple advice at the doctor's.",
+   "grammar": "'Was fehlt Ihnen?' – 'Ich habe Kopfschmerzen / Fieber / Husten.' 'Mein Bauch tut weh.' / 'Meine Füße tun weh.' (plural → tun). Imperative (Sie): Nehmen Sie ...! Trinken Sie viel Wasser! Bleiben Sie im Bett! (du): Nimm ...! Trink ...! Bleib ...!",
+   "vocab": [
+    {
+     "de": "der Körper",
+     "en": "body"
+    },
+    {
+     "de": "der Kopf",
+     "en": "head"
+    },
+    {
+     "de": "das Auge",
+     "en": "eye"
+    },
+    {
+     "de": "das Ohr",
+     "en": "ear"
+    },
+    {
+     "de": "die Nase",
+     "en": "nose"
+    },
+    {
+     "de": "der Mund",
+     "en": "mouth"
+    },
+    {
+     "de": "der Zahn",
+     "en": "tooth"
+    },
+    {
+     "de": "der Hals",
+     "en": "throat, neck"
+    },
+    {
+     "de": "der Arm",
+     "en": "arm"
+    },
+    {
+     "de": "die Hand",
+     "en": "hand"
+    },
+    {
+     "de": "der Bauch",
+     "en": "stomach"
+    },
+    {
+     "de": "der Rücken",
+     "en": "back"
+    },
+    {
+     "de": "das Bein",
+     "en": "leg"
+    },
+    {
+     "de": "der Fuß",
+     "en": "foot"
+    },
+    {
+     "de": "krank / gesund",
+     "en": "ill / healthy"
+    },
+    {
+     "de": "Kopfschmerzen / Bauchschmerzen",
+     "en": "headache / stomach ache"
+    },
+    {
+     "de": "das Fieber",
+     "en": "fever"
+    },
+    {
+     "de": "der Husten",
+     "en": "cough"
+    },
+    {
+     "de": "der Arzt / die Ärztin",
+     "en": "doctor"
+    },
+    {
+     "de": "die Apotheke",
+     "en": "pharmacy"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Was fehlt Ihnen? – Ich habe Fieber und Halsschmerzen.",
+     "en": "What's wrong? – I have a fever and a sore throat."
+    },
+    {
+     "de": "Mein Rücken tut weh.",
+     "en": "My back hurts."
+    },
+    {
+     "de": "Nehmen Sie die Tabletten zweimal am Tag.",
+     "en": "Take the tablets twice a day."
+    },
+    {
+     "de": "Bleiben Sie zwei Tage im Bett und trinken Sie viel Tee.",
+     "en": "Stay in bed for two days and drink a lot of tea."
+    },
+    {
+     "de": "Ich bin krank. Ich kann heute nicht zur Arbeit kommen.",
+     "en": "I'm ill. I can't come to work today."
+    },
+    {
+     "de": "Gute Besserung!",
+     "en": "Get well soon!"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Meine Augen ___ weh.'",
+     "options": [
+      "tut",
+      "tun",
+      "tust"
+     ],
+     "answer": 1,
+     "explain": "Plural subject → tun."
+    },
+    {
+     "q": "Imperative (Sie) of 'trinken':",
+     "options": [
+      "Trinken Sie!",
+      "Sie trinken!",
+      "Trink Sie!"
+     ],
+     "answer": 0,
+     "explain": "Verb first + Sie."
+    },
+    {
+     "q": "Where do you buy medicine?",
+     "options": [
+      "in der Apotheke",
+      "in der Bäckerei",
+      "auf der Post"
+     ],
+     "answer": 0,
+     "explain": "die Apotheke = pharmacy."
+    },
+    {
+     "q": "What do you say to someone who is ill?",
+     "options": [
+      "Guten Appetit!",
+      "Gute Besserung!",
+      "Herzlichen Glückwunsch!"
+     ],
+     "answer": 1,
+     "explain": "Gute Besserung = get well soon."
+    }
+   ],
+   "speak": [
+    "Was machen Sie, wenn Sie krank sind?",
+    "Sie sind beim Arzt. Sagen Sie, was Ihnen wehtut.",
+    "Rufen Sie Ihren Chef an: Sie sind krank.",
+    "Was ist gesund? Was ist nicht gesund?"
+   ],
+   "roleplay": "You are a doctor (Dr. Becker). The learner is your patient. Ask what is wrong, since when, give simple advice with the imperative (take tablets, stay in bed, drink tea) and say when to come back.",
+   "examTag": "A1 exam: Lesen Teil 3 (signs)"
+  },
+  {
+   "id": "a1_14",
+   "title": "Kleidung, Farben und Wetter",
+   "goal": "Describe clothes and colours, and talk about the weather and seasons.",
+   "grammar": "Weather with 'es': Es regnet. Es schneit. Es ist sonnig / kalt / warm. Es sind 30 Grad. Seasons and months with 'im': im Sommer, im Januar. Colours after 'sein': Die Jacke ist blau. Accusative with 'tragen' / 'brauchen': Ich trage einen Pullover. 'Wie gefällt dir ...?' – 'Der Rock gefällt mir.'",
+   "vocab": [
+    {
+     "de": "die Kleidung",
+     "en": "clothes"
+    },
+    {
+     "de": "die Hose",
+     "en": "trousers"
+    },
+    {
+     "de": "das Hemd",
+     "en": "shirt"
+    },
+    {
+     "de": "das T-Shirt",
+     "en": "T-shirt"
+    },
+    {
+     "de": "der Pullover",
+     "en": "jumper"
+    },
+    {
+     "de": "die Jacke",
+     "en": "jacket"
+    },
+    {
+     "de": "der Mantel",
+     "en": "coat"
+    },
+    {
+     "de": "das Kleid",
+     "en": "dress"
+    },
+    {
+     "de": "die Schuhe",
+     "en": "shoes"
+    },
+    {
+     "de": "tragen",
+     "en": "to wear"
+    },
+    {
+     "de": "rot / blau / grün / gelb",
+     "en": "red / blue / green / yellow"
+    },
+    {
+     "de": "schwarz / weiß / grau",
+     "en": "black / white / grey"
+    },
+    {
+     "de": "das Wetter",
+     "en": "weather"
+    },
+    {
+     "de": "die Sonne / der Regen",
+     "en": "sun / rain"
+    },
+    {
+     "de": "es regnet / es schneit",
+     "en": "it rains / it snows"
+    },
+    {
+     "de": "kalt / warm / heiß",
+     "en": "cold / warm / hot"
+    },
+    {
+     "de": "der Frühling / der Sommer",
+     "en": "spring / summer"
+    },
+    {
+     "de": "der Herbst / der Winter",
+     "en": "autumn / winter"
+    },
+    {
+     "de": "der Januar ... der Dezember",
+     "en": "January ... December"
+    },
+    {
+     "de": "Wie ist das Wetter?",
+     "en": "What's the weather like?"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Wie ist das Wetter heute? – Es ist sonnig und warm.",
+     "en": "What's the weather like today? – It's sunny and warm."
+    },
+    {
+     "de": "Im Sommer ist es in Islamabad sehr heiß, manchmal 40 Grad.",
+     "en": "In summer it's very hot in Islamabad, sometimes 40 degrees."
+    },
+    {
+     "de": "In Deutschland ist es im Winter kalt. Ich brauche einen Mantel.",
+     "en": "In Germany it's cold in winter. I need a coat."
+    },
+    {
+     "de": "Ich trage heute eine blaue Hose und ein weißes Hemd.",
+     "en": "Today I'm wearing blue trousers and a white shirt."
+    },
+    {
+     "de": "Die Jacke gefällt mir. Was kostet sie?",
+     "en": "I like the jacket. How much is it?"
+    },
+    {
+     "de": "Mein Geburtstag ist im September.",
+     "en": "My birthday is in September."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'___ regnet.'",
+     "options": [
+      "Er",
+      "Es",
+      "Das"
+     ],
+     "answer": 1,
+     "explain": "Weather verbs use 'es'."
+    },
+    {
+     "q": "'___ Winter ist es kalt.'",
+     "options": [
+      "Am",
+      "Im",
+      "Um"
+     ],
+     "answer": 1,
+     "explain": "Seasons and months: im."
+    },
+    {
+     "q": "'Ich trage ___ Pullover.'",
+     "options": [
+      "ein",
+      "einen",
+      "eine"
+     ],
+     "answer": 1,
+     "explain": "der Pullover → einen (accusative)."
+    },
+    {
+     "q": "'Die Schuhe gefallen ___.'",
+     "options": [
+      "mich",
+      "mir",
+      "ich"
+     ],
+     "answer": 1,
+     "explain": "gefallen + dative: mir."
+    }
+   ],
+   "speak": [
+    "Wie ist das Wetter heute in Ihrer Stadt?",
+    "Was tragen Sie heute?",
+    "Welche Jahreszeit mögen Sie? Warum?",
+    "Wann ist Ihr Geburtstag?",
+    "Was ist Ihre Lieblingsfarbe?"
+   ],
+   "roleplay": "You are a shop assistant in a clothes shop in Hamburg in November. The learner needs warm clothes for the German winter. Talk about the weather, suggest a coat or jacket, ask about size and colour, and say the price.",
+   "examTag": "A1 exam: Hören Teil 1 · Lesen Teil 2"
+  },
+  {
+   "id": "a1_15",
+   "title": "Post, Bank und Formulare",
+   "goal": "Fill in forms, give personal data and dates, and handle simple tasks at the post office or bank.",
+   "grammar": "Ordinal numbers for dates: der erste (1.), zweite, dritte, vierte, ... siebte, ... zwanzigste. 'Heute ist der 3. Mai.' / 'am dritten Mai' (on the 3rd). Birth date: 'Ich bin am 26. September 2006 geboren.' Form words: Familienname, Vorname, Geburtsdatum, Geburtsort, Staatsangehörigkeit, Familienstand, Unterschrift.",
+   "vocab": [
+    {
+     "de": "das Formular",
+     "en": "form"
+    },
+    {
+     "de": "ausfüllen",
+     "en": "to fill in"
+    },
+    {
+     "de": "der Familienname",
+     "en": "surname"
+    },
+    {
+     "de": "der Vorname",
+     "en": "first name"
+    },
+    {
+     "de": "das Geburtsdatum",
+     "en": "date of birth"
+    },
+    {
+     "de": "der Geburtsort",
+     "en": "place of birth"
+    },
+    {
+     "de": "die Staatsangehörigkeit",
+     "en": "nationality"
+    },
+    {
+     "de": "der Familienstand",
+     "en": "marital status"
+    },
+    {
+     "de": "die Unterschrift",
+     "en": "signature"
+    },
+    {
+     "de": "unterschreiben",
+     "en": "to sign"
+    },
+    {
+     "de": "der Brief / das Paket",
+     "en": "letter / parcel"
+    },
+    {
+     "de": "die Briefmarke",
+     "en": "stamp"
+    },
+    {
+     "de": "schicken",
+     "en": "to send"
+    },
+    {
+     "de": "das Konto",
+     "en": "bank account"
+    },
+    {
+     "de": "Geld abheben",
+     "en": "to withdraw money"
+    },
+    {
+     "de": "der Geldautomat",
+     "en": "cash machine"
+    },
+    {
+     "de": "der Pass / der Ausweis",
+     "en": "passport / ID card"
+    },
+    {
+     "de": "das Datum",
+     "en": "date"
+    },
+    {
+     "de": "der erste / zweite / dritte",
+     "en": "the first / second / third"
+    },
+    {
+     "de": "geboren",
+     "en": "born"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Ich möchte ein Paket nach Pakistan schicken.",
+     "en": "I'd like to send a parcel to Pakistan."
+    },
+    {
+     "de": "Was kostet ein Brief nach Islamabad?",
+     "en": "How much is a letter to Islamabad?"
+    },
+    {
+     "de": "Ich möchte ein Konto eröffnen.",
+     "en": "I'd like to open a bank account."
+    },
+    {
+     "de": "Füllen Sie bitte das Formular aus und unterschreiben Sie hier.",
+     "en": "Please fill in the form and sign here."
+    },
+    {
+     "de": "Ich bin am sechsundzwanzigsten September zweitausendsechs geboren.",
+     "en": "I was born on 26 September 2006."
+    },
+    {
+     "de": "Haben Sie Ihren Pass dabei?",
+     "en": "Do you have your passport with you?"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Heute ist der ___ Mai.' (3.)",
+     "options": [
+      "drei",
+      "dritte",
+      "dreite"
+     ],
+     "answer": 1,
+     "explain": "der dritte (ordinal)."
+    },
+    {
+     "q": "'Staatsangehörigkeit' means",
+     "options": [
+      "nationality",
+      "place of birth",
+      "marital status"
+     ],
+     "answer": 0,
+     "explain": "Staatsangehörigkeit = nationality."
+    },
+    {
+     "q": "'Ich bin ___ 1. Mai geboren.'",
+     "options": [
+      "im",
+      "am",
+      "um"
+     ],
+     "answer": 1,
+     "explain": "Dates: am ersten Mai."
+    },
+    {
+     "q": "Where do you get stamps?",
+     "options": [
+      "bei der Post",
+      "in der Apotheke",
+      "beim Arzt"
+     ],
+     "answer": 0,
+     "explain": "die Briefmarke → Post."
+    }
+   ],
+   "speak": [
+    "Wann sind Sie geboren?",
+    "Wo sind Sie geboren?",
+    "Welche Staatsangehörigkeit haben Sie?",
+    "Sie sind auf der Post. Sie möchten ein Paket schicken. Was sagen Sie?",
+    "Welches Datum ist heute?"
+   ],
+   "roleplay": "You are a bank clerk in Stuttgart. The learner wants to open an account. Ask for their data like a form (surname, first name, date of birth, place of birth, nationality, address, phone number) and ask for their passport.",
+   "examTag": "A1 exam: Schreiben Teil 1 (form)"
+  },
+  {
+   "id": "a1_16",
+   "title": "Arbeit und Nachrichten schreiben",
+   "goal": "Talk about your job and write short messages, invitations and emails (A1 exam Schreiben Teil 2).",
+   "grammar": "Jobs: Ich bin Programmierer / Programmiererin (no article!). Ich arbeite bei Siemens / als Entwickler. Short message structure: greeting (Liebe Anna, / Lieber Tom, / Sehr geehrte Damen und Herren,) → reason → question/request → closing (Viele Grüße / Mit freundlichen Grüßen) → name. Write about every point in the task. 'weil'-free A1 style: Ich kann nicht kommen. Ich bin krank.",
+   "vocab": [
+    {
+     "de": "der Beruf",
+     "en": "profession"
+    },
+    {
+     "de": "Was sind Sie von Beruf?",
+     "en": "What do you do for a living?"
+    },
+    {
+     "de": "der Programmierer / die Programmiererin",
+     "en": "programmer"
+    },
+    {
+     "de": "der Entwickler",
+     "en": "developer"
+    },
+    {
+     "de": "der Student / die Studentin",
+     "en": "student"
+    },
+    {
+     "de": "arbeiten bei / als",
+     "en": "to work at / as"
+    },
+    {
+     "de": "die Firma",
+     "en": "company"
+    },
+    {
+     "de": "das Büro",
+     "en": "office"
+    },
+    {
+     "de": "der Kollege / die Kollegin",
+     "en": "colleague"
+    },
+    {
+     "de": "der Chef / die Chefin",
+     "en": "boss"
+    },
+    {
+     "de": "verdienen",
+     "en": "to earn"
+    },
+    {
+     "de": "die Nachricht",
+     "en": "message"
+    },
+    {
+     "de": "die E-Mail",
+     "en": "email"
+    },
+    {
+     "de": "die Einladung",
+     "en": "invitation"
+    },
+    {
+     "de": "Liebe ... / Lieber ...",
+     "en": "Dear ... (informal)"
+    },
+    {
+     "de": "Sehr geehrte Damen und Herren",
+     "en": "Dear Sir or Madam"
+    },
+    {
+     "de": "Viele Grüße",
+     "en": "Best wishes"
+    },
+    {
+     "de": "Mit freundlichen Grüßen",
+     "en": "Kind regards"
+    },
+    {
+     "de": "antworten",
+     "en": "to answer"
+    },
+    {
+     "de": "Bis bald!",
+     "en": "See you soon!"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Ich bin Softwareentwickler und arbeite mit React und Python.",
+     "en": "I am a software developer and work with React and Python."
+    },
+    {
+     "de": "Ich arbeite von zu Hause, mein Büro ist im Internet.",
+     "en": "I work from home, my office is on the internet."
+    },
+    {
+     "de": "Liebe Sara, am Samstag habe ich Geburtstag. Kommst du?",
+     "en": "Dear Sara, it's my birthday on Saturday. Are you coming?"
+    },
+    {
+     "de": "Lieber Herr Müller, leider kann ich morgen nicht kommen. Ich bin krank.",
+     "en": "Dear Mr Müller, unfortunately I can't come tomorrow. I'm ill."
+    },
+    {
+     "de": "Kannst du mir bitte schnell antworten?",
+     "en": "Can you please answer me quickly?"
+    },
+    {
+     "de": "Viele Grüße, Muhammad",
+     "en": "Best wishes, Muhammad"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Ich bin ___ Programmierer.'",
+     "options": [
+      "ein",
+      "–  (no article)",
+      "der"
+     ],
+     "answer": 1,
+     "explain": "Professions after 'sein' have no article."
+    },
+    {
+     "q": "Email to a teacher you don't know well:",
+     "options": [
+      "Hallo Tom!",
+      "Sehr geehrte Frau Schmidt,",
+      "Liebe Mama,"
+     ],
+     "answer": 1,
+     "explain": "Formal: Sehr geehrte/r ..."
+    },
+    {
+     "q": "Good closing for a formal email:",
+     "options": [
+      "Tschüss!",
+      "Mit freundlichen Grüßen",
+      "Bis gleich!"
+     ],
+     "answer": 1,
+     "explain": "Formal: Mit freundlichen Grüßen."
+    },
+    {
+     "q": "'Lieb___ Anna'",
+     "options": [
+      "Lieber",
+      "Liebe",
+      "Lieben"
+     ],
+     "answer": 1,
+     "explain": "Feminine: Liebe Anna; masculine: Lieber Tom."
+    }
+   ],
+   "speak": [
+    "Was sind Sie von Beruf?",
+    "Wo arbeiten Sie und was machen Sie bei der Arbeit?",
+    "Diktieren Sie eine Nachricht: Sie können morgen nicht zum Deutschkurs kommen.",
+    "Laden Sie einen Freund zu Ihrem Geburtstag ein.",
+    "Möchten Sie in Deutschland arbeiten? Was?"
+   ],
+   "roleplay": "You are a German colleague in a software company asking the learner about their work: job, technologies, working hours, what they like. Then ask them to dictate a short email to the boss that they will be late tomorrow, and correct it.",
+   "examTag": "A1 exam: Schreiben Teil 2"
+  }
+ ],
+ "exam": {
+  "title": "A1 Prüfung – Exam-style practice",
+  "note": "Original practice questions built in a typical A1 exam format (Lesen, Hören, Schreiben, Sprechen). Pass mark 60%.",
+  "passPercent": 60,
+  "sections": [
+   {
+    "name": "Lesen",
+    "instruction": "Lesen Sie die Texte und wählen Sie die richtige Antwort.",
+    "items": [
+     {
+      "kind": "mc",
+      "passage": "E-Mail: 'Hallo Lisa, ich komme am Samstag um 15 Uhr an. Kannst du mich am Bahnhof abholen? Danke, Tom.'",
+      "prompt": "Wann kommt Tom an?",
+      "options": [
+       "Am Freitag um 15 Uhr",
+       "Am Samstag um 15 Uhr",
+       "Am Samstag um 5 Uhr"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "mc",
+      "passage": "Schild an einem Geschäft: 'Montag bis Freitag 9–18 Uhr. Samstag 9–13 Uhr. Sonntag geschlossen.'",
+      "prompt": "Am Sonntag ist das Geschäft ...",
+      "options": [
+       "bis 13 Uhr offen",
+       "bis 18 Uhr offen",
+       "geschlossen"
+      ],
+      "answer": 2
+     },
+     {
+      "kind": "mc",
+      "passage": "Anzeige: 'Zimmer frei! 20 m², 350 Euro pro Monat, in Berlin-Mitte. Kontakt: 0170 1234567.'",
+      "prompt": "Was kostet das Zimmer?",
+      "options": [
+       "20 Euro",
+       "350 Euro pro Monat",
+       "1234 Euro"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "mc",
+      "passage": "SMS: 'Der Deutschkurs heute fällt aus. Der nächste Kurs ist am Donnerstag.'",
+      "prompt": "Was ist richtig?",
+      "options": [
+       "Heute ist kein Kurs.",
+       "Der Kurs ist am Montag.",
+       "Es gibt keinen Kurs mehr."
+      ],
+      "answer": 0
+     },
+     {
+      "kind": "mc",
+      "passage": "Speisekarte: 'Kaffee 2,20 € · Tee 2,00 € · Kuchen 3,50 € · Wasser 1,80 €'",
+      "prompt": "Ein Kaffee und ein Stück Kuchen kosten zusammen ...",
+      "options": [
+       "4,00 €",
+       "5,70 €",
+       "3,50 €"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "name": "Hören",
+    "instruction": "Tippen Sie auf ▶, hören Sie den Text (zweimal möglich) und wählen Sie die richtige Antwort.",
+    "items": [
+     {
+      "kind": "listen",
+      "audioText": "Guten Tag. Der Zug nach Hamburg fährt heute von Gleis sieben ab, nicht von Gleis drei. Bitte beachten Sie die Änderung.",
+      "prompt": "Von welchem Gleis fährt der Zug?",
+      "options": [
+       "Gleis drei",
+       "Gleis sieben",
+       "Gleis dreizehn"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "listen",
+      "audioText": "Hallo, hier ist die Praxis Doktor Weber. Ihr Termin am Montag um zehn Uhr ist leider nicht möglich. Können Sie am Dienstag um vierzehn Uhr kommen?",
+      "prompt": "Der neue Termin ist ...",
+      "options": [
+       "Montag um 10 Uhr",
+       "Dienstag um 14 Uhr",
+       "Dienstag um 4 Uhr"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "listen",
+      "audioText": "Im Angebot diese Woche: Äpfel ein Kilo nur ein Euro zwanzig, Milch neunundneunzig Cent, und frisches Brot für zwei Euro fünfzig.",
+      "prompt": "Wie viel kostet die Milch?",
+      "options": [
+       "1,20 Euro",
+       "0,99 Euro",
+       "2,50 Euro"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "listen",
+      "audioText": "Entschuldigung, wie komme ich zum Museum? – Gehen Sie hier geradeaus, dann die zweite Straße rechts. Das Museum ist neben der Bibliothek.",
+      "prompt": "Wo ist das Museum?",
+      "options": [
+       "neben der Bibliothek",
+       "neben dem Bahnhof",
+       "neben der Schule"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "name": "Schreiben",
+    "instruction": "Schreiben Sie eine kurze Nachricht (mindestens 20 Wörter).",
+    "items": [
+     {
+      "kind": "write",
+      "prompt": "Ein Freund fragt nach Ihrem Wochenende. Schreiben Sie: Was machen Sie am Samstag? Wann? Mit wem?",
+      "minWords": 20,
+      "sample": "Hallo Max, am Samstag gehe ich um zehn Uhr mit meiner Schwester in die Stadt. Wir kaufen ein und trinken einen Kaffee. Am Abend koche ich zu Hause. Kommst du auch? Liebe Grüße, Sara"
+     }
+    ]
+   },
+   {
+    "name": "Sprechen",
+    "instruction": "Sprechen Sie frei. Tippen Sie auf das Mikrofon und antworten Sie in ganzen Sätzen.",
+    "items": [
+     {
+      "kind": "speak",
+      "prompt": "Stellen Sie sich vor: Name, Land, Wohnort, Sprachen, Familie.",
+      "hint": "Ich heiße ... Ich komme aus ... Ich wohne in ... Ich spreche ... Ich habe ..."
+     },
+     {
+      "kind": "speak",
+      "prompt": "Fragen Sie Ihren Gesprächspartner nach seinem Beruf und seinem Wohnort.",
+      "hint": "Was sind Sie von Beruf? Wo wohnen Sie?"
+     }
+    ]
+   }
+  ]
+ },
+ "mockExams": [
+  {
+   "title": "A1 Exam Simulation 1 – Full timed exam",
+   "note": "Simulation of a standard A1 German exam — Hören (3 Teile), Lesen (3 Teile), Schreiben (2 Teile), Sprechen (3 Teile), in the real order and time. Each module = 25 points; you pass with 60 of 100 points.",
+   "passPercent": 60,
+   "moduleMinutes": {
+    "Hören": 20,
+    "Lesen": 25,
+    "Schreiben": 20,
+    "Sprechen": 15
+   },
+   "scoring": "total",
+   "sections": [
+    {
+     "name": "Hören – Teil 1",
+     "module": "Hören",
+     "instruction": "Short everyday conversations. Choose a, b or c. You hear each text TWICE.",
+     "items": [
+      {
+       "kind": "listen",
+       "audioText": "Frau: Entschuldigung, wie viel kosten die Tomaten? Mann: Ein Kilo kostet zwei Euro zwanzig. Frau: Gut, dann nehme ich ein Kilo.",
+       "prompt": "Wie viel kostet ein Kilo Tomaten?",
+       "options": [
+        "2,20 €",
+        "2,12 €",
+        "12,20 €"
+       ],
+       "answer": 0,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Mann: Wo ist denn hier die Toilette? Frau: Gehen Sie hier geradeaus und dann die Treppe hoch. Sie ist im ersten Stock, links.",
+       "prompt": "Wo ist die Toilette?",
+       "options": [
+        "im Erdgeschoss",
+        "im ersten Stock",
+        "im Keller"
+       ],
+       "answer": 1,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Frau: Wann beginnt der Deutschkurs morgen? Mann: Morgen nicht um neun, sondern schon um halb neun. Frau: Oh, danke!",
+       "prompt": "Wann beginnt der Kurs morgen?",
+       "options": [
+        "um 9:00 Uhr",
+        "um 8:30 Uhr",
+        "um 9:30 Uhr"
+       ],
+       "answer": 1,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Mann: Was möchtest du trinken? Frau: Einen Kaffee, bitte. Nein, warte, lieber einen Tee mit Zitrone.",
+       "prompt": "Was trinkt die Frau?",
+       "options": [
+        "Kaffee",
+        "Tee mit Milch",
+        "Tee mit Zitrone"
+       ],
+       "answer": 2,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Frau: Wie kommst du zur Arbeit? Mit dem Bus? Mann: Nein, der Bus ist zu langsam. Ich fahre mit dem Fahrrad, das geht schnell.",
+       "prompt": "Wie fährt der Mann zur Arbeit?",
+       "options": [
+        "mit dem Bus",
+        "mit dem Fahrrad",
+        "mit dem Auto"
+       ],
+       "answer": 1,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Mann: Guten Tag, ich habe ein Zimmer reserviert. Mein Name ist Khan. Frau: Ja, Herr Khan, Zimmer zweihundertvierzehn, im zweiten Stock.",
+       "prompt": "Welche Zimmernummer hat Herr Khan?",
+       "options": [
+        "204",
+        "240",
+        "214"
+       ],
+       "answer": 2,
+       "plays": 2
+      }
+     ]
+    },
+    {
+     "name": "Hören – Teil 2",
+     "module": "Hören",
+     "instruction": "Announcements. Richtig or Falsch? You hear each text ONCE.",
+     "items": [
+      {
+       "kind": "listen",
+       "audioText": "Liebe Kundinnen und Kunden, unser Geschäft schließt heute schon um achtzehn Uhr. Morgen sind wir wieder ab acht Uhr für Sie da.",
+       "prompt": "Das Geschäft ist heute bis 20 Uhr geöffnet.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "plays": 1
+      },
+      {
+       "kind": "listen",
+       "audioText": "Achtung am Gleis drei: Der Zug nach Köln fährt heute von Gleis fünf ab. Ich wiederhole: Der Zug nach Köln fährt von Gleis fünf.",
+       "prompt": "Der Zug nach Köln fährt von Gleis 5.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "plays": 1
+      },
+      {
+       "kind": "listen",
+       "audioText": "Herzlich willkommen im Museum. Fotografieren ist in allen Räumen erlaubt, aber bitte ohne Blitz.",
+       "prompt": "Im Museum darf man fotografieren.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "plays": 1
+      },
+      {
+       "kind": "listen",
+       "audioText": "Liebe Fluggäste, der Flug nach Istanbul hat leider eine Stunde Verspätung. Neue Abflugzeit ist fünfzehn Uhr dreißig.",
+       "prompt": "Der Flug nach Istanbul startet pünktlich.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "plays": 1
+      }
+     ]
+    },
+    {
+     "name": "Hören – Teil 3",
+     "module": "Hören",
+     "instruction": "Messages on the phone. Choose a, b or c. You hear each text TWICE.",
+     "items": [
+      {
+       "kind": "listen",
+       "audioText": "Hallo Jana, hier ist Mehmet. Ich kann heute leider nicht zum Sport kommen. Ich muss lange arbeiten. Gehen wir am Donnerstag? Tschüss!",
+       "prompt": "Warum kommt Mehmet nicht?",
+       "options": [
+        "Er ist krank.",
+        "Er muss arbeiten.",
+        "Er hat keine Lust."
+       ],
+       "answer": 1,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Guten Tag, hier ist die Zahnarztpraxis Dr. Wolf. Sie haben morgen um zehn Uhr einen Termin. Bitte kommen Sie zehn Minuten früher. Danke.",
+       "prompt": "Wann soll die Person kommen?",
+       "options": [
+        "um 9:50 Uhr",
+        "um 10:00 Uhr",
+        "um 10:10 Uhr"
+       ],
+       "answer": 0,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Hallo Papa, ich bin's, Lina. Ich bin jetzt am Bahnhof. Kannst du mich bitte abholen? Ich warte vor dem Café. Bis gleich!",
+       "prompt": "Wo wartet Lina?",
+       "options": [
+        "im Zug",
+        "vor dem Café",
+        "an der Bushaltestelle"
+       ],
+       "answer": 1,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Hallo, hier ist Peter vom Fahrradladen. Ihr Fahrrad ist fertig. Sie können es ab morgen abholen. Wir haben bis neunzehn Uhr geöffnet.",
+       "prompt": "Ab wann kann man das Fahrrad abholen?",
+       "options": [
+        "heute",
+        "morgen",
+        "übermorgen"
+       ],
+       "answer": 1,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Hi Sara, hier ist Tim. Für die Party brauchen wir noch Getränke. Ich kaufe Saft. Kannst du Wasser kaufen? Danke dir!",
+       "prompt": "Was soll Sara kaufen?",
+       "options": [
+        "Saft",
+        "Wasser",
+        "Kuchen"
+       ],
+       "answer": 1,
+       "plays": 2
+      }
+     ]
+    },
+    {
+     "name": "Lesen – Teil 1",
+     "module": "Lesen",
+     "instruction": "Read the two texts. Richtig or Falsch?",
+     "items": [
+      {
+       "kind": "mc",
+       "prompt": "Ali wohnt in Hamburg bei seiner Tante.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "passage": "Text 1 – E-Mail\nLiebe Anna,\nich bin jetzt in Hamburg! Ich wohne bei meiner Tante. Die Wohnung ist klein, aber schön. Morgen beginnt mein Deutschkurs, jeden Tag von 9 bis 13 Uhr. Am Wochenende möchte ich den Hafen sehen. Kommst du mit? Du kannst am Freitag mit dem Zug kommen.\nViele Grüße\nAli\n\nText 2 – Nachricht\nHallo Ali, super! Ich komme gern, aber erst am Samstag. Am Freitag muss ich arbeiten. Ich bin um 11 Uhr am Hauptbahnhof. Anna"
+      },
+      {
+       "kind": "mc",
+       "prompt": "Der Deutschkurs ist am Nachmittag.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "passage": "Text 1 – E-Mail\nLiebe Anna,\nich bin jetzt in Hamburg! Ich wohne bei meiner Tante. Die Wohnung ist klein, aber schön. Morgen beginnt mein Deutschkurs, jeden Tag von 9 bis 13 Uhr. Am Wochenende möchte ich den Hafen sehen. Kommst du mit? Du kannst am Freitag mit dem Zug kommen.\nViele Grüße\nAli\n\nText 2 – Nachricht\nHallo Ali, super! Ich komme gern, aber erst am Samstag. Am Freitag muss ich arbeiten. Ich bin um 11 Uhr am Hauptbahnhof. Anna"
+      },
+      {
+       "kind": "mc",
+       "prompt": "Ali möchte am Wochenende den Hafen sehen.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "passage": "Text 1 – E-Mail\nLiebe Anna,\nich bin jetzt in Hamburg! Ich wohne bei meiner Tante. Die Wohnung ist klein, aber schön. Morgen beginnt mein Deutschkurs, jeden Tag von 9 bis 13 Uhr. Am Wochenende möchte ich den Hafen sehen. Kommst du mit? Du kannst am Freitag mit dem Zug kommen.\nViele Grüße\nAli\n\nText 2 – Nachricht\nHallo Ali, super! Ich komme gern, aber erst am Samstag. Am Freitag muss ich arbeiten. Ich bin um 11 Uhr am Hauptbahnhof. Anna"
+      },
+      {
+       "kind": "mc",
+       "prompt": "Anna kommt am Freitag nach Hamburg.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "passage": "Text 1 – E-Mail\nLiebe Anna,\nich bin jetzt in Hamburg! Ich wohne bei meiner Tante. Die Wohnung ist klein, aber schön. Morgen beginnt mein Deutschkurs, jeden Tag von 9 bis 13 Uhr. Am Wochenende möchte ich den Hafen sehen. Kommst du mit? Du kannst am Freitag mit dem Zug kommen.\nViele Grüße\nAli\n\nText 2 – Nachricht\nHallo Ali, super! Ich komme gern, aber erst am Samstag. Am Freitag muss ich arbeiten. Ich bin um 11 Uhr am Hauptbahnhof. Anna"
+      },
+      {
+       "kind": "mc",
+       "prompt": "Anna ist um 11 Uhr am Bahnhof.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "passage": "Text 1 – E-Mail\nLiebe Anna,\nich bin jetzt in Hamburg! Ich wohne bei meiner Tante. Die Wohnung ist klein, aber schön. Morgen beginnt mein Deutschkurs, jeden Tag von 9 bis 13 Uhr. Am Wochenende möchte ich den Hafen sehen. Kommst du mit? Du kannst am Freitag mit dem Zug kommen.\nViele Grüße\nAli\n\nText 2 – Nachricht\nHallo Ali, super! Ich komme gern, aber erst am Samstag. Am Freitag muss ich arbeiten. Ich bin um 11 Uhr am Hauptbahnhof. Anna"
+      }
+     ]
+    },
+    {
+     "name": "Lesen – Teil 2",
+     "module": "Lesen",
+     "instruction": "Read the situations and the two ads. Which ad fits: a or b?",
+     "items": [
+      {
+       "kind": "mc",
+       "prompt": "Sie möchten am Sonntag schwimmen gehen.",
+       "options": [
+        "a) Hallenbad Mitte: Mo–Fr 7–21 Uhr, Sa 8–18 Uhr.",
+        "b) Stadtbad Nord: täglich 8–20 Uhr, auch sonntags."
+       ],
+       "answer": 1
+      },
+      {
+       "kind": "mc",
+       "prompt": "Sie suchen ein günstiges Zimmer für eine Woche.",
+       "options": [
+        "a) Hotel Royal: Einzelzimmer ab 140 € pro Nacht, mit Frühstück.",
+        "b) Jugendgästehaus: Zimmer ab 29 € pro Nacht, für alle Altersgruppen."
+       ],
+       "answer": 1
+      },
+      {
+       "kind": "mc",
+       "prompt": "Sie möchten online einen Deutschkurs für Anfänger machen.",
+       "options": [
+        "a) Deutsch A1 online – live mit Lehrerin, abends 19–20.30 Uhr.",
+        "b) Deutsch B2 Intensivkurs, vor Ort in der Schule, 9–13 Uhr."
+       ],
+       "answer": 0
+      },
+      {
+       "kind": "mc",
+       "prompt": "Sie brauchen am Samstag ein Brot.",
+       "options": [
+        "a) Bäckerei Krüger: Mo–Fr 6–18 Uhr, Sa 6–12 Uhr.",
+        "b) Bäckerei Sonnig: Mo–Fr 7–19 Uhr, Sa und So geschlossen."
+       ],
+       "answer": 0
+      },
+      {
+       "kind": "mc",
+       "prompt": "Sie möchten ein gebrauchtes Fahrrad kaufen.",
+       "options": [
+        "a) Fahrradverleih: Räder für 10 € pro Tag mieten.",
+        "b) Flohmarkt am Samstag: Fahrräder, Möbel, Kleidung – alles gebraucht und billig."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "name": "Lesen – Teil 3",
+     "module": "Lesen",
+     "instruction": "Signs and notices. Richtig or Falsch?",
+     "items": [
+      {
+       "kind": "mc",
+       "prompt": "Die Praxis ist am Freitagnachmittag geöffnet.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "passage": "Praxis Dr. Berg – Sprechzeiten: Mo–Do 8–12 und 14–18 Uhr, Fr 8–12 Uhr."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Hier kann man nicht parken.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "passage": "Einfahrt – bitte freihalten! Parken verboten."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Der Deutschkurs ist heute in einem anderen Raum.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "passage": "Deutschkurs A1 (Frau Neumann): Heute nicht in Raum 12, sondern in Raum 21!"
+      },
+      {
+       "kind": "mc",
+       "prompt": "Die Bibliothek ist im August ganz geschlossen.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "passage": "Stadtbibliothek – Im August nur vormittags geöffnet: 9–13 Uhr."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Man soll den Aufzug nehmen.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "passage": "Der Aufzug ist kaputt. Bitte benutzen Sie die Treppe. Danke!"
+      }
+     ]
+    },
+    {
+     "name": "Schreiben – Teil 1",
+     "module": "Schreiben",
+     "instruction": "Teil 1 – Formular. Read the text and fill in the 5 missing details.",
+     "items": [
+      {
+       "kind": "write",
+       "prompt": "Ihr Freund Omar Farooq (geboren am 4. 5. 2001) möchte mit Ihnen im Sportverein Fußball spielen. Er wohnt in der Gartenstraße 8, 10115 Berlin. Er möchte am Wochenende trainieren und bar bezahlen. Füllen Sie für ihn aus: (1) Name, Vorname: Farooq, Omar  (2) Geburtsdatum: …  (3) Straße, Hausnummer: …  (4) PLZ, Wohnort: …  (5) Sportart: …  (6) Trainingszeit: …  (7) Zahlungsart: …",
+       "minWords": 8,
+       "sample": "(2) 04.05.2001 (3) Gartenstraße 8 (4) 10115 Berlin (5) Fußball (6) am Wochenende (7) bar"
+      }
+     ]
+    },
+    {
+     "name": "Schreiben – Teil 2",
+     "module": "Schreiben",
+     "instruction": "Teil 2 – Write a short message (about 30 words). Write something about all three points.",
+     "items": [
+      {
+       "kind": "write",
+       "prompt": "Sie haben am Samstag Geburtstag und machen eine Party. Schreiben Sie an Ihre Freundin Julia: Laden Sie sie ein. Wann und wo ist die Party? Was soll Julia mitbringen?",
+       "minWords": 30,
+       "sample": "Liebe Julia, am Samstag habe ich Geburtstag und mache eine Party. Ich lade dich herzlich ein! Wir feiern um 19 Uhr bei mir zu Hause. Kannst du bitte Musik mitbringen? Viele Grüße, Muhammad"
+      }
+     ]
+    },
+    {
+     "name": "Sprechen – Teil 1",
+     "module": "Sprechen",
+     "instruction": "Teil 1 – Sich vorstellen. Then spell a word and say a number (the examiner asks).",
+     "items": [
+      {
+       "kind": "speak",
+       "prompt": "Stellen Sie sich vor: Name? Alter? Land? Wohnort? Sprachen? Beruf? Hobby? Dann: Buchstabieren Sie Ihren Familiennamen und sagen Sie Ihre Telefonnummer.",
+       "hint": "Ich heiße Muhammad Hassan. Ich bin 20 Jahre alt. Ich komme aus Pakistan und wohne in Islamabad. Ich spreche Urdu, Englisch und ein bisschen Deutsch. Ich bin Softwareentwickler. Mein Hobby ist ... Hassan: H-A-S-S-A-N. Meine Nummer ist ..."
+      }
+     ]
+    },
+    {
+     "name": "Sprechen – Teil 2",
+     "module": "Sprechen",
+     "instruction": "Teil 2 – Thema 'Freizeit'. For each card, ask a question and answer your partner's question.",
+     "items": [
+      {
+       "kind": "speak",
+       "prompt": "Karten: 'Sport', 'Wochenende', 'Kino', 'Musik'. Stellen Sie zu jeder Karte eine Frage und beantworten Sie die Fragen selbst.",
+       "hint": "Machst du gern Sport? – Ja, ich spiele Cricket. Was machst du am Wochenende? – Ich treffe Freunde. Gehst du gern ins Kino? – ... Was für Musik hörst du? – ..."
+      }
+     ]
+    },
+    {
+     "name": "Sprechen – Teil 3",
+     "module": "Sprechen",
+     "instruction": "Teil 3 – Bitten formulieren. Make a polite request for each card and react to your partner.",
+     "items": [
+      {
+       "kind": "speak",
+       "prompt": "Karten: (1) Fenster – es ist kalt. (2) Kugelschreiber – Sie haben keinen. (3) Wasser – Sie haben Durst. (4) Uhrzeit – Sie haben keine Uhr.",
+       "hint": "Können Sie bitte das Fenster schließen? Kannst du mir bitte einen Kuli geben? Ein Glas Wasser, bitte. Entschuldigung, wie spät ist es?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A1 Exam Simulation 2 – Full timed exam",
+   "note": "Simulation of a standard A1 German exam — Hören (3 Teile), Lesen (3 Teile), Schreiben (2 Teile), Sprechen (3 Teile), in the real order and time. Each module = 25 points; you pass with 60 of 100 points.",
+   "passPercent": 60,
+   "moduleMinutes": {
+    "Hören": 20,
+    "Lesen": 25,
+    "Schreiben": 20,
+    "Sprechen": 15
+   },
+   "scoring": "total",
+   "sections": [
+    {
+     "name": "Hören – Teil 1",
+     "module": "Hören",
+     "instruction": "Short everyday conversations. Choose a, b or c. You hear each text TWICE.",
+     "items": [
+      {
+       "kind": "listen",
+       "audioText": "Mann: Wann fährt der nächste Bus zum Flughafen? Frau: Um Viertel nach zwei. Mann: Danke!",
+       "prompt": "Wann fährt der Bus?",
+       "options": [
+        "um 14:15 Uhr",
+        "um 14:45 Uhr",
+        "um 13:15 Uhr"
+       ],
+       "answer": 0,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Frau: Ich möchte eine Hose kaufen. Wo finde ich Herrenmode? Mann: Herrenmode ist im zweiten Stock, Damenmode im ersten.",
+       "prompt": "Wo ist die Herrenmode?",
+       "options": [
+        "im Erdgeschoss",
+        "im ersten Stock",
+        "im zweiten Stock"
+       ],
+       "answer": 2,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Mann: Was isst du heute Mittag? Frau: Ich nehme die Suppe. Pizza hatte ich gestern.",
+       "prompt": "Was isst die Frau heute?",
+       "options": [
+        "Pizza",
+        "Suppe",
+        "Salat"
+       ],
+       "answer": 1,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Frau: Wie ist deine Telefonnummer? Mann: Null eins sechs zwei, vier vier, neun acht, sieben eins.",
+       "prompt": "Wie ist die Telefonnummer?",
+       "options": [
+        "0162 44 98 71",
+        "0126 44 89 71",
+        "0162 44 98 17"
+       ],
+       "answer": 0,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Mann: Wie ist das Wetter in Berlin? Frau: Heute regnet es leider, und es ist kalt, nur acht Grad.",
+       "prompt": "Wie ist das Wetter?",
+       "options": [
+        "sonnig und warm",
+        "regnerisch und kalt",
+        "es schneit"
+       ],
+       "answer": 1,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Frau: Hast du Geschwister? Mann: Ja, ich habe zwei Schwestern und einen Bruder.",
+       "prompt": "Wie viele Geschwister hat der Mann?",
+       "options": [
+        "zwei",
+        "drei",
+        "vier"
+       ],
+       "answer": 1,
+       "plays": 2
+      }
+     ]
+    },
+    {
+     "name": "Hören – Teil 2",
+     "module": "Hören",
+     "instruction": "Announcements. Richtig or Falsch? You hear each text ONCE.",
+     "items": [
+      {
+       "kind": "listen",
+       "audioText": "Liebe Kunden, heute im Angebot: Alle T-Shirts kosten nur fünf Euro. Sie finden die Angebote im Erdgeschoss.",
+       "prompt": "Die T-Shirts sind im Erdgeschoss.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "plays": 1
+      },
+      {
+       "kind": "listen",
+       "audioText": "Information für die Fahrgäste: Die U-Bahn Linie zwei fährt heute nicht. Bitte nehmen Sie den Bus.",
+       "prompt": "Die U-Bahn Linie 2 fährt heute normal.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "plays": 1
+      },
+      {
+       "kind": "listen",
+       "audioText": "Hier ist der Wetterbericht: Morgen ist es sonnig, am Nachmittag bis zu zwanzig Grad.",
+       "prompt": "Morgen wird es warm.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "plays": 1
+      },
+      {
+       "kind": "listen",
+       "audioText": "Achtung, die Sprachschule ist von Montag bis Mittwoch geschlossen. Der Unterricht beginnt wieder am Donnerstag.",
+       "prompt": "Am Donnerstag gibt es wieder Unterricht.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "plays": 1
+      }
+     ]
+    },
+    {
+     "name": "Hören – Teil 3",
+     "module": "Hören",
+     "instruction": "Messages on the phone. Choose a, b or c. You hear each text TWICE.",
+     "items": [
+      {
+       "kind": "listen",
+       "audioText": "Hallo Herr Ahmed, hier ist das Reisebüro Sonne. Ihre Tickets nach Wien sind da. Sie können sie heute bis achtzehn Uhr abholen.",
+       "prompt": "Was ist da?",
+       "options": [
+        "der Pass",
+        "die Tickets",
+        "das Hotel"
+       ],
+       "answer": 1,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Hallo Lisa, hier ist Mama. Oma hat am Sonntag Geburtstag. Wir essen um zwölf Uhr bei ihr. Kommst du auch?",
+       "prompt": "Wann essen sie bei Oma?",
+       "options": [
+        "um 12 Uhr",
+        "um 2 Uhr",
+        "um 20 Uhr"
+       ],
+       "answer": 0,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Hi Max, ich bin's, Sven. Das Kino heute ist ausverkauft. Gehen wir lieber ins Restaurant? Ruf mich an!",
+       "prompt": "Was schlägt Sven vor?",
+       "options": [
+        "ins Kino gehen",
+        "ins Restaurant gehen",
+        "zu Hause bleiben"
+       ],
+       "answer": 1,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Guten Morgen, hier ist die Firma Elektro Schulz. Der Techniker kommt am Mittwoch um vierzehn Uhr. Bitte sind Sie zu Hause.",
+       "prompt": "Wann kommt der Techniker?",
+       "options": [
+        "Montag 14 Uhr",
+        "Mittwoch 14 Uhr",
+        "Mittwoch 4 Uhr"
+       ],
+       "answer": 1,
+       "plays": 2
+      },
+      {
+       "kind": "listen",
+       "audioText": "Hallo Aisha, hier ist Clara. Ich habe meinen Schlüssel bei dir vergessen. Er ist in der Küche. Ich komme heute Abend vorbei.",
+       "prompt": "Wo ist der Schlüssel?",
+       "options": [
+        "im Bad",
+        "in der Küche",
+        "im Auto"
+       ],
+       "answer": 1,
+       "plays": 2
+      }
+     ]
+    },
+    {
+     "name": "Lesen – Teil 1",
+     "module": "Lesen",
+     "instruction": "Read the two texts. Richtig or Falsch?",
+     "items": [
+      {
+       "kind": "mc",
+       "prompt": "Karim arbeitet in einem Hotel.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "passage": "Text 1 – E-Mail\nHallo Tom,\nwie geht es dir? Ich habe jetzt eine neue Arbeit in einem Hotel. Ich arbeite an der Rezeption, von Montag bis Freitag. Die Kollegen sind sehr nett. Leider muss ich schon um 6 Uhr aufstehen. Hast du am Sonntag Zeit? Wir können zusammen Fußball spielen.\nDein Karim\n\nText 2 – Antwort\nHallo Karim, toll! Am Sonntag kann ich leider nicht, ich besuche meine Eltern. Wie ist es am Samstag um 15 Uhr? Tom"
+      },
+      {
+       "kind": "mc",
+       "prompt": "Karim arbeitet auch am Wochenende.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "passage": "Text 1 – E-Mail\nHallo Tom,\nwie geht es dir? Ich habe jetzt eine neue Arbeit in einem Hotel. Ich arbeite an der Rezeption, von Montag bis Freitag. Die Kollegen sind sehr nett. Leider muss ich schon um 6 Uhr aufstehen. Hast du am Sonntag Zeit? Wir können zusammen Fußball spielen.\nDein Karim\n\nText 2 – Antwort\nHallo Karim, toll! Am Sonntag kann ich leider nicht, ich besuche meine Eltern. Wie ist es am Samstag um 15 Uhr? Tom"
+      },
+      {
+       "kind": "mc",
+       "prompt": "Karim steht früh auf.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "passage": "Text 1 – E-Mail\nHallo Tom,\nwie geht es dir? Ich habe jetzt eine neue Arbeit in einem Hotel. Ich arbeite an der Rezeption, von Montag bis Freitag. Die Kollegen sind sehr nett. Leider muss ich schon um 6 Uhr aufstehen. Hast du am Sonntag Zeit? Wir können zusammen Fußball spielen.\nDein Karim\n\nText 2 – Antwort\nHallo Karim, toll! Am Sonntag kann ich leider nicht, ich besuche meine Eltern. Wie ist es am Samstag um 15 Uhr? Tom"
+      },
+      {
+       "kind": "mc",
+       "prompt": "Tom hat am Sonntag Zeit.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "passage": "Text 1 – E-Mail\nHallo Tom,\nwie geht es dir? Ich habe jetzt eine neue Arbeit in einem Hotel. Ich arbeite an der Rezeption, von Montag bis Freitag. Die Kollegen sind sehr nett. Leider muss ich schon um 6 Uhr aufstehen. Hast du am Sonntag Zeit? Wir können zusammen Fußball spielen.\nDein Karim\n\nText 2 – Antwort\nHallo Karim, toll! Am Sonntag kann ich leider nicht, ich besuche meine Eltern. Wie ist es am Samstag um 15 Uhr? Tom"
+      },
+      {
+       "kind": "mc",
+       "prompt": "Tom möchte am Samstag Fußball spielen.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "passage": "Text 1 – E-Mail\nHallo Tom,\nwie geht es dir? Ich habe jetzt eine neue Arbeit in einem Hotel. Ich arbeite an der Rezeption, von Montag bis Freitag. Die Kollegen sind sehr nett. Leider muss ich schon um 6 Uhr aufstehen. Hast du am Sonntag Zeit? Wir können zusammen Fußball spielen.\nDein Karim\n\nText 2 – Antwort\nHallo Karim, toll! Am Sonntag kann ich leider nicht, ich besuche meine Eltern. Wie ist es am Samstag um 15 Uhr? Tom"
+      }
+     ]
+    },
+    {
+     "name": "Lesen – Teil 2",
+     "module": "Lesen",
+     "instruction": "Read the situations and the two ads. Which ad fits: a or b?",
+     "items": [
+      {
+       "kind": "mc",
+       "prompt": "Sie möchten am Abend essen gehen.",
+       "options": [
+        "a) Café Morgen: Frühstück 7–11 Uhr.",
+        "b) Restaurant Anatolia: täglich 12–23 Uhr."
+       ],
+       "answer": 1
+      },
+      {
+       "kind": "mc",
+       "prompt": "Sie suchen eine Wohnung mit zwei Zimmern.",
+       "options": [
+        "a) 1-Zimmer-Apartment, 30 m², 450 €.",
+        "b) 2-Zimmer-Wohnung, 55 m², Balkon, 650 €."
+       ],
+       "answer": 1
+      },
+      {
+       "kind": "mc",
+       "prompt": "Sie möchten am Wochenende mit dem Zug günstig fahren.",
+       "options": [
+        "a) Wochenend-Ticket: Sa oder So, 1 Tag, 5 Personen, nur 42 €.",
+        "b) Taxi-Service: 24 Stunden, 2,50 € pro Kilometer."
+       ],
+       "answer": 0
+      },
+      {
+       "kind": "mc",
+       "prompt": "Ihr Computer ist kaputt.",
+       "options": [
+        "a) PC-Hilfe: Reparatur von Computern und Handys, schnell und billig.",
+        "b) Computerkurs für Senioren: Internet und E-Mail lernen."
+       ],
+       "answer": 0
+      },
+      {
+       "kind": "mc",
+       "prompt": "Sie möchten Gitarre lernen.",
+       "options": [
+        "a) Musikschule: Unterricht für Klavier, Gitarre, Geige.",
+        "b) Musikgeschäft: CDs und Schallplatten."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "name": "Lesen – Teil 3",
+     "module": "Lesen",
+     "instruction": "Signs and notices. Richtig or Falsch?",
+     "items": [
+      {
+       "kind": "mc",
+       "prompt": "Man kann heute im Restaurant nicht essen.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "passage": "Heute wegen Krankheit geschlossen! Ab morgen sind wir wieder für Sie da."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Hunde dürfen in den Supermarkt.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "passage": "Supermarkt FRISCH – Hunde müssen leider draußen bleiben."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Die Sprachschule hat ein neues Telefon.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "passage": "Sprachschule Lingua: Unsere neue Telefonnummer ist 030 77 88 99."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Man muss das Ticket im Bus kaufen.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "passage": "Fahrkarten bitte VOR der Fahrt am Automaten kaufen. Im Bus kein Verkauf."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Am Montag ist das Büro am Nachmittag offen.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "passage": "Bürgerbüro: Mo 8–18 Uhr, Di–Fr 8–12 Uhr."
+      }
+     ]
+    },
+    {
+     "name": "Schreiben – Teil 1",
+     "module": "Schreiben",
+     "instruction": "Teil 1 – Formular. Read the text and fill in the 5 missing details.",
+     "items": [
+      {
+       "kind": "write",
+       "prompt": "Ihre Schwester Sana Hassan möchte ein Konto bei der Bank öffnen. Sie ist am 15. 8. 2004 in Lahore geboren, ist Studentin und wohnt in der Schillerstraße 21, 50667 Köln. Ihre Handynummer ist 0157 2233445. Füllen Sie aus: (1) Name: Hassan, Sana  (2) Geburtsort: …  (3) Geburtsdatum: …  (4) Beruf: …  (5) Adresse: …  (6) Telefon: …",
+       "minWords": 8,
+       "sample": "(2) Lahore (3) 15.08.2004 (4) Studentin (5) Schillerstraße 21, 50667 Köln (6) 0157 2233445"
+      }
+     ]
+    },
+    {
+     "name": "Schreiben – Teil 2",
+     "module": "Schreiben",
+     "instruction": "Teil 2 – Write a short message (about 30 words). Write something about all three points.",
+     "items": [
+      {
+       "kind": "write",
+       "prompt": "Sie sind krank und können morgen nicht zur Arbeit kommen. Schreiben Sie an Ihren Chef, Herrn Lang: Warum kommen Sie nicht? Wie lange sind Sie krank? Wer macht Ihre Arbeit?",
+       "minWords": 30,
+       "sample": "Sehr geehrter Herr Lang, leider bin ich krank und kann morgen nicht zur Arbeit kommen. Ich habe Fieber. Ich bleibe bis Freitag zu Hause. Meine Kollegin Frau Weber macht meine Arbeit. Mit freundlichen Grüßen, Muhammad Hassan"
+      }
+     ]
+    },
+    {
+     "name": "Sprechen – Teil 1",
+     "module": "Sprechen",
+     "instruction": "Teil 1 – Sich vorstellen. Then spell a word and say a number.",
+     "items": [
+      {
+       "kind": "speak",
+       "prompt": "Stellen Sie sich vor (Name, Alter, Land, Wohnort, Sprachen, Beruf, Hobby). Buchstabieren Sie dann Ihre Stadt und sagen Sie Ihre Hausnummer und Postleitzahl.",
+       "hint": "Ich heiße ... Islamabad: I-S-L-A-M-A-B-A-D. Meine Hausnummer ist zwei. Die Postleitzahl ist ..."
+      }
+     ]
+    },
+    {
+     "name": "Sprechen – Teil 2",
+     "module": "Sprechen",
+     "instruction": "Teil 2 – Thema 'Einkaufen'. For each card, ask a question and answer it.",
+     "items": [
+      {
+       "kind": "speak",
+       "prompt": "Karten: 'Supermarkt', 'Kleidung', 'Geld', 'Geschenk'. Stellen Sie zu jeder Karte eine Frage und beantworten Sie sie.",
+       "hint": "Wo kaufst du Lebensmittel? – Im Supermarkt. Kaufst du gern Kleidung? – ... Wie viel Geld gibst du pro Woche aus? – ... Was schenkst du deiner Mutter? – ..."
+      }
+     ]
+    },
+    {
+     "name": "Sprechen – Teil 3",
+     "module": "Sprechen",
+     "instruction": "Teil 3 – Bitten formulieren. Make a polite request for each card.",
+     "items": [
+      {
+       "kind": "speak",
+       "prompt": "Karten: (1) Tür – Sie tragen einen Koffer. (2) Salz – beim Essen. (3) Foto – Sie möchten ein Foto von sich. (4) Musik – zu laut.",
+       "hint": "Können Sie bitte die Tür aufmachen? Gibst du mir bitte das Salz? Können Sie bitte ein Foto von mir machen? Mach bitte die Musik leiser."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "examGuide": "Standard A1 German exam — about 80 minutes. Hören ~20 min (3 Teile: short dialogues ×2, announcements ×1, phone messages ×2). Lesen 25 min (3 Teile: letters/emails R/F, choose ad a/b, signs R/F). Schreiben 20 min (form + short message ~30 words). Sprechen 15 min in a group: introduce yourself + spell + number, ask/answer with word cards, polite requests with picture cards. Pass: 60 of 100 points.\nTips: read the questions BEFORE the audio starts; in Schreiben answer ALL three points; in Sprechen Teil 2 make a real question (W-Frage or Ja/Nein) with the word on your card."
+}

@@ -1,0 +1,1273 @@
+{
+ "code": "B2",
+ "title": "B2 – Selbstständige Sprachverwendung",
+ "cefr": "Vantage",
+ "summary": "Understand the main ideas of complex text on both concrete and abstract topics, interact with fluency and spontaneity, and produce clear, detailed text on a wide range of subjects.",
+ "canDo": [
+  "Follow and take part in longer discussions and debates",
+  "Write structured essays, reports and formal correspondence",
+  "Understand journalistic and semi-academic texts",
+  "Use advanced connectors, passive, and Konjunktiv precisely"
+ ],
+ "lessons": [
+  {
+   "id": "b2_01",
+   "title": "Nominalstil und Textkohärenz",
+   "goal": "Recognise and use the compact nominal style of written German.",
+   "grammar": "Nominalisation: 'Weil die Preise steigen, ...' → 'Wegen des Preisanstiegs ...'. Genitive prepositions: wegen, trotz, während, aufgrund, anlässlich, mithilfe. Verweiswörter (dies, jener, derartig, ein solcher) for cohesion.",
+   "vocab": [
+    {
+     "de": "der Anstieg / der Rückgang / die Zunahme / die Abnahme",
+     "en": "rise / decline / increase / decrease"
+    },
+    {
+     "de": "aufgrund / infolge / mithilfe (+ Gen.)",
+     "en": "due to / as a result of / with the help of"
+    },
+    {
+     "de": "hinsichtlich / bezüglich / angesichts",
+     "en": "regarding / concerning / in view of"
+    },
+    {
+     "de": "die Voraussetzung / die Folge / die Ursache",
+     "en": "prerequisite / consequence / cause"
+    },
+    {
+     "de": "die Entwicklung / die Tendenz / der Zusammenhang",
+     "en": "development / tendency / connection"
+    },
+    {
+     "de": "zurückzuführen sein auf",
+     "en": "to be attributable to"
+    },
+    {
+     "de": "im Hinblick auf / in Bezug auf",
+     "en": "with regard to / in relation to"
+    },
+    {
+     "de": "einerseits ... andererseits / zum einen ... zum anderen",
+     "en": "on the one hand ... on the other"
+    },
+    {
+     "de": "folglich / demnach / somit",
+     "en": "consequently / accordingly / thus"
+    },
+    {
+     "de": "die zunehmende Digitalisierung",
+     "en": "the increasing digitalisation"
+    },
+    {
+     "de": "Der Rückgang ist auf die Krise zurückzuführen.",
+     "en": "The decline is attributable to the crisis."
+    },
+    {
+     "de": "Trotz erheblicher Kritik wurde das Gesetz verabschiedet.",
+     "en": "Despite considerable criticism, the law was passed."
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Aufgrund der steigenden Nachfrage mussten die Kapazitäten erweitert werden.",
+     "en": "Due to rising demand, capacities had to be expanded."
+    },
+    {
+     "de": "Hinsichtlich der Kosten gibt es noch offene Fragen.",
+     "en": "With regard to the costs, there are still open questions."
+    },
+    {
+     "de": "Die Entwicklung lässt sich auf mehrere Faktoren zurückführen.",
+     "en": "The development can be traced back to several factors."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Nominalise: 'Weil das Wetter schlecht war, ...' →",
+     "options": [
+      "Wegen des schlechten Wetters ...",
+      "Weil des schlechten Wetters ...",
+      "Wegen dem schlechten Wetter ..."
+     ],
+     "answer": 0,
+     "explain": "'wegen' + Genitive; standard written form."
+    },
+    {
+     "q": "'aufgrund' governs the ...",
+     "options": [
+      "Dativ",
+      "Genitiv",
+      "Akkusativ"
+     ],
+     "answer": 1,
+     "explain": "aufgrund + Genitiv."
+    },
+    {
+     "q": "'zurückzuführen auf' means ...",
+     "options": [
+      "to lead back to a place",
+      "to be attributable to",
+      "to reject"
+     ],
+     "answer": 1,
+     "explain": "etw. ist auf etw. zurückzuführen = is caused by."
+    }
+   ],
+   "speak": [
+    "Fassen Sie einen Artikel, den Sie gelesen haben, mündlich zusammen.",
+    "Erklären Sie ein technisches Thema einfach."
+   ],
+   "roleplay": "You are a German colleague asking the learner to explain a technical topic from their field (e.g. how an AI assistant with source citations works) clearly and precisely, then ask probing questions."
+  },
+  {
+   "id": "b2_02",
+   "title": "Konnektoren und Argumentation",
+   "goal": "Structure a written argument with precise connectors.",
+   "grammar": "Concessive: obwohl / obgleich / auch wenn / zwar ... aber / dennoch / gleichwohl. Consecutive: sodass / infolgedessen. Adversative: während / wohingegen / im Gegensatz dazu. Restriction: allerdings / freilich / abgesehen davon.",
+   "vocab": [
+    {
+     "de": "die These / die Gegenthese / das Fazit",
+     "en": "thesis / counter-thesis / conclusion"
+    },
+    {
+     "de": "belegen / widerlegen / relativieren",
+     "en": "to prove / to refute / to put into perspective"
+    },
+    {
+     "de": "nachvollziehbar / fragwürdig / einseitig",
+     "en": "understandable / questionable / one-sided"
+    },
+    {
+     "de": "zwar ... aber / dennoch / gleichwohl",
+     "en": "admittedly ... but / nevertheless / nonetheless"
+    },
+    {
+     "de": "im Gegensatz dazu / wohingegen",
+     "en": "in contrast / whereas"
+    },
+    {
+     "de": "letztlich / im Grunde / streng genommen",
+     "en": "ultimately / basically / strictly speaking"
+    },
+    {
+     "de": "ein Argument entkräften",
+     "en": "to invalidate an argument"
+    },
+    {
+     "de": "auf den ersten Blick / bei näherer Betrachtung",
+     "en": "at first glance / on closer inspection"
+    },
+    {
+     "de": "es lässt sich nicht leugnen, dass ...",
+     "en": "it cannot be denied that ..."
+    },
+    {
+     "de": "davon abgesehen",
+     "en": "apart from that"
+    },
+    {
+     "de": "unter der Voraussetzung, dass ...",
+     "en": "on the condition that ..."
+    },
+    {
+     "de": "in diesem Zusammenhang",
+     "en": "in this context"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Zwar klingt der Vorschlag überzeugend, dennoch bleiben die Kosten unklar.",
+     "en": "Admittedly the proposal sounds convincing, nevertheless the costs remain unclear."
+    },
+    {
+     "de": "Bei näherer Betrachtung erweist sich das Argument als einseitig.",
+     "en": "On closer inspection, the argument proves to be one-sided."
+    },
+    {
+     "de": "Es lässt sich nicht leugnen, dass es auch Nachteile gibt.",
+     "en": "It cannot be denied that there are also disadvantages."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'___ er müde war, arbeitete er weiter.'",
+     "options": [
+      "Obwohl",
+      "Deshalb",
+      "Sodass"
+     ],
+     "answer": 0,
+     "explain": "Concessive connector 'obwohl'."
+    },
+    {
+     "q": "'Er ist fleißig, ___ sein Bruder faul ist.' (contrast)",
+     "options": [
+      "sodass",
+      "wohingegen",
+      "damit"
+     ],
+     "answer": 1,
+     "explain": "'wohingegen' marks a contrast between two clauses."
+    },
+    {
+     "q": "'ein Argument entkräften' means to ...",
+     "options": [
+      "strengthen it",
+      "weaken/invalidate it",
+      "repeat it"
+     ],
+     "answer": 1,
+     "explain": "entkräften = to deprive of force."
+    }
+   ],
+   "speak": [
+    "Nehmen Sie Stellung: Sollte Informatik an allen Schulen Pflichtfach sein?",
+    "Argumentieren Sie für und gegen ein Tempolimit auf Autobahnen."
+   ],
+   "roleplay": "You are the examiner in B2 Sprechen Teil 2. Take the opposite position on a controversial topic and make the learner argue with connectors (einerseits ... andererseits, zwar ... aber, dennoch)."
+  },
+  {
+   "id": "b2_03",
+   "title": "Arbeit 4.0 und Wandel der Arbeitswelt",
+   "goal": "Discuss automation, remote work and work–life balance at length.",
+   "grammar": "Passiv with modal verbs: 'Die Aufgabe muss bis Freitag erledigt werden.' Passiversatzformen: 'lässt sich lösen', 'ist zu lösen', 'man kann lösen'. Partizip I/II as attributes: 'die steigende Zahl', 'die geforderte Qualifikation'.",
+   "vocab": [
+    {
+     "de": "die Automatisierung / die Künstliche Intelligenz",
+     "en": "automation / artificial intelligence"
+    },
+    {
+     "de": "die Digitalisierung / der Strukturwandel",
+     "en": "digitalisation / structural change"
+    },
+    {
+     "de": "die Fachkraft / der Fachkräftemangel",
+     "en": "skilled worker / skills shortage"
+    },
+    {
+     "de": "die Weiterbildung / die Umschulung",
+     "en": "further training / retraining"
+    },
+    {
+     "de": "das Homeoffice / die Präsenzpflicht",
+     "en": "home office / obligation to be present"
+    },
+    {
+     "de": "die Work-Life-Balance / die Belastung / der Ausgleich",
+     "en": "work–life balance / strain / counterbalance"
+    },
+    {
+     "de": "befristet / unbefristet / prekär",
+     "en": "fixed-term / permanent / precarious"
+    },
+    {
+     "de": "wegrationalisieren / ersetzen durch",
+     "en": "to rationalise away / to replace with"
+    },
+    {
+     "de": "die Produktivität steigern",
+     "en": "to increase productivity"
+    },
+    {
+     "de": "Routineaufgaben werden zunehmend automatisiert.",
+     "en": "Routine tasks are increasingly being automated."
+    },
+    {
+     "de": "Diese Tätigkeit lässt sich kaum automatisieren.",
+     "en": "This activity can hardly be automated."
+    },
+    {
+     "de": "Der Wandel bringt Chancen und Risiken mit sich.",
+     "en": "The change brings both opportunities and risks."
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Es wird befürchtet, dass viele Stellen wegfallen.",
+     "en": "It is feared that many jobs will disappear."
+    },
+    {
+     "de": "Neue Technologien schaffen zugleich neue Berufsbilder.",
+     "en": "New technologies simultaneously create new job profiles."
+    },
+    {
+     "de": "Ohne kontinuierliche Weiterbildung gerät man schnell ins Hintertreffen.",
+     "en": "Without continuous training, you quickly fall behind."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Der Bericht muss heute ___.' (passive with modal)",
+     "options": [
+      "abgegeben werden",
+      "abgeben werden",
+      "werden abgeben"
+     ],
+     "answer": 0,
+     "explain": "Partizip II + werden (infinitive) at the end after the modal."
+    },
+    {
+     "q": "'Das Problem lässt sich lösen' is equivalent to:",
+     "options": [
+      "Das Problem muss gelöst werden.",
+      "Das Problem kann gelöst werden.",
+      "Das Problem wurde gelöst."
+     ],
+     "answer": 1,
+     "explain": "'sich lassen' + infinitive = possibility passive (kann ... werden)."
+    },
+    {
+     "q": "'der Fachkräftemangel' is a ...",
+     "options": [
+      "surplus of workers",
+      "shortage of skilled workers",
+      "training programme"
+     ],
+     "answer": 1,
+     "explain": "Mangel = shortage."
+    }
+   ],
+   "speak": [
+    "Wie verändert künstliche Intelligenz die Arbeitswelt?",
+    "Welche Berufe wird es in 20 Jahren nicht mehr geben?"
+   ],
+   "roleplay": "You are moderating a panel about Arbeit 4.0 and AI. Ask the learner (an AI developer) for their expert view, challenge optimistic claims, and ask for concrete examples."
+  },
+  {
+   "id": "b2_04",
+   "title": "Umwelt, Klima und Verantwortung",
+   "goal": "Debate climate policy, individual vs. systemic responsibility.",
+   "grammar": "Konjunktiv I for reported speech: 'Der Minister sagte, man werde die Ziele erreichen.' 'sei / habe / werde'. Irreale Vergleichssätze: 'als ob / als wäre'. 'nicht nur ..., sondern auch ...'.",
+   "vocab": [
+    {
+     "de": "der Klimawandel / die Erderwärmung / der CO2-Ausstoß",
+     "en": "climate change / global warming / CO2 emissions"
+    },
+    {
+     "de": "erneuerbare Energien / fossile Brennstoffe",
+     "en": "renewable energy / fossil fuels"
+    },
+    {
+     "de": "der Verzicht / der Konsum / der ökologische Fußabdruck",
+     "en": "abstention / consumption / ecological footprint"
+    },
+    {
+     "de": "die Nachhaltigkeit / die Kreislaufwirtschaft",
+     "en": "sustainability / circular economy"
+    },
+    {
+     "de": "die Vorschrift / das Verbot / der Anreiz / die Steuer",
+     "en": "regulation / ban / incentive / tax"
+    },
+    {
+     "de": "der Grenzwert / die Emission / kompensieren",
+     "en": "limit value / emission / to offset"
+    },
+    {
+     "de": "zur Rechenschaft ziehen / in die Pflicht nehmen",
+     "en": "to hold accountable / to hold responsible"
+    },
+    {
+     "de": "kurzfristig / langfristig / nachhaltig",
+     "en": "short-term / long-term / sustainable"
+    },
+    {
+     "de": "es liegt in unserer Verantwortung, ...",
+     "en": "it is our responsibility to ..."
+    },
+    {
+     "de": "Maßnahmen ergreifen / umsetzen",
+     "en": "to take / to implement measures"
+    },
+    {
+     "de": "Individuelles Handeln allein reicht nicht aus.",
+     "en": "Individual action alone is not enough."
+    },
+    {
+     "de": "Die Politik ist gefordert, klare Rahmen zu setzen.",
+     "en": "Politics is called upon to set clear frameworks."
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Die Regierung erklärte, sie werde die Klimaziele einhalten.",
+     "en": "The government declared it would meet the climate targets."
+    },
+    {
+     "de": "Es wird oft so getan, als ob technischer Fortschritt allein das Problem löse.",
+     "en": "It is often acted as if technological progress alone would solve the problem."
+    },
+    {
+     "de": "Nicht nur der Staat, sondern auch die Unternehmen stehen in der Verantwortung.",
+     "en": "Not only the state but also companies bear responsibility."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Reported speech: 'Er sagt, er ___ krank.' (Konjunktiv I of sein)",
+     "options": [
+      "sei",
+      "ist",
+      "wäre"
+     ],
+     "answer": 0,
+     "explain": "Konjunktiv I 3rd person of 'sein' = 'sei'."
+    },
+    {
+     "q": "'Sie tut so, ___ sie alles wüsste.'",
+     "options": [
+      "als ob",
+      "als wenn dass",
+      "wie ob"
+     ],
+     "answer": 0,
+     "explain": "'als ob' + Konjunktiv II for unreal comparison."
+    },
+    {
+     "q": "'der CO2-Ausstoß' = ...",
+     "options": [
+      "CO2 storage",
+      "CO2 emissions",
+      "CO2 tax"
+     ],
+     "answer": 1,
+     "explain": "Ausstoß = output/emission."
+    }
+   ],
+   "speak": [
+    "Was kann jeder Einzelne gegen den Klimawandel tun?",
+    "Wer trägt mehr Verantwortung: Staat, Wirtschaft oder Bürger?"
+   ],
+   "roleplay": "You are a sceptical citizen in a debate about climate policy. The learner must convince you with arguments and examples."
+  },
+  {
+   "id": "b2_05",
+   "title": "Bildung, Chancengleichheit und Migration",
+   "goal": "Discuss the education system, integration and equal opportunity.",
+   "grammar": "Erweiterte Partizipialattribute: 'die in den letzten Jahren gestiegene Zahl der Studierenden'. Relative clauses with 'was' and 'wo(r)-': 'etwas, was mich überrascht hat'. 'je nachdem, ob/wie'.",
+   "vocab": [
+    {
+     "de": "die Chancengleichheit / die Bildungsgerechtigkeit",
+     "en": "equal opportunity / educational equity"
+    },
+    {
+     "de": "der Bildungsabschluss / die Durchlässigkeit",
+     "en": "educational qualification / permeability (of the system)"
+    },
+    {
+     "de": "die Herkunft / das Elternhaus / der soziale Aufstieg",
+     "en": "background / parental home / social advancement"
+    },
+    {
+     "de": "die Integration / die Teilhabe / die Ausgrenzung",
+     "en": "integration / participation / exclusion"
+    },
+    {
+     "de": "die Sprachförderung / der Nachhilfeunterricht",
+     "en": "language support / tutoring"
+    },
+    {
+     "de": "benachteiligt / gefördert / überfordert",
+     "en": "disadvantaged / supported / overwhelmed"
+    },
+    {
+     "de": "die Quote / das Stipendium / die Gebühr",
+     "en": "quota / scholarship / fee"
+    },
+    {
+     "de": "vom Bildungserfolg abhängen",
+     "en": "to depend on educational success"
+    },
+    {
+     "de": "Bildung sollte nicht vom Geldbeutel der Eltern abhängen.",
+     "en": "Education should not depend on the parents' wallet."
+    },
+    {
+     "de": "Studien zeigen, dass die Herkunft eine große Rolle spielt.",
+     "en": "Studies show that background plays a major role."
+    },
+    {
+     "de": "je nachdem, woher jemand kommt",
+     "en": "depending on where someone comes from"
+    },
+    {
+     "de": "gezielte Förderung",
+     "en": "targeted support"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Die in vielen Ländern beobachtete Ungleichheit beginnt schon in der Grundschule.",
+     "en": "The inequality observed in many countries begins as early as primary school."
+    },
+    {
+     "de": "Was mich an der Debatte stört, ist der Mangel an konkreten Lösungen.",
+     "en": "What bothers me about the debate is the lack of concrete solutions."
+    },
+    {
+     "de": "Frühe Sprachförderung ist eine der wirksamsten Maßnahmen.",
+     "en": "Early language support is one of the most effective measures."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Das ist etwas, ___ ich nicht verstehe.'",
+     "options": [
+      "das",
+      "was",
+      "dem"
+     ],
+     "answer": 1,
+     "explain": "After indefinite 'etwas', the relative pronoun is 'was'."
+    },
+    {
+     "q": "Partizipialattribut: 'die ___ Zahl' (a number that has risen)",
+     "options": [
+      "steigende",
+      "gestiegene",
+      "zu steigende"
+     ],
+     "answer": 1,
+     "explain": "Partizip II 'gestiegene' = completed / resulting state."
+    },
+    {
+     "q": "'der soziale Aufstieg' means ...",
+     "options": [
+      "social decline",
+      "social advancement",
+      "social media"
+     ],
+     "answer": 1,
+     "explain": "Aufstieg = rise / upward mobility."
+    }
+   ],
+   "speak": [
+    "Hat jeder Mensch die gleichen Bildungschancen?",
+    "Welche Erfahrungen machen Migranten in einem neuen Land?"
+   ],
+   "roleplay": "You are a journalist interviewing the learner about migrating to Germany for education: expectations, challenges, integration, equal opportunities."
+  },
+  {
+   "id": "b2_06",
+   "title": "Kultur, Identität und Gesellschaft",
+   "goal": "Talk about traditions, change, and belonging with nuance.",
+   "grammar": "Modalpartikeln for register and attitude: doch, ja, wohl, eben, halt, eigentlich, allerdings. Subjektive Bedeutung der Modalverben: 'Er müsste längst da sein', 'Sie dürfte recht haben', 'Das kann nicht stimmen'.",
+   "vocab": [
+    {
+     "de": "die Tradition / der Brauch / das Erbe",
+     "en": "tradition / custom / heritage"
+    },
+    {
+     "de": "die Identität / die Zugehörigkeit / die Vielfalt",
+     "en": "identity / belonging / diversity"
+    },
+    {
+     "de": "der Wandel / die Bewahrung / die Anpassung",
+     "en": "change / preservation / adaptation"
+    },
+    {
+     "de": "das Vorurteil / das Klischee / die Toleranz",
+     "en": "prejudice / cliché / tolerance"
+    },
+    {
+     "de": "sich abgrenzen / sich zugehörig fühlen",
+     "en": "to distance oneself / to feel a sense of belonging"
+    },
+    {
+     "de": "prägen / verkörpern / hinterfragen",
+     "en": "to shape / to embody / to question"
+    },
+    {
+     "de": "der gesellschaftliche Zusammenhalt",
+     "en": "social cohesion"
+    },
+    {
+     "de": "im Wandel begriffen sein",
+     "en": "to be in a state of change"
+    },
+    {
+     "de": "Das ist doch längst überholt.",
+     "en": "That is long outdated, isn't it."
+    },
+    {
+     "de": "Traditionen geben vielen Menschen Halt.",
+     "en": "Traditions give many people stability."
+    },
+    {
+     "de": "Identität ist nichts Festes, sondern etwas, das sich entwickelt.",
+     "en": "Identity is nothing fixed, but something that develops."
+    },
+    {
+     "de": "Er dürfte inzwischen angekommen sein.",
+     "en": "He should have arrived by now (assumption)."
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Man sollte Traditionen pflegen, ohne den Wandel zu blockieren.",
+     "en": "One should cultivate traditions without blocking change."
+    },
+    {
+     "de": "Vorurteile entstehen oft dort, wo persönlicher Kontakt fehlt.",
+     "en": "Prejudices often arise where personal contact is missing."
+    },
+    {
+     "de": "Das kann eigentlich gar nicht stimmen.",
+     "en": "That actually can't be right at all."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Er müsste längst zu Hause sein.' expresses ...",
+     "options": [
+      "an obligation",
+      "an assumption / probability",
+      "a permission"
+     ],
+     "answer": 1,
+     "explain": "Subjective use of 'müssen' = strong assumption."
+    },
+    {
+     "q": "Modalpartikel in 'Das ist doch klar!' signals ...",
+     "options": [
+      "a neutral statement",
+      "shared/obvious knowledge, mild insistence",
+      "a question"
+     ],
+     "answer": 1,
+     "explain": "'doch' appeals to something the listener should already accept."
+    },
+    {
+     "q": "'etwas hinterfragen' means ...",
+     "options": [
+      "to ask behind someone's back",
+      "to critically question something",
+      "to answer fully"
+     ],
+     "answer": 1,
+     "explain": "hinterfragen = to examine critically."
+    }
+   ],
+   "speak": [
+    "Was bedeutet Heimat für Sie?",
+    "Wie unterscheiden sich die Kulturen in Pakistan und Deutschland?"
+   ],
+   "roleplay": "You are a German who is curious about cultural identity. Discuss Heimat, traditions, stereotypes and living between two cultures; ask the learner to nuance their statements."
+  }
+ ],
+ "exam": {
+  "title": "B2 Prüfung – Exam-style practice",
+  "note": "Original practice questions in a typical B2 exam format (Lesen, Hören, Schreiben, Sprechen). Pass mark 60%.",
+  "passPercent": 60,
+  "sections": [
+   {
+    "name": "Lesen",
+    "instruction": "Lesen Sie die Texte und wählen Sie die richtige Antwort.",
+    "items": [
+     {
+      "kind": "mc",
+      "passage": "Aus einem Kommentar: 'Die Forderung nach einer Vier-Tage-Woche wird gern als Faulheit abgetan. Dabei zeigen Pilotprojekte, dass die Produktivität pro Stunde steigt, während Krankheitstage zurückgehen. Entscheidend ist jedoch die Branche: In der Pflege lässt sich Arbeitszeit nicht beliebig verdichten.'",
+      "prompt": "Welche Einschränkung nennt der Autor?",
+      "options": [
+       "Die Vier-Tage-Woche senkt überall die Produktivität.",
+       "In manchen Branchen wie der Pflege funktioniert das Modell nur begrenzt.",
+       "Krankheitstage nehmen generell zu."
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "mc",
+      "passage": "Sachtext: 'Sprachverlust in Migrantenfamilien verläuft oft in drei Generationen: Die erste spricht die Herkunftssprache, die zweite ist zweisprachig, die dritte versteht sie bestenfalls noch passiv. Gezielte Angebote können diesen Prozess verlangsamen, ihn aber selten aufhalten.'",
+      "prompt": "Was besagt der Text über gezielte Sprachangebote?",
+      "options": [
+       "Sie stoppen den Sprachverlust vollständig.",
+       "Sie können ihn verlangsamen, aber selten verhindern.",
+       "Sie beschleunigen den Sprachverlust."
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "mc",
+      "passage": "Rezension: 'Der Roman beginnt vielversprechend, verliert sich aber in der zweiten Hälfte in Nebenfiguren, deren Handlungsstränge nie zusammengeführt werden. Sprachlich ist das Buch dennoch ein Gewinn.'",
+      "prompt": "Wie fällt das Urteil insgesamt aus?",
+      "options": [
+       "durchweg negativ",
+       "gemischt: sprachlich stark, dramaturgisch schwach",
+       "durchweg positiv"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "mc",
+      "passage": "Studie: 'Wer regelmäßig ehrenamtlich tätig ist, berichtet im Schnitt von höherer Lebenszufriedenheit. Unklar bleibt die Wirkrichtung: Möglicherweise engagieren sich ohnehin zufriedenere Menschen häufiger.'",
+      "prompt": "Welches methodische Problem nennt die Studie?",
+      "options": [
+       "Die Stichprobe war zu klein.",
+       "Ursache und Wirkung sind nicht eindeutig.",
+       "Die Befragten haben gelogen."
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "mc",
+      "passage": "Leitartikel: 'Subventionen für Elektroautos kommen bislang vor allem Haushalten mit hohem Einkommen zugute. Sinnvoller wäre eine Förderung des öffentlichen Nahverkehrs, von der auch Menschen ohne eigenes Auto profitieren.'",
+      "prompt": "Was kritisiert der Autor an den bisherigen Subventionen?",
+      "options": [
+       "Sie sind zu niedrig.",
+       "Sie begünstigen einseitig Wohlhabende.",
+       "Sie gelten nur in Großstädten."
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "mc",
+      "passage": "Ratgeber: 'Wer eine Präsentation hält, sollte nicht mit einer Entschuldigung beginnen (\"Ich hatte leider wenig Zeit\"). Das lenkt die Aufmerksamkeit sofort auf mögliche Schwächen, bevor der Inhalt überhaupt zur Geltung kommt.'",
+      "prompt": "Warum soll man nicht mit einer Entschuldigung beginnen?",
+      "options": [
+       "Sie ist unhöflich.",
+       "Sie lenkt den Fokus vorab auf Schwächen.",
+       "Sie dauert zu lange."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "name": "Hören",
+    "instruction": "Tippen Sie auf ▶, hören Sie (zweimal möglich) und wählen Sie die richtige Antwort.",
+    "items": [
+     {
+      "kind": "listen",
+      "audioText": "In unserem Interview sagt die Stadtplanerin: Autofreie Innenstädte scheitern selten am Konzept, sondern an der Kommunikation. Wenn Anwohner und Händler früh einbezogen werden, sinkt der Widerstand deutlich. Wird die Maßnahme dagegen von oben verordnet, kippt die Stimmung schnell.",
+      "prompt": "Woran scheitern autofreie Innenstädte laut der Expertin meistens?",
+      "options": [
+       "am Konzept selbst",
+       "an mangelnder Einbindung der Betroffenen",
+       "an zu hohen Kosten"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "listen",
+      "audioText": "Der Wirtschaftsjournalist erklärt: Ein schwacher Euro ist nicht per se schlecht. Exporteure profitieren, weil ihre Waren im Ausland günstiger werden. Verbraucher dagegen zahlen mehr für importierte Produkte, vor allem für Energie. Unterm Strich hängt die Bewertung davon ab, ob ein Land eher exportiert oder importiert.",
+      "prompt": "Wovon hängt die Bewertung eines schwachen Euro ab?",
+      "options": [
+       "von der Jahreszeit",
+       "vom Verhältnis von Export und Import eines Landes",
+       "allein von den Energiepreisen"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "listen",
+      "audioText": "In der Diskussion sagt die Lehrerin: Noten sind ein grobes Instrument. Sie sagen wenig darüber aus, wie ein Kind gelernt hat oder wo es steht. Trotzdem würde ich sie nicht komplett abschaffen, sondern durch ausführliche Rückmeldungen ergänzen.",
+      "prompt": "Welche Position vertritt die Lehrerin?",
+      "options": [
+       "Noten komplett abschaffen",
+       "Noten beibehalten, aber durch Feedback ergänzen",
+       "mehr Prüfungen einführen"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "listen",
+      "audioText": "Der Ernährungsforscher warnt: Der Begriff \"natürlich\" auf Verpackungen ist rechtlich kaum geschützt. Er weckt Vertrauen, sagt aber über den tatsächlichen Nährwert oft nichts aus. Wer sich orientieren will, sollte auf die Zutatenliste schauen, nicht auf die Werbung vorne.",
+      "prompt": "Was empfiehlt der Forscher?",
+      "options": [
+       "auf das Wort \"natürlich\" zu achten",
+       "die Zutatenliste zu lesen statt der Werbung",
+       "nur Bio-Produkte zu kaufen"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "listen",
+      "audioText": "Die Personalberaterin sagt: Der häufigste Fehler im Vorstellungsgespräch ist nicht fehlendes Fachwissen, sondern dass Bewerber auf die Frage nach Schwächen ausweichen. Ein ehrliches Beispiel mit einer Lernkonsequenz wirkt weit überzeugender als die Floskel \"Ich bin zu perfektionistisch\".",
+      "prompt": "Was ist laut der Beraterin der häufigste Fehler?",
+      "options": [
+       "zu wenig Fachwissen",
+       "ausweichende Antworten auf die Schwächen-Frage",
+       "zu spät zum Gespräch kommen"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "name": "Schreiben",
+    "instruction": "Schreiben Sie einen zusammenhängenden Text von mindestens 150 Wörtern.",
+    "items": [
+     {
+      "kind": "write",
+      "prompt": "In einer Online-Zeitung lesen Sie den Kommentar: 'Ehrenamtliche Arbeit sollte verpflichtend sein – ein soziales Pflichtjahr für alle jungen Menschen.' Schreiben Sie einen Forumsbeitrag: Geben Sie die Position wieder, nennen Sie Argumente dafür und dagegen und begründen Sie Ihre eigene Meinung.",
+      "minWords": 150,
+      "sample": "Der Kommentar fordert ein verpflichtendes soziales Jahr für alle jungen Menschen. Die Idee hat durchaus Vorzüge: Ein Pflichtjahr könnte den gesellschaftlichen Zusammenhalt stärken, weil Menschen unterschiedlicher Herkunft zusammenarbeiten. Zudem würden soziale Einrichtungen, die chronisch unterbesetzt sind, spürbar entlastet. Auch für die Jugendlichen selbst kann die Erfahrung wertvoll sein, etwa zur beruflichen Orientierung. Dennoch überzeugt mich der Zwang nicht. Erstens ist erzwungenes Engagement selten motiviert; die Qualität der Arbeit dürfte darunter leiden. Zweitens greift eine allgemeine Pflicht stark in die Lebensplanung ein – gerade bei jungen Menschen, die ohnehin unter Zeitdruck stehen. Drittens stellt sich die rechtliche Frage, ob ein solcher Zwang mit der Berufsfreiheit vereinbar ist. Sinnvoller erscheint mir ein freiwilliges Modell mit klaren Anreizen: eine faire Vergütung, Anrechnung auf Studium oder Ausbildung und gute Betreuung. So ließe sich das gesellschaftliche Ziel erreichen, ohne die individuelle Freiheit unnötig einzuschränken."
+     }
+    ]
+   },
+   {
+    "name": "Sprechen",
+    "instruction": "Sprechen Sie zusammenhängend und frei.",
+    "items": [
+     {
+      "kind": "speak",
+      "prompt": "Vortrag (ca. 3 Minuten): 'Sollte man in der Schule mehr praktische Fächer unterrichten (Finanzen, Ernährung, Digitales)?' Führen Sie in das Thema ein, stellen Sie zwei Positionen dar, bewerten Sie und schließen Sie mit einem Fazit.",
+      "hint": "Redemittel: 'Ich möchte heute über ... sprechen', 'Für diese Position spricht ...', 'Dagegen lässt sich einwenden ...', 'Zusammenfassend ...'"
+     },
+     {
+      "kind": "speak",
+      "prompt": "Diskussion: Ihr Partner ist gegen ein generelles Tempolimit auf Autobahnen. Vertreten Sie die Gegenposition, gehen Sie auf seine Argumente ein und versuchen Sie, ihn zu überzeugen.",
+      "hint": "Auf Argumente eingehen: 'Da haben Sie recht, allerdings ...', 'Das mag stimmen, dennoch ...', 'Ich verstehe Ihren Punkt, trotzdem ...'"
+     }
+    ]
+   }
+  ]
+ },
+ "mockExams": [
+  {
+   "title": "B2 Exam Simulation 1 – Short form",
+   "note": "Simulation of a standard B2 German exam (modular) — Lesen, Hören, Schreiben (2 Teile), Sprechen (2 Teile), real order and time. Short version: every Teil, fewer questions. Each module is scored out of 100; you need 60 in EVERY module.",
+   "passPercent": 60,
+   "moduleMinutes": {
+    "Lesen": 65,
+    "Hören": 40,
+    "Schreiben": 75,
+    "Sprechen": 15
+   },
+   "scoring": "modules",
+   "sections": [
+    {
+     "name": "Lesen – Teil 1",
+     "module": "Lesen",
+     "instruction": "Read the four forum posts about 'Künstliche Intelligenz im Alltag'. Which person says this? (a, b, c or d)",
+     "items": [
+      {
+       "kind": "mc",
+       "prompt": "Wer fordert zuerst Regeln vom Staat?",
+       "options": [
+        "a",
+        "b",
+        "c",
+        "d"
+       ],
+       "answer": 1,
+       "passage": "a) Jonas: Ich nutze KI täglich im Job, um Code zu prüfen. Das spart Zeit, ersetzt aber keine Erfahrung. Wer nicht versteht, was die Maschine vorschlägt, macht Fehler.\nb) Petra: Mich beunruhigt, dass niemand genau weiß, was mit unseren Daten passiert. Bevor ich solche Programme verwende, möchte ich klare Gesetze sehen.\nc) Malik: Für Menschen, die eine neue Sprache lernen, ist KI ein Segen – man kann jederzeit üben, ohne sich zu schämen.\nd) Ute: Ich unterrichte an einer Schule und merke, dass viele Hausaufgaben inzwischen von Programmen geschrieben werden. Wir müssen die Art, wie wir prüfen, grundlegend ändern."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Wer sieht Vorteile beim Sprachenlernen?",
+       "options": [
+        "a",
+        "b",
+        "c",
+        "d"
+       ],
+       "answer": 2,
+       "passage": "a) Jonas: Ich nutze KI täglich im Job, um Code zu prüfen. Das spart Zeit, ersetzt aber keine Erfahrung. Wer nicht versteht, was die Maschine vorschlägt, macht Fehler.\nb) Petra: Mich beunruhigt, dass niemand genau weiß, was mit unseren Daten passiert. Bevor ich solche Programme verwende, möchte ich klare Gesetze sehen.\nc) Malik: Für Menschen, die eine neue Sprache lernen, ist KI ein Segen – man kann jederzeit üben, ohne sich zu schämen.\nd) Ute: Ich unterrichte an einer Schule und merke, dass viele Hausaufgaben inzwischen von Programmen geschrieben werden. Wir müssen die Art, wie wir prüfen, grundlegend ändern."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Wer meint, dass Fachwissen weiterhin nötig ist?",
+       "options": [
+        "a",
+        "b",
+        "c",
+        "d"
+       ],
+       "answer": 0,
+       "passage": "a) Jonas: Ich nutze KI täglich im Job, um Code zu prüfen. Das spart Zeit, ersetzt aber keine Erfahrung. Wer nicht versteht, was die Maschine vorschlägt, macht Fehler.\nb) Petra: Mich beunruhigt, dass niemand genau weiß, was mit unseren Daten passiert. Bevor ich solche Programme verwende, möchte ich klare Gesetze sehen.\nc) Malik: Für Menschen, die eine neue Sprache lernen, ist KI ein Segen – man kann jederzeit üben, ohne sich zu schämen.\nd) Ute: Ich unterrichte an einer Schule und merke, dass viele Hausaufgaben inzwischen von Programmen geschrieben werden. Wir müssen die Art, wie wir prüfen, grundlegend ändern."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Wer möchte Prüfungen anders gestalten?",
+       "options": [
+        "a",
+        "b",
+        "c",
+        "d"
+       ],
+       "answer": 3,
+       "passage": "a) Jonas: Ich nutze KI täglich im Job, um Code zu prüfen. Das spart Zeit, ersetzt aber keine Erfahrung. Wer nicht versteht, was die Maschine vorschlägt, macht Fehler.\nb) Petra: Mich beunruhigt, dass niemand genau weiß, was mit unseren Daten passiert. Bevor ich solche Programme verwende, möchte ich klare Gesetze sehen.\nc) Malik: Für Menschen, die eine neue Sprache lernen, ist KI ein Segen – man kann jederzeit üben, ohne sich zu schämen.\nd) Ute: Ich unterrichte an einer Schule und merke, dass viele Hausaufgaben inzwischen von Programmen geschrieben werden. Wir müssen die Art, wie wir prüfen, grundlegend ändern."
+      }
+     ]
+    },
+    {
+     "name": "Lesen – Teil 2",
+     "module": "Lesen",
+     "instruction": "Read the article. Choose a, b or c.",
+     "items": [
+      {
+       "kind": "mc",
+       "prompt": "Das neue Gesetz soll …",
+       "options": [
+        "a) die Einreise für Fachkräfte vereinfachen.",
+        "b) weniger Ausländer ins Land lassen.",
+        "c) nur für die Pflege gelten."
+       ],
+       "answer": 0,
+       "passage": "Fachkräfte gesucht: Deutschland wirbt um internationale Talente\nIn vielen Branchen fehlen in Deutschland qualifizierte Arbeitskräfte, besonders in der Pflege, im Handwerk und in der IT. Um gegenzusteuern, hat die Bundesregierung das Einwanderungsrecht reformiert. Seither können Fachkräfte aus Drittstaaten leichter einreisen, sofern sie eine anerkannte Qualifikation oder ein konkretes Jobangebot nachweisen. Kritiker bemängeln allerdings, dass die Anerkennung ausländischer Abschlüsse nach wie vor zu lange dauert. Zudem stellt die Sprache für viele eine Hürde dar: Zwar wird in internationalen Teams oft Englisch gesprochen, doch im Alltag – bei Behörden, beim Arzt oder bei der Wohnungssuche – sind Deutschkenntnisse unverzichtbar. Unternehmen, die erfolgreich ausländische Mitarbeiter gewinnen, bieten deshalb häufig Sprachkurse und Unterstützung bei Behördengängen an."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Kritiker sagen, dass …",
+       "options": [
+        "a) zu viele Fachkräfte kommen.",
+        "b) die Anerkennung von Abschlüssen zu lange dauert.",
+        "c) Englisch ausreicht."
+       ],
+       "answer": 1,
+       "passage": "Fachkräfte gesucht: Deutschland wirbt um internationale Talente\nIn vielen Branchen fehlen in Deutschland qualifizierte Arbeitskräfte, besonders in der Pflege, im Handwerk und in der IT. Um gegenzusteuern, hat die Bundesregierung das Einwanderungsrecht reformiert. Seither können Fachkräfte aus Drittstaaten leichter einreisen, sofern sie eine anerkannte Qualifikation oder ein konkretes Jobangebot nachweisen. Kritiker bemängeln allerdings, dass die Anerkennung ausländischer Abschlüsse nach wie vor zu lange dauert. Zudem stellt die Sprache für viele eine Hürde dar: Zwar wird in internationalen Teams oft Englisch gesprochen, doch im Alltag – bei Behörden, beim Arzt oder bei der Wohnungssuche – sind Deutschkenntnisse unverzichtbar. Unternehmen, die erfolgreich ausländische Mitarbeiter gewinnen, bieten deshalb häufig Sprachkurse und Unterstützung bei Behördengängen an."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Deutschkenntnisse sind laut Text …",
+       "options": [
+        "a) nur bei der Arbeit wichtig.",
+        "b) im Alltag unverzichtbar.",
+        "c) nicht mehr nötig."
+       ],
+       "answer": 1,
+       "passage": "Fachkräfte gesucht: Deutschland wirbt um internationale Talente\nIn vielen Branchen fehlen in Deutschland qualifizierte Arbeitskräfte, besonders in der Pflege, im Handwerk und in der IT. Um gegenzusteuern, hat die Bundesregierung das Einwanderungsrecht reformiert. Seither können Fachkräfte aus Drittstaaten leichter einreisen, sofern sie eine anerkannte Qualifikation oder ein konkretes Jobangebot nachweisen. Kritiker bemängeln allerdings, dass die Anerkennung ausländischer Abschlüsse nach wie vor zu lange dauert. Zudem stellt die Sprache für viele eine Hürde dar: Zwar wird in internationalen Teams oft Englisch gesprochen, doch im Alltag – bei Behörden, beim Arzt oder bei der Wohnungssuche – sind Deutschkenntnisse unverzichtbar. Unternehmen, die erfolgreich ausländische Mitarbeiter gewinnen, bieten deshalb häufig Sprachkurse und Unterstützung bei Behördengängen an."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Erfolgreiche Unternehmen …",
+       "options": [
+        "a) zahlen höhere Gehälter.",
+        "b) bieten Sprachkurse und Unterstützung an.",
+        "c) stellen nur Englischsprechende ein."
+       ],
+       "answer": 1,
+       "passage": "Fachkräfte gesucht: Deutschland wirbt um internationale Talente\nIn vielen Branchen fehlen in Deutschland qualifizierte Arbeitskräfte, besonders in der Pflege, im Handwerk und in der IT. Um gegenzusteuern, hat die Bundesregierung das Einwanderungsrecht reformiert. Seither können Fachkräfte aus Drittstaaten leichter einreisen, sofern sie eine anerkannte Qualifikation oder ein konkretes Jobangebot nachweisen. Kritiker bemängeln allerdings, dass die Anerkennung ausländischer Abschlüsse nach wie vor zu lange dauert. Zudem stellt die Sprache für viele eine Hürde dar: Zwar wird in internationalen Teams oft Englisch gesprochen, doch im Alltag – bei Behörden, beim Arzt oder bei der Wohnungssuche – sind Deutschkenntnisse unverzichtbar. Unternehmen, die erfolgreich ausländische Mitarbeiter gewinnen, bieten deshalb häufig Sprachkurse und Unterstützung bei Behördengängen an."
+      }
+     ]
+    },
+    {
+     "name": "Lesen – Teil 3",
+     "module": "Lesen",
+     "instruction": "A text with gaps. Choose the sentence that fits each gap.",
+     "items": [
+      {
+       "kind": "mc",
+       "prompt": "Lücke 1",
+       "options": [
+        "a) Zunächst sollte man sich über Partnerhochschulen informieren.",
+        "b) Außerdem kann man dort günstig essen.",
+        "c) Deshalb lohnt sich ein Wohnheimplatz."
+       ],
+       "answer": 0,
+       "passage": "Ein Auslandssemester planen\nWer im Ausland studieren möchte, sollte früh mit der Planung beginnen. (1) ___ Danach muss man sich um die Finanzierung kümmern. (2) ___ Auch die Wohnungssuche ist nicht zu unterschätzen. (3) ___"
+      },
+      {
+       "kind": "mc",
+       "prompt": "Lücke 2",
+       "options": [
+        "a) Am Ende des Semesters schreibt man Prüfungen.",
+        "b) Stipendien wie Erasmus können dabei eine große Hilfe sein.",
+        "c) Viele Studenten reisen gern."
+       ],
+       "answer": 1,
+       "passage": "Ein Auslandssemester planen\nWer im Ausland studieren möchte, sollte früh mit der Planung beginnen. (1) ___ Danach muss man sich um die Finanzierung kümmern. (2) ___ Auch die Wohnungssuche ist nicht zu unterschätzen. (3) ___"
+      },
+      {
+       "kind": "mc",
+       "prompt": "Lücke 3",
+       "options": [
+        "a) Die Kurse beginnen meistens im Oktober.",
+        "b) Das Klima ist oft angenehm.",
+        "c) In beliebten Unistädten sind Zimmer knapp und teuer."
+       ],
+       "answer": 2,
+       "passage": "Ein Auslandssemester planen\nWer im Ausland studieren möchte, sollte früh mit der Planung beginnen. (1) ___ Danach muss man sich um die Finanzierung kümmern. (2) ___ Auch die Wohnungssuche ist nicht zu unterschätzen. (3) ___"
+      }
+     ]
+    },
+    {
+     "name": "Lesen – Teil 4",
+     "module": "Lesen",
+     "instruction": "Read the readers' comments on 'Vier-Tage-Woche für alle?'. Is the writer in favour? Ja or Nein?",
+     "items": [
+      {
+       "kind": "mc",
+       "prompt": "Ist Martin dafür?",
+       "options": [
+        "Ja",
+        "Nein"
+       ],
+       "answer": 0,
+       "passage": "Martin: Wer ausgeruht ist, arbeitet produktiver. In unserer Firma haben wir es getestet – die Ergebnisse waren sogar besser."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Ist Sabine dafür?",
+       "options": [
+        "Ja",
+        "Nein"
+       ],
+       "answer": 1,
+       "passage": "Sabine: Im Krankenhaus ist das unrealistisch. Schon jetzt fehlt Personal; mit weniger Arbeitstagen bricht das System zusammen."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Ist Kemal dafür?",
+       "options": [
+        "Ja",
+        "Nein"
+       ],
+       "answer": 1,
+       "passage": "Kemal: Als kleiner Handwerksbetrieb können wir uns das nicht leisten. Unsere Kunden erwarten, dass wir fünf Tage erreichbar sind."
+      }
+     ]
+    },
+    {
+     "name": "Lesen – Teil 5",
+     "module": "Lesen",
+     "instruction": "Read the rules for the student residence. Which heading fits each paragraph? Choose a, b or c.",
+     "items": [
+      {
+       "kind": "mc",
+       "prompt": "§1",
+       "options": [
+        "a) Zahlung",
+        "b) Besuch",
+        "c) Lärm"
+       ],
+       "answer": 0,
+       "passage": "Wohnheim 'Campus Nord' – Bestimmungen\n§1 Die Miete ist bis zum 3. Werktag des Monats zu überweisen.\n§2 Ab 22 Uhr ist in den Fluren und Gemeinschaftsräumen Ruhe zu halten.\n§3 Übernachtungsgäste sind bis zu drei Nächte pro Monat erlaubt und müssen angemeldet werden."
+      },
+      {
+       "kind": "mc",
+       "prompt": "§2",
+       "options": [
+        "a) Zahlung",
+        "b) Besuch",
+        "c) Lärm"
+       ],
+       "answer": 2,
+       "passage": "Wohnheim 'Campus Nord' – Bestimmungen\n§1 Die Miete ist bis zum 3. Werktag des Monats zu überweisen.\n§2 Ab 22 Uhr ist in den Fluren und Gemeinschaftsräumen Ruhe zu halten.\n§3 Übernachtungsgäste sind bis zu drei Nächte pro Monat erlaubt und müssen angemeldet werden."
+      },
+      {
+       "kind": "mc",
+       "prompt": "§3",
+       "options": [
+        "a) Zahlung",
+        "b) Besuch",
+        "c) Lärm"
+       ],
+       "answer": 1,
+       "passage": "Wohnheim 'Campus Nord' – Bestimmungen\n§1 Die Miete ist bis zum 3. Werktag des Monats zu überweisen.\n§2 Ab 22 Uhr ist in den Fluren und Gemeinschaftsräumen Ruhe zu halten.\n§3 Übernachtungsgäste sind bis zu drei Nächte pro Monat erlaubt und müssen angemeldet werden."
+      }
+     ]
+    },
+    {
+     "name": "Hören – Teil 1",
+     "module": "Hören",
+     "instruction": "Short texts. Answer the questions. You hear each text ONCE.",
+     "items": [
+      {
+       "kind": "listen",
+       "audioText": "Liebe Fahrgäste, aufgrund einer Signalstörung kommt es auf der Strecke zwischen Frankfurt und Mannheim derzeit zu Verspätungen von bis zu vierzig Minuten. Reisende nach Stuttgart können alternativ über Würzburg fahren. Ihre Fahrkarten behalten ihre Gültigkeit.",
+       "prompt": "Die Fahrkarten gelten auch für die Alternative.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "plays": 1
+      },
+      {
+       "kind": "listen",
+       "audioText": "Hallo Herr Hassan, hier ist Frau Brenner von der Personalabteilung. Ihre Unterlagen sind vollständig, vielen Dank. Wir würden Sie gern zu einem Online-Gespräch am kommenden Dienstag einladen. Bitte bestätigen Sie den Termin per E-Mail, damit wir Ihnen den Link schicken können.",
+       "prompt": "Was soll Herr Hassan tun?",
+       "options": [
+        "anrufen",
+        "den Termin per E-Mail bestätigen",
+        "Unterlagen nachreichen"
+       ],
+       "answer": 1,
+       "plays": 1
+      },
+      {
+       "kind": "listen",
+       "audioText": "In den Nachrichten: Die Stadt Freiburg plant, bis zum Jahr zweitausenddreißig klimaneutral zu werden. Dafür sollen unter anderem alle städtischen Gebäude mit Solaranlagen ausgestattet werden. Kritiker halten den Zeitplan für zu ehrgeizig.",
+       "prompt": "Kritiker finden den Plan …",
+       "options": [
+        "zu teuer",
+        "zeitlich zu ehrgeizig",
+        "nicht ehrgeizig genug"
+       ],
+       "answer": 1,
+       "plays": 1
+      }
+     ]
+    },
+    {
+     "name": "Hören – Teil 2",
+     "module": "Hören",
+     "instruction": "An interview. Choose a, b or c. You hear the text TWICE.",
+     "items": [
+      {
+       "kind": "listen",
+       "audioText": "Moderatorin: Frau Professor Lange, Sie forschen zu Mehrsprachigkeit. Ist es ein Nachteil, wenn Kinder mit mehreren Sprachen aufwachsen? Prof. Lange: Im Gegenteil. Lange glaubte man, dass mehrere Sprachen Kinder verwirren. Heute wissen wir, dass mehrsprachige Kinder oft flexibler denken. Moderatorin: Und Erwachsene – lernen die schlechter? Prof. Lange: Anders, nicht unbedingt schlechter. Erwachsene haben den Vorteil, dass sie Grammatik bewusst verstehen. Beim Akzent haben Kinder allerdings klar die Nase vorn. Moderatorin: Ihr Tipp für Lernende? Prof. Lange: Regelmäßig sprechen, auch mit Fehlern. Wer nur Vokabeln lernt, kommt nicht weit.",
+       "prompt": "Was weiß man heute über mehrsprachige Kinder?",
+       "options": [
+        "Sie sind oft verwirrt.",
+        "Sie denken oft flexibler.",
+        "Sie lernen langsamer."
+       ],
+       "answer": 1,
+       "plays": 2
+      },
+      {
+       "kind": "mc",
+       "prompt": "Welchen Vorteil haben Erwachsene?",
+       "options": [
+        "einen besseren Akzent",
+        "sie verstehen Grammatik bewusst",
+        "sie lernen schneller Vokabeln"
+       ],
+       "answer": 1
+      },
+      {
+       "kind": "mc",
+       "prompt": "Was empfiehlt Prof. Lange?",
+       "options": [
+        "nur Vokabeln lernen",
+        "regelmäßig sprechen, auch mit Fehlern",
+        "keine Fehler machen"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "name": "Hören – Teil 3",
+     "module": "Hören",
+     "instruction": "A radio discussion. Choose a, b or c. You hear the text ONCE.",
+     "items": [
+      {
+       "kind": "listen",
+       "audioText": "Moderator: Brauchen wir noch Bargeld? Herr Vogt vom Handelsverband, Frau Aydin von der Verbraucherzentrale. Herr Vogt: Für viele Geschäfte ist Kartenzahlung günstiger und sicherer; Bargeld muss gezählt und transportiert werden. Frau Aydin: Das mag sein, aber ältere Menschen und Menschen ohne Bankkonto dürfen nicht ausgeschlossen werden. Außerdem schützt Bargeld die Privatsphäre. Herr Vogt: Niemand will Bargeld abschaffen, aber die Entwicklung lässt sich nicht aufhalten.",
+       "prompt": "Warum bevorzugen Geschäfte laut Herrn Vogt Kartenzahlung?",
+       "options": [
+        "Sie ist günstiger und sicherer.",
+        "Kunden wollen es so.",
+        "Der Staat schreibt es vor."
+       ],
+       "answer": 0,
+       "plays": 1
+      },
+      {
+       "kind": "mc",
+       "prompt": "Was ist Frau Aydin wichtig?",
+       "options": [
+        "dass Bargeld abgeschafft wird",
+        "dass niemand ausgeschlossen wird",
+        "dass Banken mehr verdienen"
+       ],
+       "answer": 1
+      },
+      {
+       "kind": "mc",
+       "prompt": "Herr Vogt meint, dass …",
+       "options": [
+        "Bargeld verboten werden soll.",
+        "die Entwicklung weitergeht.",
+        "Karten unsicher sind."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "name": "Hören – Teil 4",
+     "module": "Hören",
+     "instruction": "A short lecture. Choose a, b or c. You hear the text TWICE.",
+     "items": [
+      {
+       "kind": "listen",
+       "audioText": "Sprecherin: In meinem Vortrag geht es um das duale Studium in Deutschland. Das Modell verbindet ein Hochschulstudium mit praktischer Arbeit in einem Unternehmen. Die Studierenden erhalten in der Regel eine monatliche Vergütung, und die Unternehmen übernehmen oft die Studiengebühren. Für die Firmen lohnt sich das, weil sie Fachkräfte frühzeitig an sich binden. Ein Nachteil ist die hohe Belastung: Semesterferien wie an der Universität gibt es kaum, stattdessen hat man normalen Urlaub wie Angestellte.",
+       "prompt": "Was verbindet das duale Studium?",
+       "options": [
+        "Studium und Praxis im Unternehmen",
+        "zwei Studienfächer",
+        "Schule und Ausbildung"
+       ],
+       "answer": 0,
+       "plays": 2
+      },
+      {
+       "kind": "mc",
+       "prompt": "Warum lohnt es sich für Unternehmen?",
+       "options": [
+        "Sie bekommen Geld vom Staat.",
+        "Sie binden Fachkräfte früh.",
+        "Die Studierenden arbeiten kostenlos."
+       ],
+       "answer": 1
+      },
+      {
+       "kind": "mc",
+       "prompt": "Was ist ein Nachteil?",
+       "options": [
+        "kaum Semesterferien",
+        "keine Bezahlung",
+        "keine Praxis"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "name": "Schreiben – Teil 1",
+     "module": "Schreiben",
+     "instruction": "Teil 1 – Forum post (about 150 words). Give your opinion, reasons, examples, and discuss the other side.",
+     "items": [
+      {
+       "kind": "write",
+       "prompt": "Im Forum einer Zeitung wird diskutiert: 'Sollte ein Studium in Deutschland für alle Studierenden kostenlos bleiben – auch für internationale Studierende?' Schreiben Sie einen Beitrag: Äußern Sie Ihre Meinung, nennen Sie Gründe und Beispiele, gehen Sie auf mögliche Gegenargumente ein und machen Sie einen Vorschlag.",
+       "minWords": 150,
+       "sample": "Meiner Ansicht nach sollte ein Studium in Deutschland grundsätzlich kostenlos bleiben, auch für internationale Studierende. Bildung ist eine Investition in die Zukunft: Viele ausländische Absolventen bleiben nach dem Studium im Land und arbeiten als dringend benötigte Fachkräfte, etwa in der IT oder im Ingenieurwesen. Dadurch zahlen sie später Steuern und geben der Gesellschaft mehr zurück, als ihr Studium gekostet hat. Zwar wird oft eingewendet, dass der Staat dafür viel Geld ausgibt und die Hochschulen überfüllt seien. Dieses Argument ist nachvollziehbar, dennoch wären Studiengebühren für viele talentierte junge Menschen aus ärmeren Ländern ein unüberwindbares Hindernis. Ich schlage daher vor, das Studium kostenlos zu lassen, aber Programme zu fördern, die internationale Absolventen beim Berufseinstieg in Deutschland unterstützen."
+      }
+     ]
+    },
+    {
+     "name": "Schreiben – Teil 2",
+     "module": "Schreiben",
+     "instruction": "Teil 2 – Formal message (about 100 words). Write about all points in a logical order.",
+     "items": [
+      {
+       "kind": "write",
+       "prompt": "Sie haben bei der Firma 'DataNord' ein Praktikum gemacht. Ihr Betreuer, Herr Albers, bittet Sie um eine Rückmeldung. Schreiben Sie eine E-Mail: Bedanken Sie sich. Beschreiben Sie, was Sie gelernt haben. Nennen Sie einen Verbesserungsvorschlag. Fragen Sie nach einer Möglichkeit für ein duales Studium in der Firma.",
+       "minWords": 100,
+       "sample": "Sehr geehrter Herr Albers, zunächst möchte ich mich herzlich für die Möglichkeit bedanken, mein Praktikum bei DataNord zu absolvieren. In den vergangenen drei Monaten habe ich viel über agile Softwareentwicklung und die Arbeit mit Datenbanken gelernt. Besonders wertvoll war für mich, dass ich eigenständig an einem Kundenprojekt mitarbeiten durfte. Als Verbesserungsvorschlag würde ich anregen, für neue Praktikanten in der ersten Woche eine strukturierte Einführung in die internen Tools anzubieten. Abschließend möchte ich fragen, ob DataNord im kommenden Jahr Plätze für ein duales Studium in der Informatik anbietet. Ich würde mich sehr freuen, weiterhin bei Ihnen zu lernen. Mit freundlichen Grüßen, Muhammad Hassan"
+      }
+     ]
+    },
+    {
+     "name": "Sprechen – Teil 1",
+     "module": "Sprechen",
+     "instruction": "Teil 1 – Presentation (about 4 min): introduce the topic, describe options, discuss pros and cons, give your opinion. Then answer a question.",
+     "items": [
+      {
+       "kind": "speak",
+       "prompt": "Thema: 'Wie sollte man eine Fremdsprache lernen – im Kurs, online oder im Ausland?' Beschreiben Sie verschiedene Möglichkeiten, nennen Sie Vor- und Nachteile und begründen Sie Ihre eigene Meinung.",
+       "hint": "In meinem Vortrag geht es um die Frage, wie man eine Fremdsprache am besten lernt. Grundsätzlich gibt es drei Möglichkeiten ... Ein großer Vorteil von Kursen ist ..., allerdings ... Online-Lernen ermöglicht ..., hat jedoch den Nachteil, dass ... Ich persönlich bin der Meinung, dass ... Zusammenfassend lässt sich sagen ..."
+      }
+     ]
+    },
+    {
+     "name": "Sprechen – Teil 2",
+     "module": "Sprechen",
+     "instruction": "Teil 2 – Discussion (about 5 min): exchange arguments, react to the other opinion, try to reach a conclusion.",
+     "items": [
+      {
+       "kind": "speak",
+       "prompt": "Diskutieren Sie: 'Sollte das Auto aus den Innenstädten verbannt werden?' Nennen Sie Argumente, reagieren Sie auf Gegenargumente (z. B. Geschäfte verlieren Kunden, ältere Menschen) und versuchen Sie, einen Kompromiss zu finden.",
+       "hint": "Ich bin klar dafür, weil ... Da muss ich widersprechen: ... Das sehe ich teilweise anders ... Ein Kompromiss könnte sein, dass ..."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "examGuide": "Standard B2 German exam (modular) — Lesen 65 min, Hören 40 min, Schreiben 75 min (forum post ~150 words + formal message ~100 words), Sprechen 15 min (4-minute presentation + 5-minute discussion). You need 60% in each module; modules can be taken separately.\nTips: use connectors (zwar … aber, einerseits … andererseits, dennoch); in the discussion react to the partner's arguments and try to find a compromise."
+}

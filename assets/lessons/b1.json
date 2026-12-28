@@ -1,0 +1,1638 @@
+{
+ "code": "B1",
+ "title": "B1 – Mittelstufe",
+ "cefr": "Threshold",
+ "summary": "Understand the main points on familiar matters, deal with most situations while travelling, describe experiences, hopes and plans, and give short reasons and explanations.",
+ "canDo": [
+  "Narrate and describe in past tenses (Perfekt & Präteritum)",
+  "Express opinions, agreement and disagreement with reasons",
+  "Write formal and informal letters and emails",
+  "Understand radio/podcast-style talks and longer articles"
+ ],
+ "lessons": [
+  {
+   "id": "b1_01",
+   "title": "Präteritum und Erzählen",
+   "goal": "Narrate past events in written German using the Präteritum.",
+   "grammar": "Präteritum is used in written narration and with common verbs in speech (war, hatte, gab, konnte, wollte, musste). Weak: -te (machte, lernte). Strong: vowel change (ging, kam, fuhr, sah, sprach). Time connectors: als (single past event), wenn (repeated), während, nachdem, bevor.",
+   "vocab": [
+    {
+     "de": "war / hatte / wurde",
+     "en": "was / had / became"
+    },
+    {
+     "de": "ging / kam / fuhr / sah",
+     "en": "went / came / drove / saw"
+    },
+    {
+     "de": "konnte / wollte / musste / durfte",
+     "en": "could / wanted / had to / was allowed"
+    },
+    {
+     "de": "als / während / nachdem / bevor",
+     "en": "when / while / after / before"
+    },
+    {
+     "de": "plötzlich / schließlich / damals",
+     "en": "suddenly / finally / back then"
+    },
+    {
+     "de": "die Erinnerung / das Erlebnis",
+     "en": "memory / experience"
+    },
+    {
+     "de": "sich erinnern an (+ Akk.)",
+     "en": "to remember"
+    },
+    {
+     "de": "erzählen / berichten",
+     "en": "to tell / to report"
+    },
+    {
+     "de": "zuerst / dann / danach / am Ende",
+     "en": "first / then / afterwards / in the end"
+    },
+    {
+     "de": "Es war einmal ...",
+     "en": "Once upon a time ..."
+    },
+    {
+     "de": "Als ich klein war, ...",
+     "en": "When I was little, ..."
+    },
+    {
+     "de": "Nachdem ich gegessen hatte, ...",
+     "en": "After I had eaten, ..."
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Als ich in Berlin ankam, regnete es und ich hatte keinen Schirm.",
+     "en": "When I arrived in Berlin, it was raining and I had no umbrella."
+    },
+    {
+     "de": "Früher spielte ich jeden Tag Fußball, heute habe ich keine Zeit mehr.",
+     "en": "I used to play football every day; now I have no time anymore."
+    },
+    {
+     "de": "Nachdem wir gegessen hatten, gingen wir spazieren.",
+     "en": "After we had eaten, we went for a walk."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Präteritum of 'gehen' (ich)?",
+     "options": [
+      "gehte",
+      "ging",
+      "gang"
+     ],
+     "answer": 1,
+     "explain": "Strong verb: gehen → ging."
+    },
+    {
+     "q": "'___ ich ein Kind war, wohnten wir in Bonn.'",
+     "options": [
+      "Wenn",
+      "Als",
+      "Wann"
+     ],
+     "answer": 1,
+     "explain": "'als' for a single completed situation in the past."
+    },
+    {
+     "q": "'Nachdem er ___, ging er ins Bett.' (Plusquamperfekt)",
+     "options": [
+      "gegessen hatte",
+      "isst",
+      "essen"
+     ],
+     "answer": 0,
+     "explain": "'nachdem' + Plusquamperfekt in the sub-clause, Präteritum in the main clause."
+    }
+   ],
+   "speak": [
+    "Erzählen Sie von einem besonderen Erlebnis aus Ihrer Kindheit.",
+    "Was haben Sie letztes Jahr Neues gelernt?",
+    "Erzählen Sie eine lustige Geschichte aus Ihrem Leben."
+   ],
+   "roleplay": "You are a German friend at dinner. Ask the learner to tell you stories from their past (childhood, school, a trip). React naturally and ask follow-up questions; encourage Präteritum/Perfekt."
+  },
+  {
+   "id": "b1_02",
+   "title": "Meinung äußern und diskutieren",
+   "goal": "State opinions, agree, disagree and give reasons in a discussion.",
+   "grammar": "Connectors: deshalb/deswegen/daher (main clause + verb pos.2), weil/da (sub-clause), obwohl (concession), trotzdem (main clause). 'einerseits ... andererseits'. Verb-first for emphasis: 'Zwar ..., aber ...'",
+   "vocab": [
+    {
+     "de": "meiner Meinung nach",
+     "en": "in my opinion"
+    },
+    {
+     "de": "ich bin der Ansicht, dass ...",
+     "en": "I take the view that ..."
+    },
+    {
+     "de": "das stimmt / das stimmt nicht",
+     "en": "that's true / that's not true"
+    },
+    {
+     "de": "da bin ich anderer Meinung",
+     "en": "I disagree there"
+    },
+    {
+     "de": "einerseits ... andererseits",
+     "en": "on the one hand ... on the other hand"
+    },
+    {
+     "de": "der Vorteil / der Nachteil",
+     "en": "advantage / disadvantage"
+    },
+    {
+     "de": "das Argument / das Beispiel",
+     "en": "argument / example"
+    },
+    {
+     "de": "zustimmen / widersprechen",
+     "en": "to agree / to contradict"
+    },
+    {
+     "de": "obwohl / trotzdem",
+     "en": "although / nevertheless"
+    },
+    {
+     "de": "Ich sehe das so: ...",
+     "en": "The way I see it: ..."
+    },
+    {
+     "de": "Das kann man so sehen, aber ...",
+     "en": "You could see it that way, but ..."
+    },
+    {
+     "de": "im Großen und Ganzen",
+     "en": "on the whole"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Meiner Meinung nach sollten Kinder weniger Zeit am Handy verbringen.",
+     "en": "In my opinion, children should spend less time on their phones."
+    },
+    {
+     "de": "Da bin ich anderer Meinung, denn Handys können auch beim Lernen helfen.",
+     "en": "I disagree there, because phones can also help with learning."
+    },
+    {
+     "de": "Obwohl es teuer ist, finde ich die Idee gut.",
+     "en": "Although it is expensive, I think the idea is good."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Es regnet, ___ bleiben wir zu Hause.'",
+     "options": [
+      "weil",
+      "deshalb",
+      "obwohl"
+     ],
+     "answer": 1,
+     "explain": "'deshalb' introduces a consequence in a main clause (verb in position 2)."
+    },
+    {
+     "q": "'___ es teuer ist, kaufe ich es.'",
+     "options": [
+      "Obwohl",
+      "Weil",
+      "Deshalb"
+     ],
+     "answer": 0,
+     "explain": "'obwohl' expresses concession."
+    },
+    {
+     "q": "Which phrase signals disagreement?",
+     "options": [
+      "Genau!",
+      "Da bin ich anderer Meinung.",
+      "Das stimmt."
+     ],
+     "answer": 1,
+     "explain": "It literally means 'I am of a different opinion there.'"
+    }
+   ],
+   "speak": [
+    "Sollte man in der Stadt ein Auto haben? Begründen Sie Ihre Meinung.",
+    "Ist Homeoffice besser als Arbeit im Büro?",
+    "Sollen Kinder ein eigenes Smartphone haben?"
+   ],
+   "roleplay": "You are a German discussion partner. Pick a topic (Homeoffice vs. Büro) and take the opposite opinion. The learner must give reasons, agree/disagree politely (Ich bin der Meinung ..., Da hast du recht, aber ...)."
+  },
+  {
+   "id": "b1_03",
+   "title": "Arbeitswelt und Bewerbung",
+   "goal": "Understand job ads and write a simple application.",
+   "grammar": "Passiv (Vorgangspassiv): werden + Partizip II — 'Die Stelle wird ab Mai besetzt.' Konjunktiv II for polite requests: 'Ich würde mich freuen ...', 'Könnten Sie ...?' Nominalisation of verbs.",
+   "vocab": [
+    {
+     "de": "die Stellenanzeige / die Stelle",
+     "en": "job ad / position"
+    },
+    {
+     "de": "die Bewerbung / der Lebenslauf",
+     "en": "application / CV"
+    },
+    {
+     "de": "das Anschreiben / das Vorstellungsgespräch",
+     "en": "cover letter / job interview"
+    },
+    {
+     "de": "die Erfahrung / die Kenntnisse",
+     "en": "experience / knowledge, skills"
+    },
+    {
+     "de": "die Ausbildung / das Studium / das Praktikum",
+     "en": "vocational training / degree / internship"
+    },
+    {
+     "de": "die Bezahlung / die Arbeitszeiten",
+     "en": "pay / working hours"
+    },
+    {
+     "de": "sich bewerben um / bei",
+     "en": "to apply for / to (a company)"
+    },
+    {
+     "de": "einstellen / kündigen",
+     "en": "to hire / to give notice"
+    },
+    {
+     "de": "die Probezeit / der Arbeitgeber",
+     "en": "probation period / employer"
+    },
+    {
+     "de": "Ich interessiere mich für die Stelle als ...",
+     "en": "I am interested in the position as ..."
+    },
+    {
+     "de": "Über eine Einladung würde ich mich sehr freuen.",
+     "en": "I would be very pleased to receive an invitation."
+    },
+    {
+     "de": "Anbei sende ich Ihnen meine Unterlagen.",
+     "en": "Please find my documents attached."
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Hiermit bewerbe ich mich um die Stelle als Bürokauffrau in Ihrem Unternehmen.",
+     "en": "I hereby apply for the position of office clerk at your company."
+    },
+    {
+     "de": "Ich habe drei Jahre Berufserfahrung im Kundenservice.",
+     "en": "I have three years of professional experience in customer service."
+    },
+    {
+     "de": "Für Rückfragen stehe ich Ihnen gerne zur Verfügung.",
+     "en": "I am happy to answer any further questions."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Passive: 'Man baut hier ein Haus.' → 'Hier ___ ein Haus gebaut.'",
+     "options": [
+      "wird",
+      "ist",
+      "hat"
+     ],
+     "answer": 0,
+     "explain": "Vorgangspassiv = werden + Partizip II."
+    },
+    {
+     "q": "Polite: 'Ich ___ mich über eine Antwort freuen.'",
+     "options": [
+      "werde",
+      "würde",
+      "will"
+     ],
+     "answer": 1,
+     "explain": "Konjunktiv II 'würde' makes it polite/hypothetical."
+    },
+    {
+     "q": "'der Lebenslauf' is the ...",
+     "options": [
+      "cover letter",
+      "CV / résumé",
+      "reference"
+     ],
+     "answer": 1,
+     "explain": "Lebenslauf = curriculum vitae."
+    }
+   ],
+   "speak": [
+    "Stellen Sie sich in einem Vorstellungsgespräch vor.",
+    "Was sind Ihre Stärken und Schwächen?",
+    "Warum möchten Sie ein duales Studium machen?"
+   ],
+   "roleplay": "You are the HR manager of a German company (dual study place Informatik). Conduct a realistic B1 job interview: introduce the company, ask about strengths, weaknesses, motivation, experience, and questions for you."
+  },
+  {
+   "id": "b1_04",
+   "title": "Wünsche, Träume und Konjunktiv II",
+   "goal": "Talk about hypothetical situations, wishes and advice.",
+   "grammar": "Konjunktiv II: würde + infinitive; hätte, wäre, könnte, müsste, sollte. Irreal conditions: 'Wenn ich Zeit hätte, würde ich mehr reisen.' Wishes: 'Ich wünschte, ich könnte ...' / 'Wenn ich nur ... hätte!'",
+   "vocab": [
+    {
+     "de": "wäre / hätte / könnte / würde",
+     "en": "would be / would have / could / would"
+    },
+    {
+     "de": "an deiner Stelle",
+     "en": "in your place / if I were you"
+    },
+    {
+     "de": "der Wunsch / der Traum / das Ziel",
+     "en": "wish / dream / goal"
+    },
+    {
+     "de": "sich etwas wünschen",
+     "en": "to wish for something"
+    },
+    {
+     "de": "es sich leisten können",
+     "en": "to be able to afford it"
+    },
+    {
+     "de": "eigentlich / am liebsten",
+     "en": "actually / most of all"
+    },
+    {
+     "de": "vielleicht / möglicherweise",
+     "en": "perhaps / possibly"
+    },
+    {
+     "de": "Wenn ich reich wäre, ...",
+     "en": "If I were rich, ..."
+    },
+    {
+     "de": "Ich würde gern ..., aber ...",
+     "en": "I would like to ..., but ..."
+    },
+    {
+     "de": "Du solltest / Du könntest ...",
+     "en": "You should / You could ..."
+    },
+    {
+     "de": "An deiner Stelle würde ich ...",
+     "en": "If I were you, I would ..."
+    },
+    {
+     "de": "Hätte ich das gewusst!",
+     "en": "If only I had known that!"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Wenn ich mehr Zeit hätte, würde ich einen Sprachkurs in Wien machen.",
+     "en": "If I had more time, I would take a language course in Vienna."
+    },
+    {
+     "de": "An deiner Stelle würde ich mit dem Chef sprechen.",
+     "en": "If I were you, I would talk to the boss."
+    },
+    {
+     "de": "Am liebsten würde ich jetzt Urlaub machen.",
+     "en": "Most of all I would like to go on holiday now."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Wenn ich du ___, würde ich das nicht machen.'",
+     "options": [
+      "wäre",
+      "war",
+      "bin"
+     ],
+     "answer": 0,
+     "explain": "Konjunktiv II of 'sein' = wäre."
+    },
+    {
+     "q": "'Ich ___ gern ein Haus am Meer.' (would have)",
+     "options": [
+      "hätte",
+      "habe",
+      "hatte"
+     ],
+     "answer": 0,
+     "explain": "Konjunktiv II of 'haben' = hätte."
+    },
+    {
+     "q": "'An deiner Stelle' introduces ...",
+     "options": [
+      "a fact",
+      "advice",
+      "a complaint"
+     ],
+     "answer": 1,
+     "explain": "It means 'if I were you' → advice."
+    }
+   ],
+   "speak": [
+    "Was würden Sie machen, wenn Sie eine Million Euro hätten?",
+    "Wo würden Sie gern leben? Warum?",
+    "Was wäre Ihr Traumjob?"
+   ],
+   "roleplay": "You are a German friend playing 'Was wäre, wenn ...?'. Ask hypothetical questions; the learner answers with Konjunktiv II (würde, hätte, wäre, könnte)."
+  },
+  {
+   "id": "b1_05",
+   "title": "Medien und Digitalisierung",
+   "goal": "Discuss internet, social media and their pros and cons.",
+   "grammar": "Relative clauses (der/die/das + case): 'Das ist die App, die ich jeden Tag benutze.' 'der Mann, mit dem ich gesprochen habe.' Infinitive clauses with 'um ... zu', 'ohne ... zu', 'statt ... zu'.",
+   "vocab": [
+    {
+     "de": "das soziale Netzwerk / die Plattform",
+     "en": "social network / platform"
+    },
+    {
+     "de": "posten / teilen / liken / kommentieren",
+     "en": "to post / share / like / comment"
+    },
+    {
+     "de": "die Nachricht / die Meldung / die Schlagzeile",
+     "en": "message/news / report / headline"
+    },
+    {
+     "de": "die Quelle / die Falschmeldung",
+     "en": "source / fake news"
+    },
+    {
+     "de": "der Datenschutz / die Privatsphäre",
+     "en": "data protection / privacy"
+    },
+    {
+     "de": "süchtig sein nach / die Sucht",
+     "en": "to be addicted to / addiction"
+    },
+    {
+     "de": "sich informieren über",
+     "en": "to inform oneself about"
+    },
+    {
+     "de": "auf dem Laufenden bleiben",
+     "en": "to stay up to date"
+    },
+    {
+     "de": "der Bildschirm / die Bildschirmzeit",
+     "en": "screen / screen time"
+    },
+    {
+     "de": "Ich verbringe zu viel Zeit online.",
+     "en": "I spend too much time online."
+    },
+    {
+     "de": "Man sollte die Quelle immer prüfen.",
+     "en": "You should always check the source."
+    },
+    {
+     "de": "..., um besser informiert zu sein.",
+     "en": "..., in order to be better informed."
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Das ist ein Artikel, den ich gestern gelesen habe.",
+     "en": "That is an article that I read yesterday."
+    },
+    {
+     "de": "Ich nutze mein Handy, um mit meiner Familie in Kontakt zu bleiben.",
+     "en": "I use my phone to stay in touch with my family."
+    },
+    {
+     "de": "Viele Menschen glauben Nachrichten, ohne die Quelle zu prüfen.",
+     "en": "Many people believe news without checking the source."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Das ist die Frau, ___ Auto kaputt ist.' (whose)",
+     "options": [
+      "die",
+      "deren",
+      "der"
+     ],
+     "answer": 1,
+     "explain": "Possessive relative pronoun feminine = 'deren'."
+    },
+    {
+     "q": "'Ich lerne Deutsch, ___ in Deutschland zu arbeiten.'",
+     "options": [
+      "um",
+      "ohne",
+      "statt"
+     ],
+     "answer": 0,
+     "explain": "'um ... zu' = in order to."
+    },
+    {
+     "q": "'die Falschmeldung' is ...",
+     "options": [
+      "a headline",
+      "fake news",
+      "a source"
+     ],
+     "answer": 1,
+     "explain": "falsch + Meldung = false report / fake news."
+    }
+   ],
+   "speak": [
+    "Wie benutzen Sie soziale Medien?",
+    "Welche Vorteile und Nachteile hat das Internet?",
+    "Glauben Sie den Nachrichten im Internet?"
+   ],
+   "roleplay": "You are a journalist doing a short street interview about media use: phone time, social media, news, fake news, KI. Ask for opinions and examples."
+  },
+  {
+   "id": "b1_06",
+   "title": "Gefühle und Beziehungen",
+   "goal": "Describe feelings, relationships and solve small conflicts.",
+   "grammar": "Verbs with prepositions + da-/wo-compounds: 'sich freuen auf/über', 'sich ärgern über', 'sich streiten mit', 'sich verlassen auf'. 'Worüber ärgerst du dich?' – 'Ich ärgere mich darüber, dass ...'",
+   "vocab": [
+    {
+     "de": "sich freuen auf / über",
+     "en": "to look forward to / to be glad about"
+    },
+    {
+     "de": "sich ärgern über / sich aufregen über",
+     "en": "to be annoyed / to get worked up about"
+    },
+    {
+     "de": "sich verlieben in / verliebt sein",
+     "en": "to fall in love with / to be in love"
+    },
+    {
+     "de": "die Beziehung / die Freundschaft",
+     "en": "relationship / friendship"
+    },
+    {
+     "de": "sich streiten / sich vertragen",
+     "en": "to argue / to make up"
+    },
+    {
+     "de": "enttäuscht / eifersüchtig / stolz",
+     "en": "disappointed / jealous / proud"
+    },
+    {
+     "de": "Vertrauen / Respekt / Rücksicht",
+     "en": "trust / respect / consideration"
+    },
+    {
+     "de": "sich entschuldigen / verzeihen",
+     "en": "to apologise / to forgive"
+    },
+    {
+     "de": "ein Kompromiss / ein Missverständnis",
+     "en": "a compromise / a misunderstanding"
+    },
+    {
+     "de": "Ich fühle mich verletzt.",
+     "en": "I feel hurt."
+    },
+    {
+     "de": "Das tut mir wirklich leid.",
+     "en": "I'm really sorry about that."
+    },
+    {
+     "de": "Lass uns darüber reden.",
+     "en": "Let's talk about it."
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Ich freue mich sehr auf das Wochenende mit meinen Freunden.",
+     "en": "I'm really looking forward to the weekend with my friends."
+    },
+    {
+     "de": "Worüber habt ihr euch gestritten? – Über eine Kleinigkeit.",
+     "en": "What did you argue about? – About something small."
+    },
+    {
+     "de": "Ich verstehe deinen Ärger, aber lass uns einen Kompromiss finden.",
+     "en": "I understand your anger, but let's find a compromise."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "'Ich freue mich ___ die Ferien.' (looking forward)",
+     "options": [
+      "auf",
+      "über",
+      "für"
+     ],
+     "answer": 0,
+     "explain": "'sich freuen auf' = to look forward to (future)."
+    },
+    {
+     "q": "'___ ärgerst du dich?' – 'Über den Lärm.'",
+     "options": [
+      "Woüber",
+      "Worüber",
+      "Über was für"
+     ],
+     "answer": 1,
+     "explain": "wo + r + über = worüber (for things)."
+    },
+    {
+     "q": "'sich vertragen' means ...",
+     "options": [
+      "to argue",
+      "to make up / get along",
+      "to apologise"
+     ],
+     "answer": 1,
+     "explain": "sich vertragen = to get along / be reconciled."
+    }
+   ],
+   "speak": [
+    "Was ist Ihnen in einer Freundschaft wichtig?",
+    "Wie haben Sie Ihren besten Freund kennengelernt?",
+    "Wie lösen Sie Streit?"
+   ],
+   "roleplay": "You are a friend who had an argument with someone. Ask the learner for advice; talk about feelings and relationships."
+  },
+  {
+   "id": "b1_07",
+   "title": "Stadt, Land und Mobilität",
+   "goal": "Compare living in the city and the countryside; discuss transport.",
+   "grammar": "Comparative and superlative: schnell – schneller – am schnellsten / der schnellste. Irregular: gut/besser/am besten, viel/mehr/am meisten, gern/lieber/am liebsten. 'je ... desto ...': 'Je größer die Stadt, desto teurer die Miete.'",
+   "vocab": [
+    {
+     "de": "die Großstadt / das Dorf / der Vorort",
+     "en": "big city / village / suburb"
+    },
+    {
+     "de": "die Infrastruktur / die Anbindung",
+     "en": "infrastructure / transport links"
+    },
+    {
+     "de": "der Lärm / die Ruhe / die Luft",
+     "en": "noise / quiet / air"
+    },
+    {
+     "de": "die Lebensqualität / die Lebenshaltungskosten",
+     "en": "quality of life / cost of living"
+    },
+    {
+     "de": "das Fahrrad / das Carsharing / der Nahverkehr",
+     "en": "bicycle / car sharing / local transport"
+    },
+    {
+     "de": "der Stau / die Parkplatzsuche",
+     "en": "traffic jam / looking for parking"
+    },
+    {
+     "de": "umziehen / pendeln",
+     "en": "to move house / to commute"
+    },
+    {
+     "de": "der Mietpreis / bezahlbar",
+     "en": "rental price / affordable"
+    },
+    {
+     "de": "je ... desto ...",
+     "en": "the ... the ..."
+    },
+    {
+     "de": "Auf dem Land ist es ruhiger als in der Stadt.",
+     "en": "In the countryside it is quieter than in the city."
+    },
+    {
+     "de": "In der Stadt gibt es die meisten Jobs.",
+     "en": "In the city there are the most jobs."
+    },
+    {
+     "de": "Ich pendle jeden Tag eine Stunde zur Arbeit.",
+     "en": "I commute an hour to work every day."
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Die Mieten in der Großstadt sind viel höher als auf dem Land.",
+     "en": "Rents in the big city are much higher than in the countryside."
+    },
+    {
+     "de": "Je näher am Zentrum, desto weniger Platz bekommt man.",
+     "en": "The closer to the centre, the less space you get."
+    },
+    {
+     "de": "Am liebsten würde ich in einem kleinen Ort in der Nähe der Stadt wohnen.",
+     "en": "Most of all I would like to live in a small town near the city."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Superlative of 'gut'?",
+     "options": [
+      "am gutsten",
+      "am besten",
+      "am meisten"
+     ],
+     "answer": 1,
+     "explain": "gut – besser – am besten."
+    },
+    {
+     "q": "'Berlin ist ___ als mein Dorf.' (bigger)",
+     "options": [
+      "größer",
+      "am größten",
+      "groß"
+     ],
+     "answer": 0,
+     "explain": "Comparative + 'als'."
+    },
+    {
+     "q": "'pendeln' means ...",
+     "options": [
+      "to move house",
+      "to commute",
+      "to park"
+     ],
+     "answer": 1,
+     "explain": "pendeln = to travel regularly between home and work."
+    }
+   ],
+   "speak": [
+    "Leben Sie lieber in der Stadt oder auf dem Land?",
+    "Wie ist der Verkehr in Ihrer Stadt?",
+    "Wie sollte die Stadt der Zukunft aussehen?"
+   ],
+   "roleplay": "You are a city planner asking residents (the learner) about life in the city: traffic, public transport, housing, green spaces. Discuss improvements."
+  },
+  {
+   "id": "b1_08",
+   "title": "Feedback, Beschwerde und Bitte",
+   "goal": "Write a polite formal complaint or request and react to problems.",
+   "grammar": "Formal register: Konjunktiv II ('Ich hätte eine Bitte', 'Wäre es möglich, ...?'), Passiv, nominal style. Structure of a formal letter: Anrede, Anliegen, Begründung, Forderung/Bitte, Gruß.",
+   "vocab": [
+    {
+     "de": "die Beschwerde / die Reklamation",
+     "en": "complaint"
+    },
+    {
+     "de": "sich beschweren über / bei",
+     "en": "to complain about / to"
+    },
+    {
+     "de": "der Mangel / der Fehler / der Schaden",
+     "en": "defect / mistake / damage"
+    },
+    {
+     "de": "die Rückerstattung / der Ersatz",
+     "en": "refund / replacement"
+    },
+    {
+     "de": "die Frist / innerhalb von zwei Wochen",
+     "en": "deadline / within two weeks"
+    },
+    {
+     "de": "Sehr geehrte Damen und Herren,",
+     "en": "Dear Sir or Madam,"
+    },
+    {
+     "de": "leider muss ich Ihnen mitteilen, dass ...",
+     "en": "unfortunately I have to inform you that ..."
+    },
+    {
+     "de": "Ich bitte Sie, das Problem zu lösen.",
+     "en": "I ask you to solve the problem."
+    },
+    {
+     "de": "Ich erwarte eine Antwort bis ...",
+     "en": "I expect a reply by ..."
+    },
+    {
+     "de": "Wäre es möglich, ...?",
+     "en": "Would it be possible to ...?"
+    },
+    {
+     "de": "Mit freundlichen Grüßen",
+     "en": "Kind regards"
+    },
+    {
+     "de": "der Anhang / die Anlage",
+     "en": "the attachment / enclosure"
+    }
+   ],
+   "phrases": [
+    {
+     "de": "Sehr geehrte Damen und Herren, ich möchte mich über die verspätete Lieferung beschweren.",
+     "en": "Dear Sir or Madam, I would like to complain about the late delivery."
+    },
+    {
+     "de": "Das Gerät funktioniert seit dem ersten Tag nicht richtig.",
+     "en": "The device has not worked properly since day one."
+    },
+    {
+     "de": "Ich bitte Sie, mir den Betrag bis Ende des Monats zurückzuerstatten.",
+     "en": "I ask you to refund the amount to me by the end of the month."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Correct formal opening when you don't know the name:",
+     "options": [
+      "Hallo,",
+      "Sehr geehrte Damen und Herren,",
+      "Liebe Firma,"
+     ],
+     "answer": 1,
+     "explain": "Standard formal salutation without a name."
+    },
+    {
+     "q": "'Wäre es möglich, ...?' is ...",
+     "options": [
+      "rude",
+      "polite/formal",
+      "informal"
+     ],
+     "answer": 1,
+     "explain": "Konjunktiv II softens the request."
+    },
+    {
+     "q": "'die Rückerstattung' means ...",
+     "options": [
+      "a reminder",
+      "a refund",
+      "a discount"
+     ],
+     "answer": 1,
+     "explain": "zurück + erstatten → refund."
+    }
+   ],
+   "speak": [
+    "Beschweren Sie sich höflich über laute Nachbarn.",
+    "Geben Sie einem Kollegen freundliches Feedback.",
+    "Bitten Sie Ihren Chef um einen freien Tag."
+   ],
+   "roleplay": "You are a hotel receptionist. The learner complains about their room (noise, broken shower, no Wi-Fi). Respond politely, apologise, and offer solutions; the learner negotiates."
+  }
+ ],
+ "exam": {
+  "title": "B1 Prüfung – Exam-style practice",
+  "note": "Original practice questions in a typical B1 exam format (Lesen, Hören, Schreiben, Sprechen). Pass mark 60%.",
+  "passPercent": 60,
+  "sections": [
+   {
+    "name": "Lesen",
+    "instruction": "Lesen Sie die Texte und wählen Sie die richtige Antwort.",
+    "items": [
+     {
+      "kind": "mc",
+      "passage": "Aus einem Blog: 'Nach zwei Jahren in der Großstadt bin ich zurück aufs Land gezogen. Die Miete ist nur halb so hoch, ich habe einen Garten und die Luft ist besser. Was mir fehlt, ist das kulturelle Angebot – Konzerte oder Ausstellungen gibt es hier kaum. Trotzdem bereue ich den Umzug nicht.'",
+      "prompt": "Was vermisst die Person auf dem Land?",
+      "options": [
+       "einen Garten",
+       "günstige Mieten",
+       "kulturelle Angebote"
+      ],
+      "answer": 2
+     },
+     {
+      "kind": "mc",
+      "passage": "Kursinfo: 'Der Kurs \"Rhetorik im Beruf\" richtet sich an Berufstätige, die sicherer präsentieren möchten. Voraussetzung sind Deutschkenntnisse auf B1-Niveau. Der Kurs findet an vier Samstagen statt und kostet 180 Euro inklusive Material.'",
+      "prompt": "Für wen ist der Kurs gedacht?",
+      "options": [
+       "für Anfänger ohne Deutschkenntnisse",
+       "für Berufstätige, die besser präsentieren wollen",
+       "für Studierende im ersten Semester"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "mc",
+      "passage": "Leserbrief: 'Ich finde es richtig, dass die Stadt mehr Radwege baut. Allerdings sollten die Wege breit genug sein und nicht plötzlich enden. Sonst wird Radfahren gefährlicher statt sicherer.'",
+      "prompt": "Wie steht der Schreiber zu den neuen Radwegen?",
+      "options": [
+       "grundsätzlich dagegen",
+       "grundsätzlich dafür, aber mit Bedenken zur Umsetzung",
+       "ihm ist es egal"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "mc",
+      "passage": "E-Mail an einen Vermieter: 'Sehr geehrter Herr Wagner, seit einer Woche ist die Heizung in der Wohnung defekt. Trotz mehrfacher Anrufe ist noch kein Techniker gekommen. Ich bitte Sie, das Problem bis Freitag zu lösen, sonst werde ich die Miete kürzen.'",
+      "prompt": "Was droht der Mieter an?",
+      "options": [
+       "auszuziehen",
+       "die Miete zu kürzen",
+       "einen Anwalt einzuschalten"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "mc",
+      "passage": "Ratgebertext: 'Wer eine Fremdsprache lernt, sollte keine Angst vor Fehlern haben. Fehler zeigen, wo man noch üben muss. Wichtiger als perfekte Grammatik ist es, regelmäßig zu sprechen – am besten jeden Tag ein paar Minuten.'",
+      "prompt": "Was ist laut Text am wichtigsten beim Sprachenlernen?",
+      "options": [
+       "perfekte Grammatik",
+       "regelmäßiges Sprechen",
+       "ein teurer Kurs"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "mc",
+      "passage": "Aushang in der Firma: 'Ab dem 1. Oktober gilt eine neue Regelung: Mitarbeitende dürfen an bis zu drei Tagen pro Woche im Homeoffice arbeiten. Voraussetzung ist die Absprache mit der Teamleitung. Die Kernarbeitszeit von 10 bis 15 Uhr bleibt bestehen.'",
+      "prompt": "Was ist neu?",
+      "options": [
+       "Es gibt keine Kernarbeitszeit mehr.",
+       "Homeoffice ist an bis zu drei Tagen möglich.",
+       "Alle müssen ins Büro kommen."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "name": "Hören",
+    "instruction": "Tippen Sie auf ▶, hören Sie (zweimal möglich) und wählen Sie die richtige Antwort.",
+    "items": [
+     {
+      "kind": "listen",
+      "audioText": "In der Sendung heute geht es um Ehrenamt. Immer mehr junge Leute engagieren sich freiwillig, allerdings nicht mehr für Jahre in einem Verein, sondern lieber kurz und projektbezogen. Organisationen müssen sich darauf einstellen und flexiblere Angebote machen.",
+      "prompt": "Wie hat sich das Ehrenamt bei jungen Leuten verändert?",
+      "options": [
+       "Sie engagieren sich gar nicht mehr.",
+       "Sie engagieren sich lieber kurz und projektbezogen.",
+       "Sie bleiben jahrelang im selben Verein."
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "listen",
+      "audioText": "Guten Tag, hier ist die Autowerkstatt Berger. Ihr Wagen ist fertig, aber es war mehr zu tun als gedacht. Statt zweihundert kostet die Reparatur jetzt dreihundertfünfzig Euro. Bitte rufen Sie zurück, bevor Sie kommen.",
+      "prompt": "Warum soll der Kunde zurückrufen?",
+      "options": [
+       "Das Auto ist noch nicht fertig.",
+       "Die Reparatur ist teurer geworden.",
+       "Die Werkstatt hat heute geschlossen."
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "listen",
+      "audioText": "Liebe Fahrgäste, wegen einer Streckensperrung endet dieser Zug bereits in Mannheim. Reisende nach Stuttgart steigen dort bitte in den Ersatzbus. Die Weiterfahrt verzögert sich um etwa vierzig Minuten.",
+      "prompt": "Was sollen Reisende nach Stuttgart tun?",
+      "options": [
+       "im Zug sitzen bleiben",
+       "in Mannheim in einen Ersatzbus steigen",
+       "in Frankfurt aussteigen"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "listen",
+      "audioText": "Also, ich war letzte Woche auf der Berufsmesse. Ehrlich gesagt hatte ich mehr erwartet. Viele Stände waren nur Werbung, richtige Gespräche über konkrete Stellen gab es kaum. Nächstes Jahr spare ich mir den Weg.",
+      "prompt": "Wie fand die Person die Berufsmesse?",
+      "options": [
+       "sehr hilfreich",
+       "enttäuschend",
+       "zu voll"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "listen",
+      "audioText": "Der Kurs am Montagabend ist leider schon voll. Ich kann Sie aber auf die Warteliste setzen oder Ihnen den Mittwochskurs anbieten, der ist zur gleichen Zeit und hat noch Plätze frei.",
+      "prompt": "Was bietet die Person an?",
+      "options": [
+       "nur die Warteliste",
+       "die Warteliste oder den Mittwochskurs",
+       "einen Kurs am Wochenende"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "name": "Schreiben",
+    "instruction": "Wählen Sie eine Aufgabe. Schreiben Sie mindestens 80 Wörter.",
+    "items": [
+     {
+      "kind": "write",
+      "prompt": "In einem Forum diskutieren Nutzer die Frage: 'Sollten Handys in der Schule verboten werden?' Schreiben Sie Ihre Meinung mit mindestens zwei Argumenten und einem Beispiel.",
+      "minWords": 80,
+      "sample": "Meiner Meinung nach sollten Handys im Unterricht ausgeschaltet sein, in den Pausen aber erlaubt bleiben. Im Unterricht lenken sie stark ab: Schülerinnen und Schüler schauen auf Nachrichten, statt zuzuhören. Ein Freund von mir hat seine Noten deutlich verbessert, seit an seiner Schule Handys im Unterricht verboten sind. Andererseits ist das Handy auch ein Werkzeug, zum Beispiel für Wörterbücher oder Recherche. Ein komplettes Verbot halte ich deshalb für falsch. Besser wäre eine klare Regel: Handy weg, wenn die Lehrkraft es nicht ausdrücklich erlaubt."
+     },
+     {
+      "kind": "write",
+      "prompt": "Sie haben online eine Jacke bestellt. Sie ist beschädigt angekommen. Schreiben Sie eine formelle Beschwerde an den Shop: Was ist passiert? Was möchten Sie? Setzen Sie eine Frist.",
+      "minWords": 80,
+      "sample": "Sehr geehrte Damen und Herren, am 3. März habe ich in Ihrem Onlineshop eine Winterjacke (Bestellnummer 48213) bestellt. Die Jacke ist gestern angekommen, leider ist der Reißverschluss kaputt und an der linken Tasche fehlt ein Knopf. In diesem Zustand kann ich die Jacke nicht tragen. Ich bitte Sie, mir eine neue, einwandfreie Jacke zu schicken oder mir den vollen Kaufpreis zurückzuerstatten. Bitte antworten Sie mir bis zum 15. März. Die beschädigte Jacke sende ich nach Ihrer Rückmeldung zurück. Mit freundlichen Grüßen, ..."
+     }
+    ]
+   },
+   {
+    "name": "Sprechen",
+    "instruction": "Sprechen Sie zusammenhängend, mindestens eine Minute pro Aufgabe.",
+    "items": [
+     {
+      "kind": "speak",
+      "prompt": "Präsentieren Sie ein Thema: 'Leben in der Stadt oder auf dem Land'. Nennen Sie Vor- und Nachteile und sagen Sie am Ende Ihre eigene Meinung.",
+      "hint": "Struktur: Einleitung – Vorteile Stadt – Nachteile Stadt – Land – meine Meinung / mein Fazit."
+     },
+     {
+      "kind": "speak",
+      "prompt": "Planen Sie mit Ihrem Partner ein Abschiedsfest für eine Kollegin: Wo? Wann? Essen und Musik? Geschenk? Einigen Sie sich.",
+      "hint": "Vorschläge machen, zustimmen/ablehnen, Kompromiss finden: 'Ich schlage vor ...', 'Wie wäre es mit ...?', 'Einverstanden.'"
+     }
+    ]
+   }
+  ]
+ },
+ "mockExams": [
+  {
+   "title": "B1 Exam Simulation 1 – Short form",
+   "note": "Simulation of a standard B1 German exam (modular) — Lesen (5 Teile), Hören (4 Teile), Schreiben (3 Teile), Sprechen (3 Teile), real order and time. Short version: every Teil, fewer questions. Each module is scored out of 100; you need 60 in EVERY module.",
+   "passPercent": 60,
+   "moduleMinutes": {
+    "Lesen": 65,
+    "Hören": 40,
+    "Schreiben": 60,
+    "Sprechen": 15
+   },
+   "scoring": "modules",
+   "sections": [
+    {
+     "name": "Lesen – Teil 1",
+     "module": "Lesen",
+     "instruction": "Read the blog post. Richtig or Falsch?",
+     "items": [
+      {
+       "kind": "mc",
+       "prompt": "Der Autor hatte am Anfang Angst vor dem dualen Studium.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "passage": "Mein erstes Jahr als dualer Student\nVor einem Jahr habe ich mein duales Studium bei einem Softwareunternehmen in Mannheim begonnen. Ehrlich gesagt hatte ich am Anfang Angst: Neue Stadt, neue Leute und dazu Hochschule und Arbeit gleichzeitig. Die ersten drei Monate waren anstrengend, weil ich mich an den Rhythmus gewöhnen musste: drei Monate Theorie an der Hochschule, dann drei Monate Praxis im Betrieb. Inzwischen finde ich genau das super. Was ich an der Hochschule lerne, kann ich direkt im Projekt ausprobieren. Meine Kollegen helfen mir sehr, obwohl sie selbst viel zu tun haben. Das Gehalt ist nicht hoch, aber ich kann davon leben und muss meine Eltern nicht um Geld bitten. Mein Tipp für alle, die sich bewerben wollen: Informiert euch vorher genau über die Firma und schreibt keine Standardbewerbung!"
+      },
+      {
+       "kind": "mc",
+       "prompt": "Theorie und Praxis wechseln jede Woche.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "passage": "Mein erstes Jahr als dualer Student\nVor einem Jahr habe ich mein duales Studium bei einem Softwareunternehmen in Mannheim begonnen. Ehrlich gesagt hatte ich am Anfang Angst: Neue Stadt, neue Leute und dazu Hochschule und Arbeit gleichzeitig. Die ersten drei Monate waren anstrengend, weil ich mich an den Rhythmus gewöhnen musste: drei Monate Theorie an der Hochschule, dann drei Monate Praxis im Betrieb. Inzwischen finde ich genau das super. Was ich an der Hochschule lerne, kann ich direkt im Projekt ausprobieren. Meine Kollegen helfen mir sehr, obwohl sie selbst viel zu tun haben. Das Gehalt ist nicht hoch, aber ich kann davon leben und muss meine Eltern nicht um Geld bitten. Mein Tipp für alle, die sich bewerben wollen: Informiert euch vorher genau über die Firma und schreibt keine Standardbewerbung!"
+      },
+      {
+       "kind": "mc",
+       "prompt": "Die ersten Monate waren leicht für ihn.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "passage": "Mein erstes Jahr als dualer Student\nVor einem Jahr habe ich mein duales Studium bei einem Softwareunternehmen in Mannheim begonnen. Ehrlich gesagt hatte ich am Anfang Angst: Neue Stadt, neue Leute und dazu Hochschule und Arbeit gleichzeitig. Die ersten drei Monate waren anstrengend, weil ich mich an den Rhythmus gewöhnen musste: drei Monate Theorie an der Hochschule, dann drei Monate Praxis im Betrieb. Inzwischen finde ich genau das super. Was ich an der Hochschule lerne, kann ich direkt im Projekt ausprobieren. Meine Kollegen helfen mir sehr, obwohl sie selbst viel zu tun haben. Das Gehalt ist nicht hoch, aber ich kann davon leben und muss meine Eltern nicht um Geld bitten. Mein Tipp für alle, die sich bewerben wollen: Informiert euch vorher genau über die Firma und schreibt keine Standardbewerbung!"
+      },
+      {
+       "kind": "mc",
+       "prompt": "Er kann das Gelernte direkt im Betrieb anwenden.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "passage": "Mein erstes Jahr als dualer Student\nVor einem Jahr habe ich mein duales Studium bei einem Softwareunternehmen in Mannheim begonnen. Ehrlich gesagt hatte ich am Anfang Angst: Neue Stadt, neue Leute und dazu Hochschule und Arbeit gleichzeitig. Die ersten drei Monate waren anstrengend, weil ich mich an den Rhythmus gewöhnen musste: drei Monate Theorie an der Hochschule, dann drei Monate Praxis im Betrieb. Inzwischen finde ich genau das super. Was ich an der Hochschule lerne, kann ich direkt im Projekt ausprobieren. Meine Kollegen helfen mir sehr, obwohl sie selbst viel zu tun haben. Das Gehalt ist nicht hoch, aber ich kann davon leben und muss meine Eltern nicht um Geld bitten. Mein Tipp für alle, die sich bewerben wollen: Informiert euch vorher genau über die Firma und schreibt keine Standardbewerbung!"
+      },
+      {
+       "kind": "mc",
+       "prompt": "Er bekommt noch Geld von seinen Eltern.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "passage": "Mein erstes Jahr als dualer Student\nVor einem Jahr habe ich mein duales Studium bei einem Softwareunternehmen in Mannheim begonnen. Ehrlich gesagt hatte ich am Anfang Angst: Neue Stadt, neue Leute und dazu Hochschule und Arbeit gleichzeitig. Die ersten drei Monate waren anstrengend, weil ich mich an den Rhythmus gewöhnen musste: drei Monate Theorie an der Hochschule, dann drei Monate Praxis im Betrieb. Inzwischen finde ich genau das super. Was ich an der Hochschule lerne, kann ich direkt im Projekt ausprobieren. Meine Kollegen helfen mir sehr, obwohl sie selbst viel zu tun haben. Das Gehalt ist nicht hoch, aber ich kann davon leben und muss meine Eltern nicht um Geld bitten. Mein Tipp für alle, die sich bewerben wollen: Informiert euch vorher genau über die Firma und schreibt keine Standardbewerbung!"
+      },
+      {
+       "kind": "mc",
+       "prompt": "Er empfiehlt, sich gut über die Firma zu informieren.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0,
+       "passage": "Mein erstes Jahr als dualer Student\nVor einem Jahr habe ich mein duales Studium bei einem Softwareunternehmen in Mannheim begonnen. Ehrlich gesagt hatte ich am Anfang Angst: Neue Stadt, neue Leute und dazu Hochschule und Arbeit gleichzeitig. Die ersten drei Monate waren anstrengend, weil ich mich an den Rhythmus gewöhnen musste: drei Monate Theorie an der Hochschule, dann drei Monate Praxis im Betrieb. Inzwischen finde ich genau das super. Was ich an der Hochschule lerne, kann ich direkt im Projekt ausprobieren. Meine Kollegen helfen mir sehr, obwohl sie selbst viel zu tun haben. Das Gehalt ist nicht hoch, aber ich kann davon leben und muss meine Eltern nicht um Geld bitten. Mein Tipp für alle, die sich bewerben wollen: Informiert euch vorher genau über die Firma und schreibt keine Standardbewerbung!"
+      }
+     ]
+    },
+    {
+     "name": "Lesen – Teil 2",
+     "module": "Lesen",
+     "instruction": "Read the newspaper article. Choose a, b or c.",
+     "items": [
+      {
+       "kind": "mc",
+       "prompt": "Im Text geht es darum, …",
+       "options": [
+        "a) dass Homeoffice verboten wird.",
+        "b) dass Homeoffice immer beliebter wird.",
+        "c) dass Büros teurer werden."
+       ],
+       "answer": 1,
+       "passage": "Immer mehr Menschen arbeiten von zu Hause\nSeit einigen Jahren arbeiten in Deutschland immer mehr Menschen im Homeoffice, vor allem in Büroberufen. Laut einer Umfrage möchten 70 Prozent der Beschäftigten mindestens zwei Tage pro Woche zu Hause arbeiten. Die Vorteile sind klar: Man spart Zeit und Geld für den Weg zur Arbeit und kann seinen Tag flexibler planen. Doch Experten warnen auch: Viele Menschen arbeiten zu Hause länger als im Büro und machen weniger Pausen. Außerdem fehlt der Kontakt zu den Kollegen. Einige Firmen haben deshalb feste Bürotage eingeführt, an denen alle Mitarbeiter ins Büro kommen sollen."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Viele Beschäftigte möchten …",
+       "options": [
+        "a) nur im Büro arbeiten.",
+        "b) jeden Tag zu Hause arbeiten.",
+        "c) mindestens zwei Tage zu Hause arbeiten."
+       ],
+       "answer": 2,
+       "passage": "Immer mehr Menschen arbeiten von zu Hause\nSeit einigen Jahren arbeiten in Deutschland immer mehr Menschen im Homeoffice, vor allem in Büroberufen. Laut einer Umfrage möchten 70 Prozent der Beschäftigten mindestens zwei Tage pro Woche zu Hause arbeiten. Die Vorteile sind klar: Man spart Zeit und Geld für den Weg zur Arbeit und kann seinen Tag flexibler planen. Doch Experten warnen auch: Viele Menschen arbeiten zu Hause länger als im Büro und machen weniger Pausen. Außerdem fehlt der Kontakt zu den Kollegen. Einige Firmen haben deshalb feste Bürotage eingeführt, an denen alle Mitarbeiter ins Büro kommen sollen."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Experten sagen, dass Menschen im Homeoffice …",
+       "options": [
+        "a) oft mehr arbeiten.",
+        "b) weniger arbeiten.",
+        "c) mehr Pausen machen."
+       ],
+       "answer": 0,
+       "passage": "Immer mehr Menschen arbeiten von zu Hause\nSeit einigen Jahren arbeiten in Deutschland immer mehr Menschen im Homeoffice, vor allem in Büroberufen. Laut einer Umfrage möchten 70 Prozent der Beschäftigten mindestens zwei Tage pro Woche zu Hause arbeiten. Die Vorteile sind klar: Man spart Zeit und Geld für den Weg zur Arbeit und kann seinen Tag flexibler planen. Doch Experten warnen auch: Viele Menschen arbeiten zu Hause länger als im Büro und machen weniger Pausen. Außerdem fehlt der Kontakt zu den Kollegen. Einige Firmen haben deshalb feste Bürotage eingeführt, an denen alle Mitarbeiter ins Büro kommen sollen."
+      }
+     ]
+    },
+    {
+     "name": "Lesen – Teil 3",
+     "module": "Lesen",
+     "instruction": "Read the situations and the ads. Which ad fits? Choose 'x' if nothing fits.",
+     "items": [
+      {
+       "kind": "mc",
+       "prompt": "Sie wollen Ihr Deutsch mit einem Muttersprachler üben.",
+       "options": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "x"
+       ],
+       "answer": 1,
+       "passage": "a) Informatik-Nachhilfe für Schüler und Studenten, auch online.\nb) Sprachtandem: Deutsch gegen Englisch, Treffen im Café.\nc) Wohngemeinschaft sucht Mitbewohner/in, 380 € warm, nahe Uni.\nd) Gebrauchte Laptops mit Garantie – ab 199 €.\ne) Kletterhalle: Einsteigerkurs am Wochenende.\nf) Bewerbungstraining: Lebenslauf und Vorstellungsgespräch üben.\ng) Babysitter für Wochenenden gesucht."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Sie haben bald ein Vorstellungsgespräch und sind nervös.",
+       "options": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "x"
+       ],
+       "answer": 5,
+       "passage": "a) Informatik-Nachhilfe für Schüler und Studenten, auch online.\nb) Sprachtandem: Deutsch gegen Englisch, Treffen im Café.\nc) Wohngemeinschaft sucht Mitbewohner/in, 380 € warm, nahe Uni.\nd) Gebrauchte Laptops mit Garantie – ab 199 €.\ne) Kletterhalle: Einsteigerkurs am Wochenende.\nf) Bewerbungstraining: Lebenslauf und Vorstellungsgespräch üben.\ng) Babysitter für Wochenenden gesucht."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Ihr Computer ist alt, Sie brauchen einen günstigen neuen.",
+       "options": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "x"
+       ],
+       "answer": 3,
+       "passage": "a) Informatik-Nachhilfe für Schüler und Studenten, auch online.\nb) Sprachtandem: Deutsch gegen Englisch, Treffen im Café.\nc) Wohngemeinschaft sucht Mitbewohner/in, 380 € warm, nahe Uni.\nd) Gebrauchte Laptops mit Garantie – ab 199 €.\ne) Kletterhalle: Einsteigerkurs am Wochenende.\nf) Bewerbungstraining: Lebenslauf und Vorstellungsgespräch üben.\ng) Babysitter für Wochenenden gesucht."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Ein Freund sucht ein günstiges Zimmer in der Nähe der Hochschule.",
+       "options": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "x"
+       ],
+       "answer": 2,
+       "passage": "a) Informatik-Nachhilfe für Schüler und Studenten, auch online.\nb) Sprachtandem: Deutsch gegen Englisch, Treffen im Café.\nc) Wohngemeinschaft sucht Mitbewohner/in, 380 € warm, nahe Uni.\nd) Gebrauchte Laptops mit Garantie – ab 199 €.\ne) Kletterhalle: Einsteigerkurs am Wochenende.\nf) Bewerbungstraining: Lebenslauf und Vorstellungsgespräch üben.\ng) Babysitter für Wochenenden gesucht."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Sie möchten einen Tanzkurs machen.",
+       "options": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "x"
+       ],
+       "answer": 7,
+       "passage": "a) Informatik-Nachhilfe für Schüler und Studenten, auch online.\nb) Sprachtandem: Deutsch gegen Englisch, Treffen im Café.\nc) Wohngemeinschaft sucht Mitbewohner/in, 380 € warm, nahe Uni.\nd) Gebrauchte Laptops mit Garantie – ab 199 €.\ne) Kletterhalle: Einsteigerkurs am Wochenende.\nf) Bewerbungstraining: Lebenslauf und Vorstellungsgespräch üben.\ng) Babysitter für Wochenenden gesucht."
+      }
+     ]
+    },
+    {
+     "name": "Lesen – Teil 4",
+     "module": "Lesen",
+     "instruction": "Read the opinions on the question 'Sollen Schüler in der Schule Handys benutzen dürfen?'. Is the person in favour? Ja or Nein?",
+     "items": [
+      {
+       "kind": "mc",
+       "prompt": "Ist Tobias (17) dafür?",
+       "options": [
+        "Ja",
+        "Nein"
+       ],
+       "answer": 0,
+       "passage": "Tobias, 17: Wir leben in einer digitalen Welt. In der Schule sollten wir lernen, das Handy sinnvoll zu benutzen, zum Beispiel für Recherche."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Ist Frau Berger (Lehrerin) dafür?",
+       "options": [
+        "Ja",
+        "Nein"
+       ],
+       "answer": 1,
+       "passage": "Frau Berger, Lehrerin: Die Schüler schauen ständig aufs Handy und können sich nicht konzentrieren. In meinem Unterricht bleiben die Handys in der Tasche."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Ist Herr Ünal (Vater) dafür?",
+       "options": [
+        "Ja",
+        "Nein"
+       ],
+       "answer": 1,
+       "passage": "Herr Ünal, Vater: In der Pause sollen die Kinder miteinander reden und sich bewegen, nicht auf Bildschirme starren. Ein Verbot finde ich richtig."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Ist Lea (15) dafür?",
+       "options": [
+        "Ja",
+        "Nein"
+       ],
+       "answer": 0,
+       "passage": "Lea, 15: Wenn es ein Problem gibt, möchte ich meine Eltern erreichen können. Außerdem benutzen wir Lern-Apps, die wirklich helfen."
+      }
+     ]
+    },
+    {
+     "name": "Lesen – Teil 5",
+     "module": "Lesen",
+     "instruction": "Read the rules of the language school. Choose a, b or c.",
+     "items": [
+      {
+       "kind": "mc",
+       "prompt": "Wer 20 Minuten zu spät kommt, …",
+       "options": [
+        "a) muss nach Hause gehen.",
+        "b) wartet bis zur Pause.",
+        "c) darf sofort in den Kurs."
+       ],
+       "answer": 1,
+       "passage": "Hausordnung der Sprachschule\n1. Der Unterricht beginnt pünktlich. Wer mehr als 15 Minuten zu spät kommt, wartet bis zur Pause.\n2. Wenn Sie krank sind, melden Sie sich bitte bis 8 Uhr im Sekretariat ab.\n3. Für ein Zertifikat müssen Sie an mindestens 80 % der Stunden teilnehmen.\n4. Essen ist in den Kursräumen nicht erlaubt, Getränke in geschlossenen Flaschen schon."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Wenn man krank ist, …",
+       "options": [
+        "a) muss man ein Attest schicken.",
+        "b) soll man sich bis 8 Uhr abmelden.",
+        "c) muss man die Lehrerin anrufen."
+       ],
+       "answer": 1,
+       "passage": "Hausordnung der Sprachschule\n1. Der Unterricht beginnt pünktlich. Wer mehr als 15 Minuten zu spät kommt, wartet bis zur Pause.\n2. Wenn Sie krank sind, melden Sie sich bitte bis 8 Uhr im Sekretariat ab.\n3. Für ein Zertifikat müssen Sie an mindestens 80 % der Stunden teilnehmen.\n4. Essen ist in den Kursräumen nicht erlaubt, Getränke in geschlossenen Flaschen schon."
+      },
+      {
+       "kind": "mc",
+       "prompt": "Im Kursraum darf man …",
+       "options": [
+        "a) etwas essen.",
+        "b) aus einer geschlossenen Flasche trinken.",
+        "c) Kaffee trinken und essen."
+       ],
+       "answer": 1,
+       "passage": "Hausordnung der Sprachschule\n1. Der Unterricht beginnt pünktlich. Wer mehr als 15 Minuten zu spät kommt, wartet bis zur Pause.\n2. Wenn Sie krank sind, melden Sie sich bitte bis 8 Uhr im Sekretariat ab.\n3. Für ein Zertifikat müssen Sie an mindestens 80 % der Stunden teilnehmen.\n4. Essen ist in den Kursräumen nicht erlaubt, Getränke in geschlossenen Flaschen schon."
+      }
+     ]
+    },
+    {
+     "name": "Hören – Teil 1",
+     "module": "Hören",
+     "instruction": "Five short texts. Answer both questions for each text. You hear each text TWICE.",
+     "items": [
+      {
+       "kind": "listen",
+       "audioText": "Hallo Ayesha, hier ist Ben. Du, ich habe gerade gesehen, dass unser Zug morgen ausfällt. Ich habe schon einen Bus gebucht, der fährt um sieben Uhr fünfzehn am Busbahnhof ab, also eine halbe Stunde früher als der Zug. Ich hoffe, das ist okay für dich.",
+       "prompt": "Ben hat die Reise abgesagt.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "plays": 2
+      },
+      {
+       "kind": "mc",
+       "prompt": "Wann fährt der Bus?",
+       "options": [
+        "um 7.15 Uhr",
+        "um 7.45 Uhr",
+        "um 6.45 Uhr"
+       ],
+       "answer": 0
+      },
+      {
+       "kind": "listen",
+       "audioText": "Und nun zum Verkehr: Wegen eines Unfalls ist die Brücke am Hauptbahnhof bis voraussichtlich vierzehn Uhr gesperrt. Autofahrer werden gebeten, die Umleitung über die Nordstraße zu nutzen. Busse fahren normal.",
+       "prompt": "Die Busse haben Verspätung.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "plays": 2
+      },
+      {
+       "kind": "mc",
+       "prompt": "Was sollen Autofahrer tun?",
+       "options": [
+        "warten",
+        "über die Nordstraße fahren",
+        "mit dem Bus fahren"
+       ],
+       "answer": 1
+      },
+      {
+       "kind": "listen",
+       "audioText": "Liebe Besucherinnen und Besucher, in zwanzig Minuten beginnt im Saal zwei unser Vortrag über gesunde Ernährung. Die Teilnahme ist kostenlos, aber die Plätze sind begrenzt. Bitte holen Sie sich vorher eine Karte an der Information.",
+       "prompt": "Der Vortrag kostet Eintritt.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "plays": 2
+      },
+      {
+       "kind": "mc",
+       "prompt": "Was müssen die Besucher tun?",
+       "options": [
+        "sich online anmelden",
+        "eine Karte an der Information holen",
+        "im Saal 2 warten"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "name": "Hören – Teil 2",
+     "module": "Hören",
+     "instruction": "A guided tour. Choose a, b or c. You hear the text ONCE.",
+     "items": [
+      {
+       "kind": "listen",
+       "audioText": "Herzlich willkommen bei unserer Führung durch die Firma Techno Systems. Ich bin Frau Klein und zeige Ihnen heute unser Unternehmen. Wir haben über dreihundert Mitarbeiterinnen und Mitarbeiter, davon zwanzig duale Studenten. Wir beginnen hier in der Kantine, wo es jeden Tag ein vegetarisches Gericht gibt. Danach gehen wir in die Entwicklungsabteilung im zweiten Stock. Bitte fotografieren Sie dort nicht, weil wir an neuen Produkten arbeiten. Zum Schluss treffen wir uns um elf Uhr im Konferenzraum, wo Ihnen zwei Studierende von ihrer Arbeit erzählen.",
+       "prompt": "Wie viele duale Studenten hat die Firma?",
+       "options": [
+        "300",
+        "20",
+        "2"
+       ],
+       "answer": 1,
+       "plays": 1
+      },
+      {
+       "kind": "mc",
+       "prompt": "Wo beginnt die Führung?",
+       "options": [
+        "in der Kantine",
+        "im Konferenzraum",
+        "in der Entwicklungsabteilung"
+       ],
+       "answer": 0
+      },
+      {
+       "kind": "mc",
+       "prompt": "Warum darf man in der Entwicklungsabteilung nicht fotografieren?",
+       "options": [
+        "weil es dunkel ist",
+        "wegen neuer Produkte",
+        "weil die Mitarbeiter es nicht wollen"
+       ],
+       "answer": 1
+      },
+      {
+       "kind": "mc",
+       "prompt": "Was passiert um 11 Uhr?",
+       "options": [
+        "Mittagessen",
+        "Studierende berichten",
+        "Die Führung beginnt"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "name": "Hören – Teil 3",
+     "module": "Hören",
+     "instruction": "A conversation. Richtig or Falsch? You hear the text ONCE.",
+     "items": [
+      {
+       "kind": "listen",
+       "audioText": "Frau: Hey Daniel, wie war dein Vorstellungsgespräch? Mann: Eigentlich ganz gut! Ich war am Anfang sehr nervös, aber die Leute waren nett. Frau: Was haben sie gefragt? Mann: Vor allem nach meinen Projekten. Dass ich schon eine App programmiert habe, fanden sie toll. Frau: Und wann hörst du von ihnen? Mann: In zwei Wochen. Wenn es klappt, muss ich im September nach Stuttgart umziehen. Frau: Dann suchst du eine Wohnung? Mann: Ja, aber die Firma hilft dabei.",
+       "prompt": "Daniel war im Vorstellungsgespräch nicht nervös.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 1,
+       "plays": 1
+      },
+      {
+       "kind": "mc",
+       "prompt": "Man hat ihn nach seinen Projekten gefragt.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0
+      },
+      {
+       "kind": "mc",
+       "prompt": "Er bekommt in zwei Wochen eine Antwort.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0
+      },
+      {
+       "kind": "mc",
+       "prompt": "Die Firma hilft ihm bei der Wohnungssuche.",
+       "options": [
+        "Richtig",
+        "Falsch"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "name": "Hören – Teil 4",
+     "module": "Hören",
+     "instruction": "A radio discussion about social media. Who says what? You hear the text TWICE.",
+     "items": [
+      {
+       "kind": "listen",
+       "audioText": "Moderator: Heute diskutieren wir: Machen soziale Medien einsam? Frau Doktor Weiss ist Psychologin, Herr Brandt ist Lehrer. Frau Weiss: Ich sehe viele junge Leute, die sehr viel Zeit online verbringen und sich trotzdem allein fühlen. Herr Brandt: Das stimmt teilweise, aber meine Schüler organisieren über soziale Medien auch Treffen und Projekte. Frau Weiss: Wichtig ist, dass man auch offline Freunde trifft. Herr Brandt: Ich finde, die Schule sollte mehr über Medien unterrichten. Moderator: Vielleicht brauchen wir also beides: Regeln und Bildung.",
+       "prompt": "Viele junge Leute fühlen sich trotz Internet allein.",
+       "options": [
+        "Moderator",
+        "Frau Weiss",
+        "Herr Brandt"
+       ],
+       "answer": 1,
+       "plays": 2
+      },
+      {
+       "kind": "mc",
+       "prompt": "Schüler organisieren über soziale Medien Treffen.",
+       "options": [
+        "Moderator",
+        "Frau Weiss",
+        "Herr Brandt"
+       ],
+       "answer": 2
+      },
+      {
+       "kind": "mc",
+       "prompt": "Man soll Freunde auch persönlich treffen.",
+       "options": [
+        "Moderator",
+        "Frau Weiss",
+        "Herr Brandt"
+       ],
+       "answer": 1
+      },
+      {
+       "kind": "mc",
+       "prompt": "Die Schule soll mehr Medienunterricht geben.",
+       "options": [
+        "Moderator",
+        "Frau Weiss",
+        "Herr Brandt"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "name": "Schreiben – Teil 1",
+     "module": "Schreiben",
+     "instruction": "Teil 1 – Email to a friend (about 80 words). Write about all three points.",
+     "items": [
+      {
+       "kind": "write",
+       "prompt": "Sie haben letzte Woche eine neue Arbeit begonnen. Schreiben Sie Ihrer Freundin Clara: Beschreiben Sie Ihre neue Arbeit. Was gefällt Ihnen, was nicht? Laden Sie Clara ein, Sie am Wochenende zu besuchen.",
+       "minWords": 80,
+       "sample": "Liebe Clara, wie geht es dir? Ich habe tolle Neuigkeiten: Seit letzter Woche arbeite ich als Entwickler bei einer kleinen IT-Firma. Ich programmiere Webseiten für Kunden. Meine Kollegen sind sehr freundlich und ich kann viel lernen. Nicht so gut finde ich, dass ich jeden Tag eine Stunde mit dem Bus fahren muss. Hast du am Wochenende Zeit? Dann kannst du mich besuchen, ich zeige dir die Stadt und wir können zusammen essen gehen. Liebe Grüße, Muhammad"
+      }
+     ]
+    },
+    {
+     "name": "Schreiben – Teil 2",
+     "module": "Schreiben",
+     "instruction": "Teil 2 – Forum: give your opinion (about 80 words).",
+     "items": [
+      {
+       "kind": "write",
+       "prompt": "In einem Online-Forum lesen Sie zum Thema 'Sollten alle jungen Menschen ein Jahr im Ausland verbringen?' die Meinung: 'Ein Jahr im Ausland ist Zeitverschwendung. Man sollte direkt studieren oder arbeiten.' Schreiben Sie Ihre Meinung.",
+       "minWords": 80,
+       "sample": "Ich sehe das anders. Meiner Meinung nach ist ein Jahr im Ausland eine sehr gute Erfahrung. Man lernt eine neue Sprache und eine andere Kultur kennen. Außerdem wird man selbstständiger, weil man allein Probleme lösen muss. Das hilft später auch im Beruf, denn viele Firmen suchen Mitarbeiter mit internationaler Erfahrung. Natürlich kostet so ein Jahr Geld, aber es gibt Stipendien und Programme wie Work and Travel. Deshalb finde ich, dass junge Menschen diese Chance nutzen sollten."
+      }
+     ]
+    },
+    {
+     "name": "Schreiben – Teil 3",
+     "module": "Schreiben",
+     "instruction": "Teil 3 – Formal email (about 40 words).",
+     "items": [
+      {
+       "kind": "write",
+       "prompt": "Sie haben einen Termin bei Ihrer Kursleiterin, Frau Krüger, zur Beratung für die Prüfung. Sie können nicht kommen. Schreiben Sie eine höfliche E-Mail, entschuldigen Sie sich und bitten Sie um einen neuen Termin.",
+       "minWords": 40,
+       "sample": "Sehr geehrte Frau Krüger, leider kann ich morgen nicht zu unserem Beratungstermin kommen, da ich kurzfristig arbeiten muss. Das tut mir sehr leid. Wäre es möglich, einen neuen Termin in der nächsten Woche zu vereinbaren? Vielen Dank im Voraus. Mit freundlichen Grüßen, Muhammad Hassan"
+      }
+     ]
+    },
+    {
+     "name": "Sprechen – Teil 1",
+     "module": "Sprechen",
+     "instruction": "Teil 1 – Plan something together (about 3 min). Make suggestions, react, agree.",
+     "items": [
+      {
+       "kind": "speak",
+       "prompt": "Ein Kollege aus Ihrem Deutschkurs hat bald Geburtstag. Planen Sie zusammen eine Überraschung: Wann? Wo? Geschenk? Essen und Getränke? Wer macht was?",
+       "hint": "Wollen wir für Ali eine Überraschungsparty machen? Ich schlage vor, dass wir am Freitag nach dem Kurs feiern. Wie findest du die Idee? Als Geschenk könnten wir ein Buch kaufen. Ich kümmere mich um den Kuchen, und du ..."
+      }
+     ]
+    },
+    {
+     "name": "Sprechen – Teil 2",
+     "module": "Sprechen",
+     "instruction": "Teil 2 – Present a topic (about 3 min) with five parts: topic, personal experience, situation in your country, pros and cons with your opinion, conclusion.",
+     "items": [
+      {
+       "kind": "speak",
+       "prompt": "Thema: 'Online lernen – ist das eine gute Idee?' Folie 1: Thema vorstellen. Folie 2: Ihre Erfahrungen. Folie 3: Situation in Ihrem Heimatland. Folie 4: Vor- und Nachteile + Ihre Meinung. Folie 5: Abschluss und Dank.",
+       "hint": "Ich möchte heute über das Thema 'Online lernen' sprechen. Zuerst erzähle ich von meinen Erfahrungen ... In Pakistan ... Ein Vorteil ist ..., ein Nachteil ist ... Meiner Meinung nach ... Zum Schluss möchte ich sagen ... Vielen Dank für Ihre Aufmerksamkeit."
+      }
+     ]
+    },
+    {
+     "name": "Sprechen – Teil 3",
+     "module": "Sprechen",
+     "instruction": "Teil 3 – React to your partner's presentation: give feedback and ask a question. Answer the examiner's question about your presentation.",
+     "items": [
+      {
+       "kind": "speak",
+       "prompt": "Ihr Partner hat über 'Sport in der Freizeit' gesprochen. Geben Sie eine Rückmeldung und stellen Sie eine Frage. Beantworten Sie dann die Frage: 'Lernen Sie lieber allein oder in einer Gruppe?'",
+       "hint": "Vielen Dank für deine Präsentation. Besonders interessant fand ich ... Ich habe eine Frage: ... – Ich lerne lieber in einer Gruppe, weil ..."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "examGuide": "Standard B1 German exam (modular) — Lesen 65 min (5 Teile), Hören 40 min (4 Teile), Schreiben 60 min (email ~80 words, forum opinion ~80 words, formal email ~40 words), Sprechen 15 min (plan together, presentation with 5 slides, feedback + questions). You need 60% in each module; modules can be taken separately.\nTips: in Schreiben Teil 2 give your opinion with reasons; in Sprechen Teil 2 follow the 5 slides (topic – own experience – home country – pros/cons + opinion – conclusion)."
+}
