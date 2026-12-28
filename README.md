@@ -97,7 +97,7 @@ RedeMut is independent and is not affiliated with or endorsed by the Goethe-Inst
 
 ## Author
 
-**Muhammad Hassan**, full-stack developer, Islamabad. [GitHub](https://github.com/muhammadhassan-web) · muhammadhassan2326@gmail.com
+**Muhammad Hassan**, full-stack developer, Islamabad. [GitHub](https://github.com/muhammadhassan-web)
 
 ## License
 
